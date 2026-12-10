@@ -1,0 +1,60 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\macha\AppData\Local\Temp\dsh-zJAQEB\lt08var\0p5A_25C\15V_switcher.net
+Start Time: Fri Nov  6 14:29:35 2026
+Options:plotwinsize=0
+solver = Normal
+Maximum thread count: 12
+tnom = 27
+temp = 25
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 4.254 seconds.
+
+Files loaded:
+C:\Users\macha\AppData\Local\Temp\dsh-zJAQEB\lt08var\0p5A_25C\15V_switcher.net
+C:\Users\macha\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\macha\AppData\Local\LTspice\lib\cmp\standard.bjt
+C:\Users\macha\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\macha\AppData\Local\Temp\dsh-zJAQEB\lt08var\0p5A_25C\models\AO3401A.lib
+C:\Users\macha\AppData\Local\Temp\dsh-zJAQEB\lt08var\0p5A_25C\models\SS34.lib
+C:\Users\macha\AppData\Local\Temp\dsh-zJAQEB\lt08var\0p5A_25C\models\BC558.lib
+C:\Users\macha\AppData\Local\Temp\dsh-zJAQEB\lt08var\0p5A_25C\models\2N7002.lib
+
+ibatt_5: I(V1) =-0.501897871494 at 0.005
+vload_5: V(Load) =14.1348600388 at 0.005
+vgs_5: (V(G)-V(MID)) =-9.98460054398 at 0.005
+vg_5: V(G) =4.17525815964 at 0.005
+vmid_5: V(MID) =14.1598587036 at 0.005
+p3_5: (V(V_Batt)-V(MID))*Id(Q3) =0.0125898549213 at 0.005
+p4_5: (V(MID)-V(Load))*(-Id(Q4)) =0.012499332428 at 0.005
+ibatt_51: I(V1) =1.23392832279 at 0.051
+iusb_51: I(V2) =-1.73588883877 at 0.051
+id9_51: I(D9) =1.73542284966 at 0.051
+vload_51: V(Load) =14.3604784012 at 0.051
+vgs_51: (V(G)-V(MID)) =-9.9857468605 at 0.051
+ibatt_55: I(V1) =-6.64345804844e-08 at 0.055
+vload_55: V(Load) =14.5550336838 at 0.055
+vgs_55: (V(G)-V(MID)) =-0.0150289535522 at 0.055
+ibatt_75: I(V1) =-6.64346373401e-08 at 0.075
+iusb_75: I(V2) =-0.507694542408 at 0.075
+vload_75: V(Load) =14.5550336838 at 0.075
+vgs_75: (V(G)-V(MID)) =-0.0150289535522 at 0.075
+p3_75: (V(V_Batt)-V(MID))*Id(Q3) =1.18533737613e-08 at 0.075
+p4_75: (V(MID)-V(Load))*(-Id(Q4)) =0.00410469965419 at 0.075
+ibatt_101: I(V1) =-0.0074983665254 at 0.101
+vload_101: V(Load) =12.4131813049 at 0.101
+vgs_101: (V(G)-V(MID)) =-0.0150136947632 at 0.101
+ibatt_105: I(V1) =-0.501897826039 at 0.105
+vload_105: V(Load) =14.1348600388 at 0.105
+vgs_105: (V(G)-V(MID)) =-9.98460054398 at 0.105
+ibatt_150: I(V1) =-0.501897826039 at 0.15
+vload_150: V(Load) =14.1348600388 at 0.15
+ibatt_max: MAX(I(V1) )=1.23392868042 FROM 0 TO 0.2
+iusb_min: MIN(I(V2) )=-5.82769441605 FROM 0 TO 0.2
+id9_max: MAX(I(D9) )=7.12893486023 FROM 0 TO 0.2
+vload_min: MIN(V(Load) )=7.74432992935 FROM 0 TO 0.2
+vgs_min: MIN((V(G)-V(MID)) )=-9.98576164246 FROM 0 TO 0.2
+vgs_max: MAX((V(G)-V(MID)) )=-0.0150136947632 FROM 0 TO 0.2

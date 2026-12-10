@@ -1,0 +1,3 @@
+* BZV55B3V0 -- 3.0 V zener, SOD-80 / MiniMELF
+* Used for D10 on the Button_read sense node in Echoes_V2.
+.model BZV55B3V0 D(Is=1e-14 N=1.1 Rs=5 Bv=3.0 Ibv=5m Cjo=100p M=0.5)

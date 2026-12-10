@@ -1,0 +1,4 @@
+* SS34_FIT -- fitted by tools/fit_models.py
+* Input: examples\ss34_forward.csv
+* Points: 5   RMS VF error: 1.92 mV
+.model SS34_FIT D(Is=1.04141e-05 N=1.3400 Rs=0.031 Cjo=2.5e-10 M=0.5 Vj=0.5 Isr=0.0003 Nr=4.0 Bv=45.0 Ibv=1e-06 tt=0 mfg=fit type=Schottky)

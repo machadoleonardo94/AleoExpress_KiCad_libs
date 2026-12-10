@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#112129">
+<meta name="description" content="Abstract showcase: a discrete PMOS power mux for a 4.2 V battery and 5 V USB, qualified at 470 Ω.">
+<title>A discrete PMOS power mux — abstract showcase</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<main class="deck" id="deck" aria-label="Abstract showcase: PMOS load switcher">
+
+  <!-- 01 ---------------------------------------------------------------- -->
+  <section class="slide slide--cover" id="slide-1" aria-label="Cover">
+    <div class="slide__inner">
+      <p class="cover__eyebrow">Abstract showcase · 12 November 2026</p>
+      <h1>A discrete PMOS<br>power mux,<br><span>qualified at 470 Ω</span></h1>
+      <p class="cover__lede">Echoes_V2 — hot-swappable load decoupler and voltage source selector.</p>
+      <p class="cover__meta">4.2 V Li-ion cell / 5 V USB · 1–2 A · 0–50 °C · no comparator, no firmware</p>
+      <div class="cover__stats">
+        <div class="cover__stat"><strong>193 mW</strong><span>battery path at 1 A / 25 °C</span></div>
+        <div class="cover__stat"><strong>87.3 °C</strong><span>Q4 junction at 2 A / 50 °C</span></div>
+        <div class="cover__stat"><strong>5.4 nA</strong><span>standby battery drain, latch off</span></div>
+      </div>
+      <p class="cover__links">
+        <a href="PMOS%20load%20switcher%20-%20abstract%20showcase.pdf">PDF deck</a>
+        <span>·</span>
+        <a href="README.md">Markdown version</a>
+        <span>·</span>
+        <span>Swipe or use the arrows</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- 02 ---------------------------------------------------------------- -->
+  <section class="slide" id="slide-2" aria-label="The circuit">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">The circuit</p>
+        <h2>Priority is topology, not firmware</h2>
+        <p class="lede">The battery is not compared with USB. The pair's gate bias decides, and that is the whole trick — and the weakness.</p>
+      </header>
+      <div class="split">
+        <figure class="figure">
+          <a class="figure__link" href="figures/circuit_diagram.png" target="_blank" rel="noopener">
+            <img src="figures/circuit_diagram.png" alt="Power path: battery through Q1 and Q3/Q4 to the load, USB through D9, gates tied to VUSB with R13 to ground." decoding="async">
+          </a>
+          <figcaption><strong>The power path.</strong> The Q3/Q4 gates are the <span class="mono">VUSB</span> node; R13 is the only path down.</figcaption>
+        </figure>
+        <div class="stack">
+          <ul class="bullets">
+            <li><strong>Q1</strong> isolates the cell and blocks reverse current; the button latch holds it on.</li>
+            <li><strong>Q3/Q4</strong> are back-to-back PMOS. USB present → gates high → battery blocked by body diode. USB gone → R13 pulls the gates down.</li>
+            <li><strong>D9</strong> is an ORing element only — reverse blocking is Q3/Q4's job.</li>
+            <li><strong>C11</strong> (220 µF) carries the rail through every handover.</li>
+          </ul>
+          <p class="callout">Only one part changes in this study: <strong>R13, 2.2 kΩ → 470 Ω</strong>.</p>
+        </div>
+      </div>
+      <div class="chips" aria-label="The five circuit roles">
+        <span class="chip chip--teal">latch</span>
+        <span class="chip">reverse block</span>
+        <span class="chip">priority pair</span>
+        <span class="chip">ORing</span>
+        <span class="chip">decoupling</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 ---------------------------------------------------------------- -->
+  <section class="slide" id="slide-3" aria-label="The KiCad reference">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">The circuit as built</p>
+        <h2>The KiCad reference</h2>
+        <p class="lede">Proposed circuit — the board reference. Q1 latch, Q3/Q4 priority pair, D9 SS34 ORing, R13 470 Ω.</p>
+      </header>
+      <div class="split split--wide">
+        <figure class="figure">
+          <a class="figure__link" href="figures/proposed_circuit.jpg" target="_blank" rel="noopener">
+            <img src="figures/proposed_circuit.jpg" alt="KiCad proposed circuit: power-on latch and button on the left, voltage source constrainer with Q1, Q3, Q4, D9 and R13 on the right." decoding="async">
+          </a>
+          <figcaption><strong>Proposed circuit — the most important image: the board as built.</strong> Source: <span class="mono">References/Proposed circuit.jpg</span>.</figcaption>
+        </figure>
+        <div class="stack">
+          <p class="kicker">What the board shows</p>
+          <ul class="bullets">
+            <li><strong>Q1</strong> is the latch and reverse-block device; the button and GPIO network hold its gate.</li>
+            <li><strong>Q3/Q4</strong> are the priority pair. Their gates are the <span class="mono">VUSB</span> node.</li>
+            <li><strong>D9</strong> is an ORing element only — blocking is Q3/Q4's job.</li>
+            <li><strong>R13</strong> is the 470 Ω gate bleed, the one part this study changes.</li>
+          </ul>
+          <p class="fine">This is the PCB reference for every number in the deck. The simulation model on the next page is the same circuit, with only the harness and test sources added.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 ---------------------------------------------------------------- -->
+  <section class="slide" id="slide-4" aria-label="The simulation model">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">What was actually tested</p>
+        <h2>The simulation model</h2>
+        <p class="lede">The LTspice abstraction adds only the harness, the fixed 2 A sink and the timing sources.</p>
+      </header>
+      <div class="split split--wide">
+        <figure class="figure">
+          <a class="figure__link" href="figures/abstracted_ltspice_schem.jpg" target="_blank" rel="noopener">
+            <img src="figures/abstracted_ltspice_schem.jpg" alt="Abstracted LTspice schematic with cell and cable parasitics, Q1/Q3/Q4, D9, R13, a fixed 2 A sink and the timing PWL sources." decoding="async">
+          </a>
+          <figcaption><strong>abstracted_ltspice_schem — the tested simulation model.</strong> Steps at 0 / 10 / 20 / 30 / 40 / 50 / 60 / 70 / 75 / 100 ms. Source: <span class="mono">References/abstracted_ltspice_schem.jpg</span>.</figcaption>
+        </figure>
+        <div class="stack">
+          <p class="kicker">What the model adds</p>
+          <ul class="bullets">
+            <li>Cell <strong>100 mΩ + 100 nH</strong>; USB cable <strong>300 mΩ + 1 µH</strong>.</li>
+            <li><strong>220 µF</strong> with 160 mΩ ESR; <strong>Rfb 100 kΩ</strong> is model-only.</li>
+            <li>Fixed <strong>2 A</strong> sink, gated 30–70 ms; the PWLs match the 05D sequence.</li>
+            <li>Every number in this deck comes from this model.</li>
+          </ul>
+          <p class="fine">The model is the test bench: the KiCad board is the reference, the LTspice deck is the thing that was actually run.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 ---------------------------------------------------------------- -->
+  <section class="slide" id="slide-5" aria-label="The brief">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">Scope</p>
+        <h2>The brief: four criteria, one envelope</h2>
+        <p class="lede">One question per criterion. The envelope is set by the battery, not by the electronics.</p>
+      </header>
+      <div class="cards">
+        <article class="card card--teal">
+          <h3>Efficiency</h3>
+          <p><strong>193 mW</strong> on the battery path at 1 A / 25 °C. <strong>430 mW</strong> in D9 alone on USB. Quote the denominator.</p>
+        </article>
+        <article class="card card--gold">
+          <h3>Temperature stability</h3>
+          <p><strong>0–50 °C</strong>. 70 °C and 85 °C are mechanism demonstrations, not operating requirements.</p>
+        </article>
+        <article class="card card--green">
+          <h3>Battery shelf life</h3>
+          <p><strong>5.408 nA</strong> off, <strong>5.57 nA</strong> after shutdown. Circuit-only 42,300 years; the cell sets 23–35 months.</p>
+        </article>
+        <article class="card card--red">
+          <h3>Load driving limits</h3>
+          <p><strong>1 A</strong> on the assembled XR5P04 boards. <strong>2 A</strong> returns with the AO3401A batch.</p>
+        </article>
+      </div>
+      <div>
+        <div class="envelope" aria-label="Operating envelope from 0 to 50 degrees Celsius; 70 and 85 are stress points">
+          <div class="envelope__band"><span>battery-limited · 0–50 °C</span></div>
+          <span class="envelope__mark" style="left:73.7%"><span>70 °C</span></span>
+          <span class="envelope__mark" style="left:89.5%"><span>85 °C</span></span>
+        </div>
+        <p class="envelope__note">The envelope is 0–50 °C. The 70 °C and 85 °C points are mechanism demonstrations.</p>
+      </div>
+      <p class="takeaway">The requirement is 0–50 °C at 2 A. The buck stops at the cell, not the silicon.</p>
+    </div>
+  </section>
+
+  <!-- 06 ---------------------------------------------------------------- -->
+  <section class="slide" id="slide-6" aria-label="100 ms of board life">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">Behaviour</p>
+        <h2>100 ms of board life</h2>
+        <p class="lede">Button 10–40 ms, GPIO 20–75 ms, USB 50–60 ms, load 30–70 ms. The rail never browns out.</p>
+      </header>
+      <div class="split">
+        <div class="seq" aria-label="Digital sequence: button, GPIO, USB presence and load enable">
+          <div class="seq__row">
+            <span class="seq__label">Button</span>
+            <div class="seq__track"><span class="seq__bar" style="--start:10%;--width:30%;--c:var(--teal)"></span></div>
+            <span class="seq__note">high 10–40 ms</span>
+          </div>
+          <div class="seq__row">
+            <span class="seq__label">GPIO</span>
+            <div class="seq__track"><span class="seq__bar" style="--start:20%;--width:55%;--c:var(--green)"></span></div>
+            <span class="seq__note">high 20–75 ms</span>
+          </div>
+          <div class="seq__row">
+            <span class="seq__label">USB</span>
+            <div class="seq__track"><span class="seq__bar" style="--start:50%;--width:10%;--c:var(--gold)"></span></div>
+            <span class="seq__note">present 50–60 ms</span>
+          </div>
+          <div class="seq__row">
+            <span class="seq__label">Load</span>
+            <div class="seq__track"><span class="seq__bar" style="--start:30%;--width:40%;--c:var(--ink)"></span></div>
+            <span class="seq__note">2 A · on 30–70 ms</span>
+          </div>
+          <div class="seq__axis" aria-hidden="true">
+            <span></span>
+            <div class="ticks"><span>0</span><span>20</span><span>40</span><span>60</span><span>80</span><span>100 ms</span></div>
+            <span></span>
+          </div>
+        </div>
+        <figure class="figure">
+          <a class="figure__link" href="figures/load_voltage_100ms.png" target="_blank" rel="noopener">
+            <img src="figures/load_voltage_100ms.png" alt="V(Load) over 100 ms: rises to 4.20 V at the button, sags to 3.61 V with 2 A, rises to 3.82 V on USB, dips to 3.49 V at USB removal, returns to 4.20 V, then decays." decoding="async">
+          </a>
+          <figcaption><strong>V(Load), shipped 2 A / 25 °C</strong> — an actual LTspice run of <span class="mono">shipped_25C.cir</span>, not interpolated points.</figcaption>
+        </figure>
+      </div>
+      <div class="kpis">
+        <div class="kpi kpi--gold"><strong>7.5 A</strong><span>peak 10 ms surge (2 A deck, 25 °C)</span></div>
+        <div class="kpi kpi--teal"><strong>3.49 V</strong><span>worst rail minimum at 60 ms, 25 °C</span></div>
+        <div class="kpi kpi--red"><strong>2.55 A</strong><span>USB inrush at 50 °C through 301 mΩ</span></div>
+        <div class="kpi kpi--green"><strong>5.4 nA</strong><span>standby, latch off, before and after</span></div>
+      </div>
+      <p class="takeaway">A 220 µF bank and a passive gate bias replace the comparator, the soft-start and the firmware.</p>
+    </div>
+  </section>
+
+  <!-- 07 ---------------------------------------------------------------- -->
+  <section class="slide" id="slide-7" aria-label="Efficiency">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">Efficiency</p>
+        <h2>The battery path is fine. The USB path is not.</h2>
+        <p class="lede">Same 1 A — USB loses more, and delivers 4.22 V vs 3.91 V. Efficiency is the fair comparison.</p>
+      </header>
+      <div class="split split--narrow">
+        <figure class="figure">
+          <a class="figure__link" href="figures/efficiency_split.png" target="_blank" rel="noopener">
+            <img src="figures/efficiency_split.png" alt="Bar chart at 1 A / 25 °C: battery PMOS 193 mW, D9 430 mW, USB cable 302 mW." decoding="async">
+          </a>
+          <figcaption><strong>Loss by element at 1 A / 25 °C.</strong> V(Load): 3.91 V battery, 4.22 V USB.</figcaption>
+        </figure>
+        <div class="stack">
+          <div class="table-wrap">
+            <table>
+              <caption>Efficiency and output voltage by path</caption>
+              <thead><tr><th>Path</th><th class="num">V(Load)</th><th class="num">Element loss</th><th class="num">Circuit</th><th class="num">Source</th></tr></thead>
+              <tbody>
+                <tr><td>Battery, 1 A / 25 °C</td><td class="num">3.906 V</td><td class="num">193 mW</td><td class="num">94.9 %</td><td class="num">92.6 %</td></tr>
+                <tr><td>Battery, 2 A / 50 °C</td><td class="num">3.573 V</td><td class="num">851 mW</td><td class="num">89.1 %</td><td class="num">84.8 %</td></tr>
+                <tr><td>USB, 1 A / 25 °C</td><td class="num">4.216 V</td><td class="num">430 mW</td><td class="num">88.5 %</td><td class="num">83.1 %</td></tr>
+                <tr><td>USB, 2 A / 50 °C</td><td class="num">3.880 V</td><td class="num">828 mW</td><td class="num">87.7 %</td><td class="num">77.1 %</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="fine">At 1 A USB delivers <strong>4.216 W</strong> at 4.216 V; the battery delivers <strong>3.906 W</strong> at 3.906 V. The higher output voltage explains part of the larger loss; the efficiency columns normalise for it — <strong>83.1 % vs 92.6 %</strong>.</p>
+        </div>
+      </div>
+      <p class="takeaway">The USB penalty is the Schottky plus the harness — not the PMOS pair. No transistor swap fixes it.</p>
+    </div>
+  </section>
+
+  <!-- 08 ---------------------------------------------------------------- -->
+  <section class="slide" id="slide-8" aria-label="Temperature drives a bias collapse">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">Temperature stability</p>
+        <h2>Temperature drives a bias collapse</h2>
+        <p class="lede">D9's reverse leakage rises with temperature and lifts the gate node. No heatsink can restore gate bias.</p>
+      </header>
+      <div class="split">
+        <figure class="figure">
+          <a class="figure__link" href="figures/combined_mech.png" target="_blank" rel="noopener">
+            <img src="figures/combined_mech.png" alt="Two charts: V(VUSB) rises with temperature, and VGS of the Q3/Q4 pair falls; the shipped 470 ohm bleed stays lower than the rejected 1.1 kohm." decoding="async">
+          </a>
+          <figcaption><strong>D9 leakage lifts VUSB; the gate drive collapses.</strong> Stiff gate is the dashed diagnostic line.</figcaption>
+        </figure>
+        <div class="stack">
+          <ol class="steps">
+            <li><strong>D9 reverse leakage</strong><span>rises with temperature and charges the gate node.</span></li>
+            <li><strong>V(VUSB) floats up</strong><span>the only path down is R13.</span></li>
+            <li><strong>|VGS| collapses</strong><span>the pair loses overdrive and conducts worse.</span></li>
+            <li><strong>Drop rises</strong><span>more reverse voltage, more leakage — self-limiting, then catastrophic.</span></li>
+          </ol>
+          <p class="fine">At 50 °C: <strong>0.62 V with 470 Ω</strong>, <strong>1.28 V with 1.1 kΩ</strong>. Held stiff, the pair is <strong>516 mW at 25 °C</strong> and <strong>568 mW at 85 °C</strong> — the silicon's own temperature coefficient is only about 10 %.</p>
+        </div>
+      </div>
+      <p class="takeaway">The trigger is thermal. The failure mechanism is electrical — and the bleed sets the operating point.</p>
+    </div>
+  </section>
+
+  <!-- 09 ---------------------------------------------------------------- -->
+  <section class="slide" id="slide-9" aria-label="The node that floats">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">SS34 reverse leakage</p>
+        <h2>The node that floats</h2>
+        <p class="lede">When USB is absent, D9 is reverse-biased and VUSB is the only gate-bias node.</p>
+      </header>
+      <div class="split split--wide">
+        <figure class="figure">
+          <a class="figure__link" href="figures/ss34_leakage_collapse.jpg" target="_blank" rel="noopener">
+            <img src="figures/ss34_leakage_collapse.jpg" alt="KiCad schematic with the VUSB gate node highlighted in magenta while D9 is reverse-biased." decoding="async">
+          </a>
+          <figcaption><strong>SS34_leakage_collapse — the VUSB net in magenta while D9 is reverse-biased.</strong> This is the Q3/Q4 gate-bias node, and the one to probe on the bench.</figcaption>
+        </figure>
+        <div class="stack">
+          <p class="kicker">The highlighted net</p>
+          <ul class="bullets">
+            <li>Magenta net = <strong>VUSB</strong>, the Q3/Q4 gate node.</li>
+            <li>D9 reverse leakage is the only current into it; <strong>R13</strong> is the only path down.</li>
+            <li>At 50 °C: <strong>0.52 mA</strong> into the node → <strong>0.615 V with 470 Ω</strong>; 1.28 V with 1.1 kΩ.</li>
+            <li>Bench check: <strong>V(VUSB) at 50 °C</strong>, predicted 0.615 V.</li>
+          </ul>
+          <p class="fine">Same board as the reference; only the net is highlighted. That is the node to probe.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 ---------------------------------------------------------------- -->
+  <section class="slide" id="slide-10" aria-label="One resistor sets the operating point">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">The fix</p>
+        <h2>One resistor sets the operating point</h2>
+        <p class="lede">R13 is the only thermal design knob, and it is non-monotonic: above 2.2 kΩ, bigger is worse.</p>
+      </header>
+      <div class="split">
+        <figure class="figure">
+          <a class="figure__link" href="figures/r13_tradeoff.png" target="_blank" rel="noopener">
+            <img src="figures/r13_tradeoff.png" alt="Q4 junction at 2 A / 50 °C: 470 ohm 87.3 °C nominal and 138.9 °C at 5x leakage; 733 ohm and 1.1 kohm collapse at 5x." decoding="async">
+          </a>
+          <figcaption><strong>Q4 junction at 2 A / 50 °C</strong>, nominal versus 5× leakage. The 470 Ω part fails hot, not dead.</figcaption>
+        </figure>
+        <div class="stack">
+          <div class="kpis kpis--two">
+            <div class="kpi kpi--teal"><strong>45 °C</strong><span>of junction against the old 2.2 kΩ</span></div>
+            <div class="kpi kpi--green"><strong>10 °C</strong><span>ambient headroom under the 100 °C rule</span></div>
+            <div class="kpi kpi--gold"><strong>5×</strong><span>leakage error survived at 139 °C — still 2 A</span></div>
+            <div class="kpi kpi--red"><strong>1 cent</strong><span>one BOM line; 39 mW on USB</span></div>
+          </div>
+          <p class="fine">733 Ω and 1.1 kΩ look better on paper and collapse at a 5× leakage error: 318 °C and 370 °C, with the pair no longer able to pass 2 A.</p>
+          <p class="fine"><strong>The 470 Ω part is not the lowest-loss choice. It is the only one whose failure mode is a hot board rather than a dead rail.</strong></p>
+        </div>
+      </div>
+      <p class="takeaway">Choose the resistor for the direction it fails, not for the nominal junction.</p>
+    </div>
+  </section>
+
+  <!-- 11 ---------------------------------------------------------------- -->
+  <section class="slide" id="slide-11" aria-label="Thermal verdict">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">Thermal verdict</p>
+        <h2>The 2 A corner is inside the envelope</h2>
+        <p class="lede">With the 470 Ω bleed, every junction limit is reached above 50 °C ambient.</p>
+      </header>
+      <div class="split">
+        <figure class="figure">
+          <a class="figure__link" href="figures/combined_tj.png" target="_blank" rel="noopener">
+            <img src="figures/combined_tj.png" alt="Q4 junction versus ambient for 470 ohm, 1.1 kohm and 2.2 kohm; the shipped 470 ohm reaches 87 °C at 50 °C ambient and 150 °C at about 83 °C ambient." decoding="async">
+          </a>
+          <figcaption><strong>Q4 junction across the envelope.</strong> The shaded band is 0–50 °C.</figcaption>
+        </figure>
+        <div class="stack">
+          <p class="big">87.3 °C<span>Q4 at 2 A / 50 °C ambient, first-order</span></p>
+          <div class="table-wrap">
+            <table>
+              <caption>Ambient where each junction limit is reached</caption>
+              <thead><tr><th>Limit</th><th class="num">Ambient</th><th class="num">Headroom at 50 °C</th></tr></thead>
+              <tbody>
+                <tr><td>100 °C conservative</td><td class="num">60.0 °C</td><td class="num">10.0 °C</td></tr>
+                <tr><td>125 °C industrial</td><td class="num">73.9 °C</td><td class="num">23.9 °C</td></tr>
+                <tr><td>150 °C absolute</td><td class="num">83.4 °C</td><td class="num">33.4 °C</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="fine">Assembled XR5P04 boards are qualified at <strong>1 A</strong>: 60 °C typical, 74 °C at the worst-case threshold, both at 50 °C ambient. The 2 A point returns with the AO3401A batch.</p>
+        </div>
+      </div>
+      <p class="takeaway">The limit that matters is a gate-bias limit, and the bleed moves it outside the envelope.</p>
+    </div>
+  </section>
+
+  <!-- 12 ---------------------------------------------------------------- -->
+  <section class="slide" id="slide-12" aria-label="Order inversion">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">Circuit 5B</p>
+        <h2>Inverting the pair changes nothing</h2>
+        <p class="lede">The smallest possible inversion: Q3's drain and source exchanged, everything else untouched.</p>
+      </header>
+      <div class="split split--wide">
+        <div class="table-wrap">
+          <table class="table--compact">
+            <caption>Pair loss, as built versus reversed</caption>
+            <thead><tr><th>Case</th><th class="num">As built</th><th class="num">Reversed</th><th class="num">Difference</th></tr></thead>
+            <tbody>
+              <tr><td>1 A / 25 °C</td><td class="num">129.6 mW</td><td class="num">129.6 mW</td><td class="num">0.0 mW</td></tr>
+              <tr><td>1 A / 50 °C</td><td class="num">142.0 mW</td><td class="num">142.0 mW</td><td class="num">0.0 mW</td></tr>
+              <tr><td>2 A / 25 °C</td><td class="num">533.0 mW</td><td class="num">531.9 mW</td><td class="num">−1.1 mW</td></tr>
+              <tr><td>2 A / 50 °C</td><td class="num">589.1 mW</td><td class="num">587.7 mW</td><td class="num">−1.5 mW</td></tr>
+              <tr><td>2 A / 85 °C</td><td class="num">1017.4 mW</td><td class="num">1014.0 mW</td><td class="num">−3.4 mW</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="stack">
+          <p class="kicker">Why the A/B is a tie</p>
+          <p class="fine">Q3 carries the same current in either orientation, and the channel resistance does not depend on which end is called the drain. The blocking test agrees to 0.01 % from 2 A to 6 A, including a rail sagged 1.8 V below the cell.</p>
+          <p class="callout"><strong>Keep the PCB common-source order.</strong> Reversing Q3 produces the same circuit, not a trade-off.</p>
+          <p class="fine">The 21 % “win” at 85 °C was the weak-bleed build after its gate drive had failed, with Q6's body diode taking over. With the shipped 470 Ω bleed both builds are <strong>1.01 W</strong> — hot, outside the envelope, but no longer a collapse.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13 ---------------------------------------------------------------- -->
+  <section class="slide" id="slide-13" aria-label="Verdict">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">The answer</p>
+        <h2>Verdict: qualified, with the bleed fixed</h2>
+        <p class="lede">The discrete selector meets 0–50 °C at its qualified load. One assumption remains, and it is measurable.</p>
+      </header>
+      <div class="cards cards--3">
+        <article class="card card--green">
+          <h3>Ships now</h3>
+          <p><strong>XR5P04 · 1 A / 50 °C</strong></p>
+          <p>Q4 at 60 °C typical, 74 °C at the worst-case threshold. 470 Ω R13 fitted. The assembled boards are already inside the envelope.</p>
+        </article>
+        <article class="card card--teal">
+          <h3>Next batch</h3>
+          <p><strong>AO3401A · 2 A / 50 °C</strong></p>
+          <p>Q4 at 87.3 °C, 89.1 % at the circuit, 10 °C of ambient headroom on the conservative 100 °C rule.</p>
+        </article>
+        <article class="card card--gold">
+          <h3>The one assumption</h3>
+          <p><strong>SS34 reverse leakage</strong></p>
+          <p>The model is a hand fit at the datasheet maximum. Bench V(VUSB) at 50 °C is predicted at 0.615 V — the measurement that settles it.</p>
+        </article>
+      </div>
+      <p class="callout">No comparator, no soft-start, no second capacitor bank, no firmware change. One resistor, one BOM line, and 39 mW of static loss on USB.</p>
+      <p class="takeaway">The design was not wrong for its load. It was under-biased for its temperature.</p>
+    </div>
+  </section>
+
+  <!-- 14 ---------------------------------------------------------------- -->
+  <section class="slide" id="slide-14" aria-label="Forward path">
+    <div class="slide__inner">
+      <header class="slide__head">
+        <p class="kicker">If the corner must be qualified</p>
+        <h2>Forward path: delete the bias node</h2>
+        <p class="lede">The integrated mux does not win on loss. It removes the leakage-sensitive node — and the failure mode with it.</p>
+      </header>
+      <div class="table-wrap">
+        <table class="table--compact">
+          <caption>Discrete selector versus TPS2121 and LM66200</caption>
+          <thead><tr><th></th><th>Discrete, as shipped</th><th>TI TPS2121</th><th>TI LM66200</th></tr></thead>
+          <tbody>
+            <tr><td>Loss at 2 A / 50 °C</td><td>851 mW battery / 832 mW USB</td><td>224 mW</td><td>160 mW</td></tr>
+            <tr><td>Efficiency, circuit</td><td>89.1 %</td><td>≈ 93.7 %</td><td>≈ 94.5 %</td></tr>
+            <tr><td>Junction at 50 °C</td><td>87.3 °C (Q4)</td><td>≈ 66 °C</td><td>≈ 78 °C</td></tr>
+            <tr><td>Quiescent</td><td>5.4 nA standby</td><td>300 µA running</td><td>1.32 µA</td></tr>
+            <tr><td>Range / current</td><td>4.2 V cell / 5 V USB</td><td>2.7–22 V / 4.5 A</td><td>1.6–5.5 V / 2.5 A</td></tr>
+            <tr><td>Protection</td><td>none</td><td>ILIM · OV · PR1</td><td>none</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fine">Keep the discrete for 1 A on the assembled boards: it is already on the assembly and it meets the envelope. Fit the TPS2121 where 2 A must be qualified, or where 22 V / 4.5 A / current limit matter. The LM66200 is the lower-loss, lower-Iq, half-price part at 1 A — its 2.5 A ceiling is the only reason it is not the default.</p>
+      <p class="takeaway">The IC removes the leakage-sensitive node — and the failure mode with it.</p>
+      <p class="footer-links">
+        <a href="../Load%20decoupler%20and%20voltage%20source%20selector%20circuit%20-%20combined%20report.PDF">Combined report</a>
+        <span>·</span>
+        <a href="../report/data/05_combined_shipped.json">Shipped data</a>
+        <span>·</span>
+        <a href="README.md">Markdown version</a>
+        <span>·</span>
+        <a href="PMOS%20load%20switcher%20-%20abstract%20showcase.pdf">PDF deck</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<div class="chrome">
+  <nav class="nav" aria-label="Slide navigation">
+    <button class="nav__btn" id="prev" type="button" aria-label="Previous slide">‹</button>
+    <p class="nav__count" aria-live="polite"><span id="current">01</span><span class="nav__slash">/</span><span id="total">14</span></p>
+    <button class="nav__btn" id="next" type="button" aria-label="Next slide">›</button>
+  </nav>
+  <p class="hint" id="hint">Swipe · or use ← →</p>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

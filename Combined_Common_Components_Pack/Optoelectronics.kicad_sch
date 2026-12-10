@@ -2565,7 +2565,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2297.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=FlZaAQIDFQIIVF1WFVJdUABRRAdXBlUHRwMKUlFfFFIxVlNfQlFcV1VWTlFcVzsOAxUeFF5JWBYZEEoKFBINSQcJGk4eFQsCAgIaSgADAwAHC0slT1VcUlJIHxUDCw%3D%3D"
 			(at 91.44 35.56 0)
 			(effects
 				(font

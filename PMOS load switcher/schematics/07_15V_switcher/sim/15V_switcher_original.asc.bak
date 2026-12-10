@@ -1,0 +1,174 @@
+Version 4.1
+SHEET 1 1968 1632
+WIRE 624 -32 608 -32
+WIRE 608 0 608 -32
+WIRE 608 0 416 0
+WIRE 624 0 608 0
+WIRE 768 0 720 0
+WIRE 784 0 768 0
+WIRE 960 0 880 0
+WIRE 1120 0 960 0
+WIRE 1200 0 1120 0
+WIRE 750 48 704 48
+WIRE 752 48 750 48
+WIRE 800 48 752 48
+WIRE 1120 48 1120 0
+WIRE 1200 48 1200 0
+WIRE 416 64 416 0
+WIRE 432 64 416 64
+WIRE 752 64 752 48
+WIRE 960 64 752 64
+WIRE 416 80 416 64
+WIRE 752 96 752 64
+FLAG 416 160 0
+FLAG 1120 128 0
+FLAG 1200 112 0
+FLAG 1120 0 Load
+FLAG 1200 0 Load
+FLAG 750 48 VUSB
+FLAG 416 0 V_Batt
+FLAG 720 304 VUSB
+FLAG 720 384 Load
+FLAG 1216 320 VUSB
+FLAG 1216 400 V2P
+FLAG 1168 384 CTRL
+FLAG 1168 336 0
+FLAG 1312 320 VUSB
+FLAG 1312 384 0
+FLAG 912 320 V2P
+FLAG 912 400 0
+FLAG 1024 320 CTRL
+FLAG 1024 400 0
+FLAG 752 176 0
+FLAG 624 -32 Q3D
+FLAG 768 0 MID
+SYMBOL voltage 416 64 R0
+WINDOW 0 -35 2 Left 2
+WINDOW 3 -54 136 Left 2
+WINDOW 123 0 0 Left 0
+WINDOW 39 -50 -10 VRight 2
+SYMATTR InstName V1
+SYMATTR Value {Vbatt}
+SYMATTR SpiceLine Rser=30m
+SYMBOL pmos 624 48 R270
+WINDOW 0 -7 30 VRight 2
+WINDOW 3 106 -3 VRight 2
+SYMATTR InstName Q3
+SYMATTR Value AO3401A
+SYMBOL pmos 880 48 M270
+WINDOW 0 73 66 VLeft 2
+WINDOW 3 101 113 VLeft 2
+SYMATTR InstName Q4
+SYMATTR Value AO3401A
+SYMBOL schottky 976 64 R180
+WINDOW 0 32 -16 Left 2
+WINDOW 3 32 16 Left 2
+SYMATTR InstName D9
+SYMATTR Value SS34
+SYMATTR Description Diode
+SYMATTR Type diode
+SYMBOL bi 1120 48 R0
+WINDOW 0 -41 -6 Left 2
+WINDOW 3 1 121 Left 2
+SYMATTR InstName B1
+SYMATTR Value I=IloadUV(V(Load))
+SYMBOL cap 1184 48 R0
+WINDOW 0 56 -16 Left 2
+WINDOW 3 56 16 Left 2
+SYMATTR InstName Cout
+SYMATTR Value 220µ
+SYMBOL res 704 288 R0
+WINDOW 0 -56 40 Right 2
+WINDOW 3 -56 76 Right 2
+SYMATTR InstName Rfb
+SYMATTR Value 1k
+SYMBOL sw 1216 304 R0
+WINDOW 0 -58 -14 Left 2
+WINDOW 3 0 160 Left 2
+SYMATTR InstName S1
+SYMATTR Value SW1
+SYMATTR Description USB plug switch
+SYMBOL cap 1296 320 R0
+WINDOW 0 40 8 Left 2
+WINDOW 3 40 56 Left 2
+SYMATTR InstName Cport
+SYMATTR Value {Cport}
+SYMBOL voltage 912 304 R0
+WINDOW 0 -40 0 Right 2
+WINDOW 3 0 128 Left 2
+WINDOW 123 0 0 Left 0
+WINDOW 39 0 152 Left 2
+SYMATTR InstName V2
+SYMATTR Value 5
+SYMATTR SpiceLine Rser=50m
+SYMBOL voltage 1024 304 R0
+WINDOW 0 0 128 Left 2
+WINDOW 3 -143 203 Left 2
+WINDOW 123 -1000 -1000 Left 0
+WINDOW 39 -1000 -1000 Left 2
+SYMATTR InstName Vplug
+SYMATTR Value PWL(0 0 1m 0 1.0001m 1 151m 1 151.0001m 0)
+SYMBOL res 736 80 R0
+WINDOW 0 109 34 Right 2
+WINDOW 3 91 62 Right 2
+SYMATTR InstName R13
+SYMATTR Value 2.2k
+TEXT -1216 -160 Left 2 ;Load switcher: 3 P switches, M4 latch, low standby.
+TEXT -1216 -144 Left 2 ;M3 battery strangle; M1/M2 back-to-back; M4 gate latch from SW2/GPIO.
+TEXT -1216 -128 Left 2 ;USB present: M1/M2 off; USB via D1; battery isolated.
+TEXT -1216 -112 Left 2 ;USB absent / M4 on: M3/M1/M2 on; battery to load.
+TEXT -1216 -96 Left 2 ;M4 off: M3/M1/M2 off; battery isolated; leakage pA.
+TEXT -1216 -80 Left 2 ;Rfb1/Rfb 100k set M1/M2 gate ~2V when USB absent.
+TEXT -1216 -64 Left 2 !.lib models\\AO3401A.lib
+TEXT -1216 -48 Left 2 !.lib models\\SS34.lib
+TEXT -1216 -32 Left 2 !.lib models\\BC558.lib
+TEXT -1216 -16 Left 2 !.lib models\\2N7002.lib
+TEXT -1216 0 Left 2 !.param Vbatt=4.2
+TEXT -1216 16 Left 2 !.param Iload=1
+TEXT -1216 32 Left 2 !.param Cport=10n
+TEXT -1216 48 Left 2 !.step param Iload list 1 2
+TEXT -1216 64 Left 2 !.step temp list 25 85
+TEXT -1216 64 Left 2 !.tran 0 200m 0 0.5u
+TEXT -1216 80 Left 2 !.options plotwinsize=0
+TEXT -1216 96 Left 2 !.model SW1 SW(Ron=50m Roff=1G Vt=0.5 Vh=0.1)
+TEXT -1216 112 Left 2 !.model SW2 SW(Ron=50m Roff=1G Vt=0.5 Vh=0.1)
+TEXT -1216 128 Left 2 !.func IloadUV(x) Iload*0.5*(1+tanh((x-2.7)/0.1))
+TEXT -1216 144 Left 2 !.model BZX84C3V3 D(Is=1e-14 N=1.1 Rs=5 Bv=3.3 Ibv=5m Cjo=100p M=0.5)
+TEXT -1216 160 Left 2 !.meas tran Ibatt_shelf FIND I(V1) AT=0.5m
+TEXT -1216 176 Left 2 !.meas tran Im3_shelf FIND Id(M3) AT=0.5m
+TEXT -1216 192 Left 2 !.meas tran Im1_shelf FIND Id(M1) AT=0.5m
+TEXT -1216 208 Left 2 !.meas tran Im2_shelf FIND Id(M2) AT=0.5m
+TEXT -1216 224 Left 2 !.meas tran Id1_shelf FIND I(D1) AT=0.5m
+TEXT -1216 240 Left 2 !.meas tran Ir4_shelf FIND I(R4) AT=0.5m
+TEXT -1216 256 Left 2 !.meas tran Irfb1_shelf FIND I(Rfb1) AT=0.5m
+TEXT -1216 272 Left 2 !.meas tran Irfb_shelf FIND I(Rfb) AT=0.5m
+TEXT -1216 288 Left 2 !.meas tran Id5_shelf FIND I(D5) AT=0.5m
+TEXT -1216 304 Left 2 !.meas tran Im4_shelf FIND Id(M4) AT=0.5m
+TEXT -1216 320 Left 2 !.meas tran Ib1_shelf FIND I(B1) AT=0.5m
+TEXT -1216 336 Left 2 !.meas tran Vload_shelf FIND V(Load) AT=0.5m
+TEXT -1216 352 Left 2 !.meas tran Vds_m3_on FIND (V(V_Batt)-V(M1D)) AT=155m
+TEXT -1216 368 Left 2 !.meas tran Vds_m1_on FIND (V(M1D)-V(MID)) AT=155m
+TEXT -1216 384 Left 2 !.meas tran Vds_m2_on FIND (V(MID)-V(Load)) AT=155m
+TEXT -1216 400 Left 2 !.meas tran Id_m3_on FIND Id(M3) AT=155m
+TEXT -1216 416 Left 2 !.meas tran Id_m1_on FIND Id(M1) AT=155m
+TEXT -1216 432 Left 2 !.meas tran Id_m2_on FIND Id(M2) AT=155m
+TEXT -1216 448 Left 2 !.meas tran Vload_on FIND V(Load) AT=155m
+TEXT -1216 464 Left 2 !.meas tran Ibatt_on FIND I(V1) AT=155m
+TEXT -1216 480 Left 2 !.meas tran Ibatt_off FIND I(V1) AT=199m
+TEXT -1216 496 Left 2 !.meas tran Vg3_shelf FIND V(M3G) AT=0.5m
+TEXT -1216 512 Left 2 !.meas tran Vg12_shelf FIND V(VUSB) AT=0.5m
+TEXT -1216 528 Left 2 !.meas tran P_m3_on FIND (V(V_Batt)-V(M1D))*(-Id(M3)) AT=155m
+TEXT -1216 544 Left 2 !.meas tran P_m1_on FIND (V(M1D)-V(MID))*Id(M1) AT=155m
+TEXT -1216 560 Left 2 !.meas tran P_m2_on FIND (V(MID)-V(Load))*(-Id(M2)) AT=155m
+TEXT -1216 576 Left 2 !.meas tran P_total_on PARAM P_m3_on+P_m1_on+P_m2_on
+TEXT -1216 592 Left 2 !.meas tran Vn001_2 FIND V(N001) AT=2m
+TEXT -1216 608 Left 2 !.meas tran Vn001_5 FIND V(N001) AT=5m
+TEXT -1216 624 Left 2 !.meas tran Vn001_155 FIND V(N001) AT=155m
+TEXT -1216 640 Left 2 !.meas tran Vm3g_155 FIND V(M3G) AT=155m
+TEXT -1216 656 Left 2 !.meas tran Vgpio_155 FIND V(GPIO) AT=155m
+TEXT -1216 672 Left 2 !.meas tran Vp002_155 FIND V(P002) AT=155m
+TEXT -1216 688 Left 2 !.meas tran Vp003_155 FIND V(P003) AT=155m
+TEXT -1216 704 Left 2 !.meas tran Vn003_155 FIND V(N003) AT=155m
+TEXT -1216 720 Left 2 !.meas tran Im4_155 FIND Id(M4) AT=155m
+TEXT -1216 736 Left 2 !.meas tran Id2_155 FIND I(D2) AT=155m
+TEXT -1216 752 Left 2 !.meas tran Id3_155 FIND I(D3) AT=155m

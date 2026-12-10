@@ -1,0 +1,150 @@
+# Publishing notes — PMOS load switcher
+
+Status: **12 November 2026.** The folder is trimmed for publication.
+
+| | Before | After |
+|---|---:|---:|
+| Files | 1,097 | **252** |
+| Size | 1,129 MB | **21.3 MB** |
+| LTspice binary data | 1,112 MB | 0 |
+
+The 77 % reduction in file count is mostly the 802 generated `.cir` / `.log`
+decks, now compressed into five small ZIPs; the 98.1 % reduction in size is the
+`.raw` waveform data, which is regenerable by re-running the `.asc` schematics.
+
+## What is published
+
+| Path | Files | Size | Contents |
+|---|---:|---:|---|
+| `showcase/` | 15 | 6.1 MB | Markdown, PDF, multi-file HTML deck and 2.3 MB single-file deck + figures |
+| `schematics/` | 156 | 5.7 MB | `.asc` sources, per-circuit READMEs, plots, CSVs, JSON summaries, model copies |
+| `References/` | 11 | 3.5 MB | Echoes_V2 schematic/PDF/BOM and the reference imagery |
+| `tools/` | 27 | 0.3 MB | Report/presentation builders, web bundler, case generators, analysis and the trim script |
+| `report/` | 20 | 0.4 MB | `data/` (5 JSON), `figures/` (3 PNG), `sim/` decks + models |
+| `models/`, `examples/` | 12 | <0.1 MB | Shared source models and fitting CSVs |
+| `archive/` | 6 | 1.3 MB | Five ZIPs of generated decks + the restore README |
+| `waveforms/` | 1 | — | Regeneration notes only |
+| Root | 4 | 4.0 MB | `README.md`, `COMBINED_REPORT_NOTES.md`, combined report PDF, this file |
+
+The publishable deliverables are the root `README.md` (technical index), the
+combined report PDF, and `showcase/` (Markdown, PDF, multi-file HTML deck and
+single-file HTML deck).
+
+## What was archived
+
+Everything in `archive/` is generated and reproducible from `tools/`:
+
+| Archive | Entries |
+|---|---:|
+| `cases_report.zip` | 454 |
+| `cases_05D_sim.zip` | 144 |
+| `cases_05C_sim.zip` | 92 |
+| `logs_07_15V.zip` | 66 |
+| `cases_07_sim.zip` | 46 |
+
+See [`archive/README.md`](archive/README.md) for restore commands and the
+pre-migration path caveat.
+
+## What was deleted
+
+| Deleted | Count | Size | Why |
+|---|---:|---:|---|
+| `.raw` / `.op.raw` / `.log.raw` | 29 | 1,112.4 MB | Binary waveforms; regenerate by running the `.asc` |
+| `.db` | 13 | 0.3 MB | LTspice plot cache |
+| `__pycache__` (`.pyc`) | 5 | 0.1 MB | Python bytecode |
+| `tmp_compare_05/`, `tmp_compare_05B/` | 26 | 598 MB | Scratch copies whose logs aborted on a stale `.meas`; no measurements |
+| `_acl_recovery/` | 3 | 0.1 MB | One-off Windows permission repair record, not part of the study |
+| `report/_p2.png`, `_p13.png` | 2 | 0.3 MB | Page-proof renders |
+| `showcase/_preview/` | 11 | 0.6 MB | Slide previews used for layout proofing |
+
+The 29 waveform files included the six `waveforms/*.raw` dumps, the twelve
+05C case dumps and the two 299 MB scratch dumps. None was read by any script
+that produced the published numbers.
+
+## Stash candidates (if an even smaller set is wanted)
+
+The full 252-file set is the useful evidence set. If the repository should carry
+only the shipped 4.2 V story, these are the clean cuts, in order of preference:
+
+| Candidate | Files | Size | Trade-off |
+|---|---:|---:|---|
+| `schematics/07_15V_switcher/`, `08_15V_switcher_gpio/` + their two ZIPs | 23 + 2 | 0.5 MB | A separate 15 V / lead-acid derivative with its own README; not part of the 4.2 V argument |
+| `schematics/01_*`, `02_*`, `03_*` | 45 | 0.6 MB | Exploration lineage; no number in the report depends on them |
+| `schematics/05_*`, `05B_*`, `05E_*` | 19 | <0.1 MB | Stubs / placeholder; 5B's question is answered in `05C` and the report |
+| `report/sim/` | 12 | <0.1 MB | Netlists and model copies used to generate `report/cases` (now archived) |
+| 89 per-folder `models/*.lib` copies | 89 | <0.1 MB | Functional: each `.asc` resolves `.lib models\...` relative to its own folder. Do not drop without editing the `.asc` files |
+
+Recommendation: **keep all 252.** The first three cuts save about 1.2 MB and 90
+files, but remove the 15 V study and the design history that explains how the
+circuit arrived at 470 Ω.
+
+## Git guidance
+
+All files are currently untracked. From the repository root:
+
+```powershell
+git add "PMOS load switcher"
+```
+
+adds 252 paths (versus 1,097 before the trim). To publish only the core study and
+stash the 15 V branch:
+
+```powershell
+git add "PMOS load switcher"
+git stash push -u -- "PMOS load switcher/schematics/07_15V_switcher" `
+                    "PMOS load switcher/schematics/08_15V_switcher_gpio" `
+                    "PMOS load switcher/archive/cases_07_sim.zip" `
+                    "PMOS load switcher/archive/logs_07_15V.zip"
+```
+
+Check `git status --short --untracked-files=all "PMOS load switcher"` before
+committing; the 252-file count is the intended publish set.
+
+## Reproduce the deliverables
+
+The report and PDF deck rebuild from the committed JSON/PNGs **without LTspice**.
+The multi-file HTML deck is static: `showcase/index.html`,
+`showcase/styles.css`, `showcase/app.js`, with the same `showcase/figures/`.
+The single-file deck is generated by the bundler:
+
+```powershell
+python tools/build_combined_report.py      # 16-page A4 report (includes §5b, 05F)
+python tools/make_showcase_figures.py      # r13_tradeoff.png, efficiency_split.png
+python tools/build_presentation.py         # 14-page 16:9 PDF deck
+python tools/bundle_web_deck.py            # showcase/PMOS-load-switcher.html
+# web deck: cd showcase; python -m http.server 8000
+```
+
+`load_voltage_100ms.png` is the one captured analog figure: it is plotted from
+the LTspice raw of `shipped_25C` (2 A / 25 °C, 470 Ω). To regenerate it, run that
+deck from `archive/cases_report.zip` and pass the raw:
+
+```powershell
+python tools/make_showcase_figures.py --voltage-raw .\shipped_25C.raw
+```
+
+Regenerating the underlying data needs LTspice and the archived decks:
+
+```powershell
+Expand-Archive archive\cases_report.zip -DestinationPath report\cases
+python tools/gen_05_combined_data.py       # shipped 470 Ω family -> report/data/
+python tools/gen_05_bleed_matrix.py        # 470/733/1100 x nominal/5x leakage
+python tools/gen_05_usb_and_order.py       # USB path, events, 5B order
+python tools/build_combined_report.py
+```
+
+## Caveats carried into publication
+
+- **Waveforms are gone by design.** Re-run the `.asc` in LTspice to recreate a
+  `.raw`; the decks contain the exact `.tran` and `.meas` directives.
+- **Archived decks still carry old absolute model paths.** About 255 generated
+  files reference `C:\Users\macha\OneDrive\...\models\...`; repath before
+  re-running. The source `.asc` files use relative paths.
+- **Tj is first-order** (`Tamb + 125 °C/W · P(Q4)`), ignoring self-heating
+  feedback. Every junction number is optimistic.
+- **The SS34 reverse leakage is a hand fit** at the datasheet maximum. The 5×
+  leakage matrix in `report/data/05_combined_bleed.json` bounds that assumption.
+- **The assembled XR5P04 boards are qualified at 1 A**, not 2 A. The 2 A numbers
+  describe the AO3401A next batch.
+- `COMBINED_REPORT_NOTES.md` remains the working record; its earlier
+  "1,126.7 MB / 612 files" snapshot predates this trim.

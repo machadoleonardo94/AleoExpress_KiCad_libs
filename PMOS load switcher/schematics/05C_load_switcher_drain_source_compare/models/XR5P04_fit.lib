@@ -1,0 +1,24 @@
+* XR5P04_FIT -- fitted by tools/fit_models.py
+* Input: examples\xr5p04_id_vds.csv
+* Points: 4   RMS relative RDS error: 4.99%
+* Vto=1.6000 V  Kp=11.651 A/V^2  Rd+Rs=36.26 mOhm
+* Capacitances from command line: Ciss=869 pF Coss=94 pF Crss=69 pF
+.model XR5P04_FIT VDMOS(pchan
++ Rg=3.0
++ Rd=0.0181289
++ Rs=0.0181289
++ Vto=-1.6000
++ Kp=11.6507
++ Cgdmax=2.76e-10
++ Cgdmin=6.9e-11
++ A=1
++ Cgs=8e-10
++ Cjo=5e-11
++ M=0.5
++ Is=1e-11
++ Rb=10m
++ ksubthres=.1
++ mfg=fit
++ Vds=-40.0
++ Ron=0.0658549
++ Qg=8e-09)

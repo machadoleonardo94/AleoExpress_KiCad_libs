@@ -1,0 +1,3 @@
+* 1N4148W -- 100 V / 300 mA fast switching diode, SOD-123
+* Simple LTspice model for the Echoes_V2 D6/D7 parts.
+.model 1N4148W D(Is=2.52n N=1.752 Rs=.568 Cjo=4p M=.4 tt=20n)

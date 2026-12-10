@@ -1,0 +1,120 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\macha\OneDrive\Documentos\LTspice\PMOS decoupler\schematics\04_load_switcher\Load switcher.net
+Start Time: Sat Oct 31 13:42:15 2026
+Options:plotwinsize=0
+solver = Normal
+Maximum thread count: 12
+tnom = 27
+temp = 25
+method = trap
+WARNING: Node n001 is floating.
+
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 2.951 seconds.
+
+Files loaded:
+C:\Users\macha\OneDrive\Documentos\LTspice\PMOS decoupler\schematics\04_load_switcher\Load switcher.net
+C:\Users\macha\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\macha\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\macha\OneDrive\Documentos\LTspice\PMOS decoupler\schematics\04_load_switcher\models\AO3401A.lib
+C:\Users\macha\OneDrive\Documentos\LTspice\PMOS decoupler\schematics\04_load_switcher\models\SS34.lib
+C:\Users\macha\OneDrive\Documentos\LTspice\PMOS decoupler\schematics\04_load_switcher\models\BC558.lib
+C:\Users\macha\OneDrive\Documentos\LTspice\PMOS decoupler\schematics\04_load_switcher\models\2N7002.lib
+C:\Users\macha\OneDrive\Documentos\LTspice\PMOS decoupler\schematics\04_load_switcher\models\1N4148W.lib
+C:\Users\macha\OneDrive\Documentos\LTspice\PMOS decoupler\schematics\04_load_switcher\models\BZV55B3V0.lib
+
+ibatt_5: I(V1) =-5.40835825632e-09 at 0.005
+vload_5: V(Load) =1.44290015669e-05 at 0.005
+vq2g_5: V(Q2_G) =4.15316171711e-05 at 0.005
+vq1g_5: V(Q1_G) =4.19999933243 at 0.005
+vusb_5: V(VUSB) =1.37491624628e-05 at 0.005
+iload_5: I(B1) =0 at 0.005
+ibatt_25: I(V1) =-1.00107979774 at 0.025
+vload_25: V(Load) =3.96431493759 at 0.025
+vq2g_25: V(Q2_G) =2.68271994591 at 0.025
+vq1g_25: V(Q1_G) =0.000211048318306 at 0.025
+vusb_25: V(VUSB) =1.06009209156 at 0.025
+iload_25: I(B1) =1 at 0.025
+iusb_25: I(V2) =-3.94382482227e-09 at 0.025
+ibatt_60: I(V1) =-0.000611523695316 at 0.06
+vload_60: V(Load) =4.47153043747 at 0.06
+vq2g_60: V(Q2_G) =2.68272519112 at 0.06
+vq1g_60: V(Q1_G) =0.000212566665141 at 0.06
+vusb_60: V(VUSB) =4.89977741241 at 0.06
+iload_60: I(B1) =1 at 0.06
+iusb_60: I(V2) =-1.00222718716 at 0.06
+ibatt_85: I(V1) =-4.1999421228e-05 at 0.085
+vload_85: V(Load) =4.47153043747 at 0.085
+vq2g_85: V(Q2_G) =2.68236970901 at 0.085
+vq1g_85: V(Q1_G) =0.000212627142901 at 0.085
+vusb_85: V(VUSB) =4.89977741241 at 0.085
+iload_85: I(B1) =1 at 0.085
+iusb_85: I(V2) =-1.00222718716 at 0.085
+ibatt_110: I(V1) =-1.0005235672 at 0.11
+vload_110: V(Load) =3.96433234215 at 0.11
+vq2g_110: V(Q2_G) =2.68236970901 at 0.11
+vq1g_110: V(Q1_G) =0.000211107471841 at 0.11
+vusb_110: V(VUSB) =1.06009435654 at 0.11
+iload_110: I(B1) =1 at 0.11
+iusb_110: I(V2) =-3.94382482227e-09 at 0.11
+ibatt_120: I(V1) =-1.0005235672 at 0.12
+vload_120: V(Load) =3.96433234215 at 0.12
+vq2g_120: V(Q2_G) =2.68236970901 at 0.12
+vq1g_120: V(Q1_G) =0.000211107471841 at 0.12
+vusb_120: V(VUSB) =1.06009435654 at 0.12
+iload_120: I(B1) =1 at 0.12
+iusb_120: I(V2) =-3.94382482227e-09 at 0.12
+ibatt_130: I(V1) =-4.88182995775e-09 at 0.13
+vload_130: V(Load) =2.35362994266 at 0.13
+vq2g_130: V(Q2_G) =4.15326127608e-05 at 0.13
+vq1g_130: V(Q1_G) =4.19994449615 at 0.13
+vusb_130: V(VUSB) =0.820158380106 at 0.13
+iload_130: I(B1) =0.000979585713922 at 0.13
+iusb_130: I(V2) =-4.18401668867e-09 at 0.13
+ibatt_199: I(V1) =-5.57170584476e-09 at 0.199
+vload_199: V(Load) =2.17803004061 at 0.199
+vq2g_199: V(Q2_G) =4.15316244471e-05 at 0.199
+vq1g_199: V(Q1_G) =4.19998407364 at 0.199
+vusb_199: V(VUSB) =0.790354973761 at 0.199
+iload_199: I(B1) =2.92558771459e-05 at 0.199
+iusb_199: I(V2) =-4.21383106186e-09 at 0.199
+vds_q1_25: (V(V_Batt)-V(Q1_D)) =0.0617370605469 at 0.025
+vds_q3_25: (V(Q1_D)-V(Q3_S)) =0.0714678764343 at 0.025
+vds_q4_25: (V(Q3_S)-V(Load)) =0.0724477767944 at 0.025
+id_q1_25: Id(Q1) =-1.00048184395 at 0.025
+id_q3_25: Id(Q3) =1.00048184395 at 0.025
+id_q4_25: Id(Q4) =-1.00048184395 at 0.025
+p_q1_25: (V(V_Batt)-V(Q1_D))*(-Id(Q1)) =0.0617668081759 at 0.025
+p_q3_25: (V(Q1_D)-V(Q3_S))*Id(Q3) =0.0715023127981 at 0.025
+p_q4_25: (V(Q3_S)-V(Load))*(-Id(Q4)) =0.0724826853173 at 0.025
+p_total_25: P_q1_25+P_q3_25+P_q4_25=0.205751806291
+vds_q1_60: (V(V_Batt)-V(Q1_D)) =0 at 0.06
+vds_q3_60: (V(Q1_D)-V(Q3_S)) =-0.210962772369 at 0.06
+vds_q4_60: (V(Q3_S)-V(Load)) =-0.060585975647 at 0.06
+id_q1_60: Id(Q1) =6.92856706272e-11 at 0.06
+id_q3_60: Id(Q3) =-6.90424357147e-11 at 0.06
+id_q4_60: Id(Q4) =1.20287260419e-10 at 0.06
+p_q1_60: (V(V_Batt)-V(Q1_D))*(-Id(Q1)) =0 at 0.06
+p_q3_60: (V(Q1_D)-V(Q3_S))*Id(Q3) =1.45653836495e-11 at 0.06
+p_q4_60: (V(Q3_S)-V(Load))*(-Id(Q4)) =7.28772103038e-12 at 0.06
+p_total_60: P_q1_60+P_q3_60+P_q4_60=2.18531046799e-11
+vds_q1_85: (V(V_Batt)-V(Q1_D)) =0 at 0.085
+vds_q3_85: (V(Q1_D)-V(Q3_S)) =-0.212131977081 at 0.085
+vds_q4_85: (V(Q3_S)-V(Load)) =-0.0593996047974 at 0.085
+id_q1_85: Id(Q1) =9.83978741789e-12 at 0.085
+id_q3_85: Id(Q3) =-9.6637485466e-12 at 0.085
+id_q4_85: Id(Q4) =6.4760537225e-11 at 0.085
+p_q1_85: (V(V_Batt)-V(Q1_D))*(-Id(Q1)) =0 at 0.085
+p_q3_85: (V(Q1_D)-V(Q3_S))*Id(Q3) =2.04999008521e-12 at 0.085
+p_q4_85: (V(Q3_S)-V(Load))*(-Id(Q4)) =3.84675031763e-12 at 0.085
+p_total_85: P_q1_85+P_q3_85+P_q4_85=5.89674040284e-12
+vds_q1_110: (V(V_Batt)-V(Q1_D)) =0.0617370605469 at 0.11
+vds_q3_110: (V(Q1_D)-V(Q3_S)) =0.0714673995972 at 0.11
+vds_q4_110: (V(Q3_S)-V(Load)) =0.0724475383759 at 0.11
+id_q1_110: Id(Q1) =-1.00048184395 at 0.11
+id_q3_110: Id(Q3) =1.00048184395 at 0.11
+id_q4_110: Id(Q4) =-1.00048184395 at 0.11
+p_q1_110: (V(V_Batt)-V(Q1_D))*(-Id(Q1)) =0.0617668081759 at 0.11
+p_q3_110: (V(Q1_D)-V(Q3_S))*Id(Q3) =0.0715018357312 at 0.11
+p_q4_110: (V(Q3_S)-V(Load))*(-Id(Q4)) =0.0724824467838 at 0.11
+p_total_110: P_q1_110+P_q3_110+P_q4_110=0.205751090691

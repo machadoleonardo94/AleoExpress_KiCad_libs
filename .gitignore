@@ -3,3 +3,9 @@
 /ADS1115_IRU/production/backups
 /XL4001_Load_limiter/XL4001_Load_limiter/XL4001_Load_limiter-backups
 /XL4001_Load_limiter/XL4001_Load_limiter/production/backups
+
+# PMOS load switcher: regenerable LTspice output (see PUBLISHING.md)
+/PMOS load switcher/**/*.raw
+/PMOS load switcher/**/*.db
+/PMOS load switcher/**/*.pyc
+/PMOS load switcher/tools/__pycache__/

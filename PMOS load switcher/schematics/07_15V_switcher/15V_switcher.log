@@ -1,0 +1,59 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\macha\OneDrive\Documentos\LTspice\PMOS decoupler\schematics\07_15V_switcher\15V_switcher.net
+Start Time: Fri Nov  6 14:16:23 2026
+Options:plotwinsize=0
+solver = Normal
+Maximum thread count: 12
+tnom = 27
+temp = 25
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 3.481 seconds.
+
+Files loaded:
+C:\Users\macha\OneDrive\Documentos\LTspice\PMOS decoupler\schematics\07_15V_switcher\15V_switcher.net
+C:\Users\macha\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\macha\AppData\Local\LTspice\lib\cmp\standard.bjt
+C:\Users\macha\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\macha\OneDrive\Documentos\LTspice\PMOS decoupler\schematics\07_15V_switcher\models\AO3401A.lib
+C:\Users\macha\OneDrive\Documentos\LTspice\PMOS decoupler\schematics\07_15V_switcher\models\SS34.lib
+
+ibatt_5: I(V1) =-1 at 0.005
+vload_5: V(Load) =14.0740842819 at 0.005
+vusb_5: V(VUSB) =14.0740842819 at 0.005
+vmid_5: V(MID) =14.1220502853 at 0.005
+vgs_5: (V(VUSB)-V(MID)) =-0.047966003418 at 0.005
+vds3_5: (V(V_Batt)-V(MID)) =0.0479497909546 at 0.005
+vds4_5: (V(MID)-V(Load)) =0.047966003418 at 0.005
+p3_5: (V(V_Batt)-V(MID))*Id(Q3) =0.0479497909546 at 0.005
+p4_5: (V(MID)-V(Load))*(-Id(Q4)) =0.047966003418 at 0.005
+ibatt_49: I(V1) =-1 at 0.049
+ibatt_51: I(V1) =0.986372232437 at 0.051
+ibatt_85: I(V1) =0.986372232437 at 0.085
+vload_85: V(Load) =14.3240976334 at 0.085
+vusb_85: V(VUSB) =14.8013629913 at 0.085
+vmid_85: V(MID) =14.2768516541 at 0.085
+vgs_85: (V(VUSB)-V(MID)) =0.52451133728 at 0.085
+iusb_85: I(V2) =-1.98637223244 at 0.085
+id9_85: I(D9) =1.98589497805 at 0.085
+p3_85: (V(V_Batt)-V(MID))*Id(Q3) =0.0466162322527 at 0.085
+p4_85: (V(MID)-V(Load))*(-Id(Q4)) =0.0466021220848 at 0.085
+ibatt_99: I(V1) =0.986372232437 at 0.099
+ibatt_101: I(V1) =-1 at 0.101
+ibatt_110: I(V1) =-1 at 0.11
+vload_110: V(Load) =14.0740842819 at 0.11
+vgs_110: (V(VUSB)-V(MID)) =-0.047966003418 at 0.11
+p3_110: (V(V_Batt)-V(MID))*Id(Q3) =0.0479497909546 at 0.11
+p4_110: (V(MID)-V(Load))*(-Id(Q4)) =0.047966003418 at 0.11
+ibatt_199: I(V1) =-1 at 0.199
+vload_199: V(Load) =14.0740842819 at 0.199
+vgs_min: MIN((V(VUSB)-V(MID)) )=-0.047966003418 FROM 0 TO 0.2
+vgs_max: MAX((V(VUSB)-V(MID)) )=0.645427703857 FROM 0 TO 0.2
+vds3_max: MAX((V(V_Batt)-V(MID)) )=0.0479497909546 FROM 0 TO 0.2
+vds4_min: MIN((V(MID)-V(Load)) )=-0.0472459793091 FROM 0 TO 0.2
+vds4_max: MAX((V(MID)-V(Load)) )=0.047966003418 FROM 0 TO 0.2
+p3_max: MAX((V(V_Batt)-V(MID))*Id(Q3) )=0.0479497909546 FROM 0 TO 0.2
+p4_max: MAX((V(MID)-V(Load))*(-Id(Q4)) )=0.047966003418 FROM 0 TO 0.2
+vload_min: MIN(V(Load) )=14.0740842819 FROM 0.1 TO 0.11
+ir13_5: I(R13) =4.08221945136e-09 at 0.005
+irfb_5: I(Rfb) =3.27427985525e-10 at 0.005

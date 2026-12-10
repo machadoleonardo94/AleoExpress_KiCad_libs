@@ -1,0 +1,71 @@
+* =====================================================================
+* XR5P04.lib  --  XNRUSEMI XR5P04, P-channel 40 V / 5 A, SOT-23
+* ---------------------------------------------------------------------
+* Simple LTspice VDMOS model for load-switch / ORing simulations.
+*
+* Datasheet setpoints used (25 C, typical unless noted):
+*   BVDSS  = -40 V
+*   ID     = -5 A  (TA = 25 C), -3.6 A (TA = 70 C)
+*   VGS(th)= -1.0 / -1.6 / -2.5 V  (min/typ/max, ID = -250 uA)
+*   RDS(on)= 47 mOhm typ, 55 mOhm max  @ VGS = -10 V, ID = -5 A
+*            62 mOhm typ, 88 mOhm max  @ VGS = -4.5 V, ID = -4 A
+*   Ciss   = 869 pF, Coss = 94 pF, Crss = 69 pF @ VDS = -20 V
+*   Qg     = 17.3 nC, Qgs = 3.2 nC, Qgd = 4.3 nC @ VGS = -10 V
+*   VSD    = -0.8 V typ @ IS = -5.5 A
+*
+* Fit method:
+*   RDS(on) vs VGS was fitted to
+*       RDS = Rd + Rs + 1 / (Kp * (|VGS| - |Vto|))
+*   with Vto = -1.6 V, Kp = 15 A/V^2, Rd + Rs = 39 mOhm.
+*   This reproduces 47 mOhm @ -10 V and 62 mOhm @ -4.5 V.
+*   Cgs/Cgd/Cjo are chosen to reproduce Ciss/Crss/Coss and the
+*   gate-charge order of magnitude.  The saturation current is only
+*   approximate; this model is intended for VDS below ~1 V, which is
+*   the operating region of this load switch.
+*
+* WARNING: this is not a vendor model.  For production sign-off,
+* request the XNRUSEMI SPICE model or fit to measured Id-Vds data
+* with tools/fit_models.py.
+* =====================================================================
+
+.model XR5P04 VDMOS(pchan
++ Rg=3
++ Rd=20m
++ Rs=19m
++ Vto=-1.6
++ Kp=15
++ Cgdmax=400p
++ Cgdmin=70p
++ A=1
++ Cgs=800p
++ Cjo=100p
++ M=0.5
++ Is=10p
++ Rb=10m
++ ksubthres=.1
++ mfg=XNRUSEMI
++ Vds=-40
++ Ron=62m
++ Qg=8n)
+
+* Worst-case threshold / RDS(on) variant for margin checks.
+* VGS(th) max = -2.5 V, RDS(on) max = 88 mOhm @ -4.5 V.
+.model XR5P04_WC VDMOS(pchan
++ Rg=3
++ Rd=30m
++ Rs=28m
++ Vto=-2.5
++ Kp=13
++ Cgdmax=400p
++ Cgdmin=70p
++ A=1
++ Cgs=800p
++ Cjo=100p
++ M=0.5
++ Is=10p
++ Rb=10m
++ ksubthres=.1
++ mfg=XNRUSEMI
++ Vds=-40
++ Ron=88m
++ Qg=8n)

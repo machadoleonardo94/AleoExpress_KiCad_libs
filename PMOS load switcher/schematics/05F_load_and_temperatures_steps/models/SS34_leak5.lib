@@ -1,0 +1,5 @@
+* SS34 leakage variant: Isr = 1m
+.model SS34 D(
++ Is=1u N=1.10 Rs=30m Cjo=250p M=0.5 Vj=0.5
++ Isr=1m Nr=4 Bv=45 Ibv=1u tt=0
++ mfg=MDD type=Schottky)

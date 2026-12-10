@@ -1,0 +1,98 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\macha\OneDrive\Documentos\LTspice\PMOS decoupler\Readable PMOS decoupler.net
+Start Time: Fri Oct 30 23:57:19 2026
+Options:plotwinsize=0
+
+.step temp=25°
+solver = Normal
+Maximum thread count: 12
+tnom = 27
+temp = 25
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step temp=85°
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 7.211 seconds.
+
+Files loaded:
+C:\Users\macha\OneDrive\Documentos\LTspice\PMOS decoupler\Readable PMOS decoupler.net
+C:\Users\macha\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\macha\AppData\Local\LTspice\lib\cmp\standard.bjt
+C:\Users\macha\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\macha\OneDrive\Documentos\LTspice\PMOS decoupler\models\AO3401A.lib
+C:\Users\macha\OneDrive\Documentos\LTspice\PMOS decoupler\models\SS34.lib
+C:\Users\macha\OneDrive\Documentos\LTspice\PMOS decoupler\models\BC558.lib
+C:\Users\macha\OneDrive\Documentos\LTspice\PMOS decoupler\models\2N7002.lib
+
+
+Measurement: ibatt_on
+  step	I(V1) 	at
+     1	-1.00002229214	0.0005
+     2	-1.00002455711	0.0005
+
+Measurement: vload_on
+  step	V(Load) 	at
+     1	4.0461807251	0.0005
+     2	4.03558588028	0.0005
+
+Measurement: t_plugin
+  step	I(V1)=-0.05 
+     1	0.00100147136913
+     2	0.00100136179525
+
+Measurement: vload_usb
+  step	V(Load) 	at
+     1	4.46975946426	0.149
+     2	4.62903833389	0.149
+
+Measurement: iusb_on
+  step	I(V2) 	at
+     1	-1.02018547058	0.149
+     2	-1.02919232845	0.149
+
+Measurement: ibatt_usb
+  step	I(V1) 	at
+     1	2.30291522704e-09	0.149
+     2	2.07231318073e-08	0.149
+
+Measurement: t_unplug
+  step	I(V1)=-0.05 
+     1	0.151038589703
+     2	0.151053395784
+
+Measurement: t_batt
+  step	I(V1)=-0.9 
+     1	0.151114901287
+     2	0.151134995487
+
+Measurement: vload_off
+  step	V(Load) 	at
+     1	4.0461807251	0.199
+     2	4.03558588028	0.199
+
+Measurement: vusb_off
+  step	V(VUSB) 	at
+     1	4.03815031052	0.199
+     2	4.0349354744	0.199
+
+Measurement: vg_off
+  step	V(G) 	at
+     1	0.00404491812501	0.199
+     2	0.00405715346644	0.199
+
+Measurement: vload_plug_min
+  step	MIN(V(Load) )	FROM	TO
+     1	4.0461807251	0.001	0.0011
+     2	4.03558588028	0.001	0.0011
+
+Measurement: vload_unplug_min
+  step	MIN(V(Load) )	FROM	TO
+     1	4.0461807251	0.151	0.152
+     2	4.03558588028	0.151	0.152

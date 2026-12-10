@@ -402,15 +402,7 @@
 		(uuid "4fb77f13-14ef-4bd3-8a66-2da354261dfd")
 	)
 	(pad "1" thru_hole circle
-		(at -2.54 0)
-		(size 1.5 1.5)
-		(drill 0.8)
-		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
-		(uuid "e83eddcc-00ef-48a7-a1ef-4c08eeb96ab1")
-	)
-	(pad "1" thru_hole circle
-		(at -1.27 0)
+		(at -1.778 0)
 		(size 1.5 1.5)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
@@ -418,20 +410,12 @@
 		(uuid "ea6bcc1a-26a3-4de8-8319-aae254e9ace8")
 	)
 	(pad "2" thru_hole circle
-		(at 1.27 0)
+		(at 1.778 0)
 		(size 1.5 1.5)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "e838cd7f-180b-48aa-9f8e-78106ccd9e99")
-	)
-	(pad "2" thru_hole circle
-		(at 2.54 0)
-		(size 1.5 1.5)
-		(drill 0.8)
-		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
-		(uuid "53370f30-8799-4bcd-ad1e-a710eb05e844")
 	)
 	(pad "2" smd roundrect
 		(at 3.7 0)
