@@ -20,3 +20,7 @@
 
 # generated release archives (rebuild with inventory/package_release.py)
 /release/
+
+# python and repro scratch
+/inventory/__pycache__/
+/inventory/repro/
