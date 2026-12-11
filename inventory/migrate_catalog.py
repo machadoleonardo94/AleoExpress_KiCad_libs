@@ -22,6 +22,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_inventory import parse_sexpr, kids, text_of
+from clean_fields import block_end, direct_children, HEAD
 
 REPO = Path(__file__).resolve().parent.parent
 PACK = REPO / "Combined_Common_Components_Pack"
@@ -102,12 +103,64 @@ def lib_path(nick):
     return K9 / f"{nick}.kicad_sym"
 
 
+def flatten_derived(child_block, lib, target):
+    """Return a self-contained copy of a derived symbol.
+
+    KiCad never stores (extends ...) inside a schematic's lib_symbols: it embeds
+    the flattened symbol, parent graphics and pins included. This copies the
+    parent body, renames it to the child, and overlays the child's properties.
+    """
+    m = re.search(r'\(extends "([^"]+)"\)', child_block)
+    if not m:
+        return child_block
+    parent_bare = m.group(1).split(":")[-1]
+    path = K9 / f"{lib}.kicad_sym"
+    if not path.exists():
+        raise FileNotFoundError(f"no parent library {path}")
+    ptext = path.read_text(encoding="utf-8", errors="replace")
+    pblock = find_block(ptext, f'(symbol "{parent_bare}"')
+    if not pblock:
+        raise LookupError(f"parent {parent_bare} not found in {path.name}")
+
+    bare_target = target.split(":", 1)[1]
+    pblock = pblock.replace(f'(symbol "{parent_bare}"', f'(symbol "{target}"', 1)
+    pblock = re.sub(rf'\(symbol "{re.escape(parent_bare)}_', f'(symbol "{bare_target}_', pblock)
+
+    child_props = {}
+    for tag, s, e in direct_children(child_block, 0, len(child_block)):
+        if tag == "property":
+            hm = HEAD.match(child_block[s:e])
+            if hm:
+                child_props[hm.group(1)] = child_block[s:e]
+
+    # overlay the child's properties onto the parent body
+    edits = []
+    for tag, s, e in direct_children(pblock, 0, len(pblock)):
+        if tag != "property":
+            continue
+        hm = HEAD.match(pblock[s:e])
+        if hm and hm.group(1) in child_props:
+            edits.append((s, e, child_props.pop(hm.group(1))))
+    for s, e, repl in sorted(edits, key=lambda x: x[0], reverse=True):
+        pblock = pblock[:s] + repl + pblock[e:]
+
+    if child_props:
+        first_unit = None
+        for tag, s, e in direct_children(pblock, 0, len(pblock)):
+            if tag == "symbol":
+                first_unit = s
+                break
+        idx = first_unit if first_unit is not None else pblock.rfind(")")
+        add = "".join("\n\t\t" + b for b in child_props.values())
+        pblock = pblock[:idx] + add + "\n" + pblock[idx:]
+    return pblock
+
+
 def definition(target):
     """Return the symbol definition text, renamed to Lib:Name.
 
-    A derived symbol (extends) brings its parent definition along, and the
-    parent reference is rewritten to the prefixed name used inside a
-    schematic's lib_symbols table.
+    Derived symbols are flattened: KiCad's schematics embed the parent body, not
+    an (extends ...) reference, so a plain copy of the child is not loadable.
     """
     lib, name = target.split(":", 1)
     path = lib_path(lib)
@@ -120,13 +173,7 @@ def definition(target):
     # Only the top-level name is prefixed. Nested units keep the bare name
     # (R_0_1), which is what KiCad writes inside a schematic's lib_symbols.
     block = block.replace(f'(symbol "{name}"', f'(symbol "{target}"', 1)
-
-    m = re.search(r'\(extends "([^"]+)"\)', block)
-    if m:
-        parent = m.group(1)
-        block = block.replace(m.group(0), f'(extends "{lib}:{parent}")')
-        return definition(f"{lib}:{parent}") + "\n" + block
-    return block
+    return flatten_derived(block, lib, target)
 
 
 def indent(block, tabs=2):
