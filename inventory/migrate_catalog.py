@@ -103,7 +103,12 @@ def lib_path(nick):
 
 
 def definition(target):
-    """Return the symbol definition text, renamed to Lib:Name."""
+    """Return the symbol definition text, renamed to Lib:Name.
+
+    A derived symbol (extends) brings its parent definition along, and the
+    parent reference is rewritten to the prefixed name used inside a
+    schematic's lib_symbols table.
+    """
     lib, name = target.split(":", 1)
     path = lib_path(lib)
     if not path.exists():
@@ -115,6 +120,12 @@ def definition(target):
     # Only the top-level name is prefixed. Nested units keep the bare name
     # (R_0_1), which is what KiCad writes inside a schematic's lib_symbols.
     block = block.replace(f'(symbol "{name}"', f'(symbol "{target}"', 1)
+
+    m = re.search(r'\(extends "([^"]+)"\)', block)
+    if m:
+        parent = m.group(1)
+        block = block.replace(m.group(0), f'(extends "{lib}:{parent}")')
+        return definition(f"{lib}:{parent}") + "\n" + block
     return block
 
 
