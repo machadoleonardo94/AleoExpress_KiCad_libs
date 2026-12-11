@@ -1,0 +1,804 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\Github\\AleoExpress_KiCad_libs\\inventory\\backup\\0402resistors.kicad_sch")
+		(date "2026-12-10T21:51:06")
+		(tool "Eeschema 10.0.4")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "0402resistors.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "R2")
+			(value "100k")
+			(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2411071710_FOJAN-FRC0805F1003TS_C2907217.pdf")
+			(description "0.125W Thick Film Resistors 150V ±100ppm/℃ ±1% 100kΩ 0805 Chip Resistor - Surface Mount ROHS")
+			(fields
+				(field
+					(name "Part Number") "CRCW0805100KFKEA")
+				(field
+					(name "Type") "SMD")
+				(field
+					(name "CPN")
+				)
+				(field
+					(name "Manufacturer ")
+				)
+				(field
+					(name "Mfr. Part Number") "FRC0805F1003TS")
+				(field
+					(name "Supplier")
+				)
+				(field
+					(name "Sup. Part Number")
+				)
+				(field
+					(name "Package")
+				)
+				(field
+					(name "LCSC") "C60491")
+				(field
+					(name "Código de Compra")
+				)
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2411071710_FOJAN-FRC0805F1003TS_C2907217.pdf")
+				(field
+					(name "Description") "0.125W Thick Film Resistors 150V ±100ppm/℃ ±1% 100kΩ 0805 Chip Resistor - Surface Mount ROHS")
+			)
+			(libsource
+				(lib "1_Library_GF")
+				(part "R_SMD_0805")
+				(description "Resistor")
+			)
+			(property
+				(name "Part Number")
+				(value "CRCW0805100KFKEA")
+			)
+			(property
+				(name "Type")
+				(value "SMD")
+			)
+			(property
+				(name "CPN")
+				(value "")
+			)
+			(property
+				(name "Manufacturer ")
+				(value "")
+			)
+			(property
+				(name "Mfr. Part Number")
+				(value "FRC0805F1003TS")
+			)
+			(property
+				(name "Supplier")
+				(value "")
+			)
+			(property
+				(name "Sup. Part Number")
+				(value "")
+			)
+			(property
+				(name "Package")
+				(value "")
+			)
+			(property
+				(name "LCSC")
+				(value "C60491")
+			)
+			(property
+				(name "Código de Compra")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "inventory/backup/0402resistors.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cba1ddcf-dc7e-493a-8d95-26a1f8d84682")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "390R")
+			(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0805FR-07390RL_C114543.pdf")
+			(description "125mW Thick Film Resistors 150V ±100ppm/℃ ±1% 390Ω 0805 Chip Resistor - Surface Mount ROHS")
+			(fields
+				(field
+					(name "Part Number") "CRCW0805390RFKEA")
+				(field
+					(name "Type") "SMD")
+				(field
+					(name "CPN")
+				)
+				(field
+					(name "Manufacturer ")
+				)
+				(field
+					(name "Mfr. Part Number") "RC0805FR-07390RL")
+				(field
+					(name "Supplier")
+				)
+				(field
+					(name "Sup. Part Number")
+				)
+				(field
+					(name "Package")
+				)
+				(field
+					(name "LCSC") "C25109")
+				(field
+					(name "Código de Compra")
+				)
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0805FR-07390RL_C114543.pdf")
+				(field
+					(name "Description") "125mW Thick Film Resistors 150V ±100ppm/℃ ±1% 390Ω 0805 Chip Resistor - Surface Mount ROHS")
+			)
+			(libsource
+				(lib "1_Library_GF")
+				(part "R_SMD_0805")
+				(description "Resistor")
+			)
+			(property
+				(name "Part Number")
+				(value "CRCW0805390RFKEA")
+			)
+			(property
+				(name "Type")
+				(value "SMD")
+			)
+			(property
+				(name "CPN")
+				(value "")
+			)
+			(property
+				(name "Manufacturer ")
+				(value "")
+			)
+			(property
+				(name "Mfr. Part Number")
+				(value "RC0805FR-07390RL")
+			)
+			(property
+				(name "Supplier")
+				(value "")
+			)
+			(property
+				(name "Sup. Part Number")
+				(value "")
+			)
+			(property
+				(name "Package")
+				(value "")
+			)
+			(property
+				(name "LCSC")
+				(value "C25109")
+			)
+			(property
+				(name "Código de Compra")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "inventory/backup/0402resistors.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7a1121c7-68af-406d-8a4e-4dd79915c0d6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "68k")
+			(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0805FR-0768KL_C114548.pdf")
+			(description "125mW Thick Film Resistors 150V ±100ppm/℃ ±1% 68kΩ 0805 Chip Resistor - Surface Mount ROHS")
+			(fields
+				(field
+					(name "Part Number") "CRCW080568KFKEA")
+				(field
+					(name "Type") "SMD")
+				(field
+					(name "CPN")
+				)
+				(field
+					(name "Manufacturer ")
+				)
+				(field
+					(name "Mfr. Part Number") "RC0805FR-0768KL")
+				(field
+					(name "Supplier")
+				)
+				(field
+					(name "Sup. Part Number")
+				)
+				(field
+					(name "Package")
+				)
+				(field
+					(name "LCSC") "C36871")
+				(field
+					(name "Código de Compra")
+				)
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0805FR-0768KL_C114548.pdf")
+				(field
+					(name "Description") "125mW Thick Film Resistors 150V ±100ppm/℃ ±1% 68kΩ 0805 Chip Resistor - Surface Mount ROHS")
+			)
+			(libsource
+				(lib "1_Library_GF")
+				(part "R_SMD_0805")
+				(description "Resistor")
+			)
+			(property
+				(name "Part Number")
+				(value "CRCW080568KFKEA")
+			)
+			(property
+				(name "Type")
+				(value "SMD")
+			)
+			(property
+				(name "CPN")
+				(value "")
+			)
+			(property
+				(name "Manufacturer ")
+				(value "")
+			)
+			(property
+				(name "Mfr. Part Number")
+				(value "RC0805FR-0768KL")
+			)
+			(property
+				(name "Supplier")
+				(value "")
+			)
+			(property
+				(name "Sup. Part Number")
+				(value "")
+			)
+			(property
+				(name "Package")
+				(value "")
+			)
+			(property
+				(name "LCSC")
+				(value "C36871")
+			)
+			(property
+				(name "Código de Compra")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "inventory/backup/0402resistors.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d28c4cd3-94e5-471e-8496-527ec24ed4e8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R8")
+			(value "120R")
+			(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_ROHM-Semicon-ESR10EZPJ121_C2138493.pdf")
+			(description "RES 120Ω ±1% 62.5mW 0402")
+			(fields
+				(field
+					(name "Part Number") "CR0805-JW-121ELF")
+				(field
+					(name "Type") "SMD")
+				(field
+					(name "Manufacturer ") "BOURNS")
+				(field
+					(name "Mfr. Part Number") "ESR10EZPJ121")
+				(field
+					(name "Supplier") "MOUSER")
+				(field
+					(name "Sup. Part Number") "652-CR0805JW-121ELF")
+				(field
+					(name "Package") "CR0805")
+				(field
+					(name "LCSC") "C114758")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_ROHM-Semicon-ESR10EZPJ121_C2138493.pdf")
+				(field
+					(name "Description") "RES 120Ω ±1% 62.5mW 0402")
+			)
+			(libsource
+				(lib "1_Library_GF")
+				(part "R_SMD_0805")
+				(description "Resistor")
+			)
+			(property
+				(name "Part Number")
+				(value "CR0805-JW-121ELF")
+			)
+			(property
+				(name "Type")
+				(value "SMD")
+			)
+			(property
+				(name "Manufacturer ")
+				(value "BOURNS")
+			)
+			(property
+				(name "Mfr. Part Number")
+				(value "ESR10EZPJ121")
+			)
+			(property
+				(name "Supplier")
+				(value "MOUSER")
+			)
+			(property
+				(name "Sup. Part Number")
+				(value "652-CR0805JW-121ELF")
+			)
+			(property
+				(name "Package")
+				(value "CR0805")
+			)
+			(property
+				(name "LCSC")
+				(value "C114758")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "inventory/backup/0402resistors.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "367b3461-59bc-4134-9031-a8db0816adb7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R9")
+			(value "6.8k")
+			(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2208291730_YAGEO-RT0805BRD076K8L_C865628.pdf")
+			(description "0.125W Thin Film Resistor ±25ppm/℃ ±0.1% 6.8kΩ 0805 Chip Resistor - Surface Mount ROHS")
+			(fields
+				(field
+					(name "Part Number") "CRCW08056K8FKEA")
+				(field
+					(name "Type") "SMD")
+				(field
+					(name "CPN")
+				)
+				(field
+					(name "Manufacturer ")
+				)
+				(field
+					(name "Mfr. Part Number") "RT0805BRD076K8L")
+				(field
+					(name "Supplier")
+				)
+				(field
+					(name "Sup. Part Number")
+				)
+				(field
+					(name "Package")
+				)
+				(field
+					(name "LCSC") "C25917")
+				(field
+					(name "Código de Compra")
+				)
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2208291730_YAGEO-RT0805BRD076K8L_C865628.pdf")
+				(field
+					(name "Description") "0.125W Thin Film Resistor ±25ppm/℃ ±0.1% 6.8kΩ 0805 Chip Resistor - Surface Mount ROHS")
+			)
+			(libsource
+				(lib "1_Library_GF")
+				(part "R_SMD_0805")
+				(description "Resistor")
+			)
+			(property
+				(name "Part Number")
+				(value "CRCW08056K8FKEA")
+			)
+			(property
+				(name "Type")
+				(value "SMD")
+			)
+			(property
+				(name "CPN")
+				(value "")
+			)
+			(property
+				(name "Manufacturer ")
+				(value "")
+			)
+			(property
+				(name "Mfr. Part Number")
+				(value "RT0805BRD076K8L")
+			)
+			(property
+				(name "Supplier")
+				(value "")
+			)
+			(property
+				(name "Sup. Part Number")
+				(value "")
+			)
+			(property
+				(name "Package")
+				(value "")
+			)
+			(property
+				(name "LCSC")
+				(value "C25917")
+			)
+			(property
+				(name "Código de Compra")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "inventory/backup/0402resistors.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9d94ea72-e76c-4157-8292-b85a15b1ca5d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "1_Library_GF")
+			(part "R_SMD_0805")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint") "Library_GF:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+				(field
+					(name "Part Number")
+				)
+				(field
+					(name "Type")
+				)
+				(field
+					(name "CPN")
+				)
+				(field
+					(name "Manufacturer ")
+				)
+				(field
+					(name "Mfr. Part Number")
+				)
+				(field
+					(name "Supplier")
+				)
+				(field
+					(name "Sup. Part Number")
+				)
+				(field
+					(name "Package")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries)
+	(nets
+		(net
+			(code "1")
+			(name "unconnected-(R2-Pad1)")
+			(class "Default")
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "unconnected-(R2-Pad2)")
+			(class "Default")
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "unconnected-(R6-Pad1)")
+			(class "Default")
+			(node
+				(ref "R6")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "unconnected-(R6-Pad2)")
+			(class "Default")
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "unconnected-(R7-Pad1)")
+			(class "Default")
+			(node
+				(ref "R7")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "unconnected-(R7-Pad2)")
+			(class "Default")
+			(node
+				(ref "R7")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "unconnected-(R8-Pad1)")
+			(class "Default")
+			(node
+				(ref "R8")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "unconnected-(R8-Pad2)")
+			(class "Default")
+			(node
+				(ref "R8")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "unconnected-(R9-Pad1)")
+			(class "Default")
+			(node
+				(ref "R9")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "unconnected-(R9-Pad2)")
+			(class "Default")
+			(node
+				(ref "R9")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+	)
+)

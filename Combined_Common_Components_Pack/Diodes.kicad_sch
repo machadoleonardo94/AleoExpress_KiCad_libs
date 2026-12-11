@@ -91,7 +91,6 @@
 					)
 				)
 			)
-
 			(property "Manufacturer" ""
 				(at 0 0 0)
 				(effects
@@ -100,7 +99,6 @@
 					)
 				)
 			)
-
 			(property "Supplier" ""
 				(at 0 0 0)
 				(effects
@@ -117,7 +115,6 @@
 					)
 				)
 			)
-
 			(property "ki_keywords" "diode"
 				(at 0 0 0)
 				(effects
@@ -1674,8 +1671,8 @@
 			)
 )
 	(rectangle
-		(start 21.59 39.37)
-		(end 58.42 59.69)
+		(start 39.37 41.91)
+		(end 63.5 58.42)
 		(stroke
 			(width 0)
 			(type default)
@@ -1683,11 +1680,11 @@
 		(fill
 			(type none)
 		)
-		(uuid 0cd7ffd6-5b9e-4b5e-a03b-dc283c9b82a7)
+		(uuid 07ab89de-070e-4c60-84ae-122d0c607588)
 	)
 	(rectangle
-		(start 21.59 63.5)
-		(end 34.29 86.36)
+		(start 63.5 58.42)
+		(end 109.22 85.09)
 		(stroke
 			(width 0)
 			(type default)
@@ -1695,11 +1692,11 @@
 		(fill
 			(type none)
 		)
-		(uuid 4963f7dd-74db-4ec3-967e-46570498c0e3)
+		(uuid 276a3706-bacf-4736-b28a-390fc21c434a)
 	)
 	(rectangle
-		(start 34.29 43.18)
-		(end 58.42 59.69)
+		(start 26.67 38.1)
+		(end 63.5 58.42)
 		(stroke
 			(width 0)
 			(type default)
@@ -1707,11 +1704,11 @@
 		(fill
 			(type none)
 		)
-		(uuid 87400193-dcf9-431b-872b-b2def3db5aa7)
+		(uuid 31f388e2-ec2a-4e63-9954-c59712088bf8)
 	)
 	(rectangle
-		(start 21.59 43.18)
-		(end 34.29 59.69)
+		(start 26.67 27.94)
+		(end 109.22 38.1)
 		(stroke
 			(width 0)
 			(type default)
@@ -1719,11 +1716,11 @@
 		(fill
 			(type none)
 		)
-		(uuid 8f922418-91a6-47c7-a88c-89d1e779cb73)
+		(uuid 5bcb4dc4-8976-42e4-9f54-4a448f67dea0)
 	)
 	(rectangle
-		(start 21.59 59.69)
-		(end 58.42 63.5)
+		(start 26.67 58.42)
+		(end 63.5 62.23)
 		(stroke
 			(width 0)
 			(type default)
@@ -1731,11 +1728,11 @@
 		(fill
 			(type none)
 		)
-		(uuid 9cd0053e-68ca-492e-9486-9ad278fb71e9)
+		(uuid 6baa0960-9547-4c12-ad36-a5ae45dec25b)
 	)
 	(rectangle
-		(start 21.59 29.21)
-		(end 104.14 39.37)
+		(start 26.67 41.91)
+		(end 39.37 58.42)
 		(stroke
 			(width 0)
 			(type default)
@@ -1743,11 +1740,11 @@
 		(fill
 			(type none)
 		)
-		(uuid c3fccc7c-dd49-4e62-8325-bdca5b2d6058)
+		(uuid 6bec36da-c292-4f46-9e17-7a4593715835)
 	)
 	(rectangle
-		(start 58.42 39.37)
-		(end 104.14 59.69)
+		(start 39.37 62.23)
+		(end 63.5 85.09)
 		(stroke
 			(width 0)
 			(type default)
@@ -1755,11 +1752,11 @@
 		(fill
 			(type none)
 		)
-		(uuid c4d5d31b-5a5d-4eb3-bd5a-70069abbbe14)
+		(uuid 94d76f82-4575-4d76-b5c1-f565df81b757)
 	)
 	(rectangle
-		(start 58.42 59.69)
-		(end 104.14 86.36)
+		(start 63.5 38.1)
+		(end 109.22 58.42)
 		(stroke
 			(width 0)
 			(type default)
@@ -1767,11 +1764,11 @@
 		(fill
 			(type none)
 		)
-		(uuid d1272794-5f4c-46a3-953c-a33befd84fde)
+		(uuid a8dc34db-7a3a-4575-9e15-e3e99cdea2fe)
 	)
 	(rectangle
-		(start 34.29 63.5)
-		(end 58.42 86.36)
+		(start 26.67 62.23)
+		(end 39.37 85.09)
 		(stroke
 			(width 0)
 			(type default)
@@ -1779,61 +1776,111 @@
 		(fill
 			(type none)
 		)
-		(uuid fb4908aa-599b-47a3-b70b-c8e62b5b1655)
+		(uuid e69c9344-62f2-42f5-af26-89b9d032deca)
 	)
-	(text "Basic"
+	(text "For signal and flywheel"
 		(exclude_from_sim no)
-		(at 27.178 65.786 0)
+		(at 43.942 40.386 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "1e63ae0c-b86d-48b6-ba1a-eaa106bee58f")
+		(uuid "14b8e632-86a7-406d-a7e7-70a7365e225d")
+	)
+	(text "Basic"
+		(exclude_from_sim no)
+		(at 93.726 54.864 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1fe1ea07-3cf5-41a8-992a-9120c5255ae7")
+	)
+	(text "Extended"
+		(exclude_from_sim no)
+		(at 81.28 55.118 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "31fe426a-3052-4fb7-bdcb-fb243129e9ef")
+	)
+	(text "Basic"
+		(exclude_from_sim no)
+		(at 105.156 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "658960c6-ad6a-4c9e-9569-a37378b4c9c3")
+	)
+	(text "Basic"
+		(exclude_from_sim no)
+		(at 32.258 64.516 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "91182db4-6bda-48f3-803f-0f5441447ba3")
 	)
 	(text "For switched regulators"
 		(exclude_from_sim no)
-		(at 73.914 41.91 0)
+		(at 78.994 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "2243fd00-a433-46ed-a92f-4196b35130be")
-	)
-	(text "Basic"
-		(exclude_from_sim no)
-		(at 100.076 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "41979ab3-7aab-42ce-9aa3-a7df8324543f")
-	)
-	(text "Basic"
-		(exclude_from_sim no)
-		(at 88.646 56.134 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "48147e6a-71c8-4b04-8186-ff8bc0a0015e")
+		(uuid "9b914783-13ea-464a-a653-ecbef5d10f91")
 	)
 	(text "Rectifiers"
 		(exclude_from_sim no)
-		(at 71.12 62.738 0)
+		(at 76.2 61.468 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "5a2f6e58-5005-4054-83b5-1b2a99f767f7")
+		(uuid "be5db560-c0ec-4abe-abea-60d14daeb49d")
+	)
+	(text "Basic"
+		(exclude_from_sim no)
+		(at 68.834 55.118 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c4760905-4649-40c3-8c08-3150fdbaf0f4")
+	)
+	(text "Basic"
+		(exclude_from_sim no)
+		(at 32.004 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c713f657-6f4e-413a-abd2-dbe0344d39d4")
+	)
+	(text "VR=40V"
+		(exclude_from_sim no)
+		(at 98.298 40.894 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "cc225975-2262-4df8-87ea-64bbd04aa095")
 	)
 	(text "SMD Diodes"
 		(exclude_from_sim no)
-		(at 64.516 35.052 0)
+		(at 69.596 33.782 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -1841,91 +1888,41 @@
 				(bold yes)
 			)
 		)
-		(uuid "71649673-99cb-41ed-b939-9e8c807412b5")
-	)
-	(text "Extended"
-		(exclude_from_sim no)
-		(at 76.2 56.388 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "8ea2716e-8d46-404b-bbb3-4dc7de5b3f6c")
-	)
-	(text "Extended"
-		(exclude_from_sim no)
-		(at 47.498 51.816 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "9da02a5a-7c50-427f-931d-1767eabba2c2")
-	)
-	(text "Extended"
-		(exclude_from_sim no)
-		(at 45.72 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "9f35fe3c-5172-4b36-bb1d-68fa05ecdec2")
-	)
-	(text "Basic"
-		(exclude_from_sim no)
-		(at 26.924 57.15 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "9f7fbb9a-da32-43c1-b3fb-45d7dfa666c7")
-	)
-	(text "For signal and flywheel"
-		(exclude_from_sim no)
-		(at 38.862 41.656 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "c47d62ad-1a02-4b23-bc29-4f67736c3191")
-	)
-	(text "Basic"
-		(exclude_from_sim no)
-		(at 63.754 56.388 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "c54d2245-27b8-493a-ac62-2593f87776a0")
-	)
-	(text "VR=40V"
-		(exclude_from_sim no)
-		(at 93.218 42.164 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "d5489f9d-1f40-4437-a86a-e64835ab058e")
+		(uuid "cc5af8f3-bfc3-4971-bad4-32b4e804fd46")
 	)
 	(text "Voltage protection"
 		(exclude_from_sim no)
-		(at 39.624 61.468 0)
+		(at 44.704 60.198 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "defcf760-930e-43c9-b2a5-8225fa48057c")
+		(uuid "e3826743-e601-4354-b7be-2091bd95afee")
+	)
+	(text "Extended"
+		(exclude_from_sim no)
+		(at 50.8 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f86bc036-385b-4d5d-84b6-78eb5664464f")
+	)
+	(text "Extended"
+		(exclude_from_sim no)
+		(at 52.578 50.546 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "fb33880e-ce0e-4c7e-b856-5d5a640d4f43")
 	)
 	(symbol
 		(lib_id "Diode:SM4007")
-		(at 64.77 72.39 270)
+		(at 69.85 71.12 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1934,7 +1931,7 @@
 		(fields_autoplaced yes)
 		(uuid "0d8a97a3-d71d-4783-8c56-5dbe66c246d8")
 		(property "Reference" "D9"
-			(at 67.31 71.1199 90)
+			(at 72.39 69.8499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1943,7 +1940,7 @@
 			)
 		)
 		(property "Value" "SM4007"
-			(at 67.31 73.6599 90)
+			(at 72.39 72.3899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1952,7 +1949,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_MELF"
-			(at 60.325 72.39 0)
+			(at 65.405 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1961,7 +1958,7 @@
 			)
 		)
 		(property "Datasheet" "http://cdn-reichelt.de/documents/datenblatt/A400/SMD1N400%23DIO.pdf"
-			(at 64.77 72.39 0)
+			(at 69.85 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1970,7 +1967,7 @@
 			)
 		)
 		(property "Description" "1000V 1A General Purpose Rectifier Diode, MELF"
-			(at 64.77 72.39 0)
+			(at 69.85 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1979,7 +1976,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 64.77 72.39 0)
+			(at 69.85 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1988,7 +1985,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 64.77 72.39 0)
+			(at 69.85 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1997,7 +1994,7 @@
 			)
 		)
 		(property "LCSC" "C64898"
-			(at 64.77 72.39 90)
+			(at 69.85 71.12 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2022,7 +2019,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
-		(at 50.8 74.93 270)
+		(at 55.88 73.66 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2030,7 +2027,7 @@
 		(dnp no)
 		(uuid "3e61cc7f-55eb-4789-8e99-86936671549c")
 		(property "Reference" "D13"
-			(at 51.816 72.39 90)
+			(at 56.896 71.12 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2039,7 +2036,7 @@
 			)
 		)
 		(property "Value" "Zener"
-			(at 51.562 77.724 90)
+			(at 56.642 76.454 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2048,7 +2045,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_MiniMELF"
-			(at 50.8 74.93 0)
+			(at 55.88 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2057,7 +2054,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C181075.pdf"
-			(at 50.8 74.93 0)
+			(at 55.88 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2066,7 +2063,7 @@
 			)
 		)
 		(property "Description" "Zener Diode Independent 15.3V~17.1V 500mW Surface Mount LL-34(SOD-80)"
-			(at 50.8 74.93 0)
+			(at 55.88 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2075,7 +2072,7 @@
 			)
 		)
 		(property "LCSC" "C181075"
-			(at 50.8 74.93 0)
+			(at 55.88 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2084,7 +2081,7 @@
 			)
 		)
 		(property "Observations" "15V 500mW"
-			(at 48.26 75.438 0)
+			(at 53.34 74.168 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2108,7 +2105,7 @@
 	)
 	(symbol
 		(lib_id "Diode:BAV21")
-		(at 53.34 50.8 270)
+		(at 58.42 49.53 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2116,7 +2113,7 @@
 		(dnp no)
 		(uuid "62c40ce0-752f-46f6-b55f-2ea79ed67511")
 		(property "Reference" "D8"
-			(at 55.88 50.8 0)
+			(at 60.96 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2124,7 +2121,7 @@
 			)
 		)
 		(property "Value" "BAV21W"
-			(at 50.8 50.8 0)
+			(at 55.88 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2132,7 +2129,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 48.26 50.8 0)
+			(at 53.34 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2141,7 +2138,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411211943_MDD-Microdiode-Semiconductor-BAV21W_C113947.pdf"
-			(at 45.72 49.53 0)
+			(at 50.8 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2150,7 +2147,7 @@
 			)
 		)
 		(property "Description" "250V Independent Type 1.25V@200mA 50ns 200mA SOD-123 Switching Diodes ROHS"
-			(at 53.34 50.8 0)
+			(at 58.42 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2159,7 +2156,7 @@
 			)
 		)
 		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
-			(at 53.34 50.8 0)
+			(at 58.42 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2168,7 +2165,7 @@
 			)
 		)
 		(property "MPN" "BAV21W"
-			(at 53.34 50.8 0)
+			(at 58.42 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2177,7 +2174,7 @@
 			)
 		)
 		(property "LCSC" "C113947"
-			(at 53.34 50.8 0)
+			(at 58.42 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2202,7 +2199,7 @@
 	)
 	(symbol
 		(lib_id "Diode:SS34")
-		(at 99.06 49.53 270)
+		(at 104.14 48.26 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2210,7 +2207,7 @@
 		(dnp no)
 		(uuid "64c40e8f-4413-4a04-8a57-996b84193313")
 		(property "Reference" "D5"
-			(at 96.266 49.53 0)
+			(at 101.346 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2218,7 +2215,7 @@
 			)
 		)
 		(property "Value" "SS54"
-			(at 102.108 49.276 0)
+			(at 107.188 48.006 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2226,7 +2223,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 94.615 49.53 0)
+			(at 99.695 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2235,7 +2232,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2410122011_TWGMC-SS54_C727065.pdf"
-			(at 99.06 49.53 0)
+			(at 104.14 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2244,7 +2241,7 @@
 			)
 		)
 		(property "Description" "40V Independent Type 550mV@5A 5A SMA(DO-214AC) Schottky Diodes ROHS"
-			(at 99.06 49.53 0)
+			(at 104.14 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2253,7 +2250,7 @@
 			)
 		)
 		(property "LCSC" "C22452"
-			(at 99.06 49.53 0)
+			(at 104.14 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2262,7 +2259,7 @@
 			)
 		)
 		(property "Manufacturer" "TWGMC"
-			(at 99.06 49.53 0)
+			(at 104.14 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2271,7 +2268,7 @@
 			)
 		)
 		(property "MPN" "SS54"
-			(at 99.06 49.53 0)
+			(at 104.14 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2280,7 +2277,7 @@
 			)
 		)
 		(property "Observations" "Accepts other suppliers"
-			(at 99.06 49.53 0)
+			(at 104.14 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2305,7 +2302,7 @@
 	)
 	(symbol
 		(lib_id "Diode:BAT54S")
-		(at 27.94 74.93 270)
+		(at 33.02 73.66 270)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2314,7 +2311,7 @@
 		(dnp no)
 		(uuid "76bfdf94-7a8f-4753-9d98-ce0a0fd49936")
 		(property "Reference" "D11"
-			(at 25.146 71.628 0)
+			(at 30.226 70.358 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2323,7 +2320,7 @@
 			)
 		)
 		(property "Value" "BAV70"
-			(at 24.384 82.296 0)
+			(at 29.464 81.026 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2332,7 +2329,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 31.115 73.025 0)
+			(at 36.195 71.755 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2342,7 +2339,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds11005.pdf"
-			(at 27.94 77.978 0)
+			(at 33.02 76.708 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2351,7 +2348,7 @@
 			)
 		)
 		(property "Description" "-55℃~+150℃ 1 Pair Common Cathode 1.25V@150mA 2.5uA@70V 200mA 225mW 2A 6ns 70V SOT-23 Switching Diodes ROHS"
-			(at 27.94 74.93 0)
+			(at 33.02 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2360,7 +2357,7 @@
 			)
 		)
 		(property "LCSC" "C68978"
-			(at 27.94 74.93 0)
+			(at 33.02 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2369,7 +2366,7 @@
 			)
 		)
 		(property "Observations" "1.25V@150mA"
-			(at 31.242 75.438 0)
+			(at 36.322 74.168 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2396,7 +2393,7 @@
 	)
 	(symbol
 		(lib_id "Diode:SS14")
-		(at 74.93 49.53 270)
+		(at 80.01 48.26 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2404,7 +2401,7 @@
 		(dnp no)
 		(uuid "8039decd-925d-4e27-9e67-e00c7e41e3db")
 		(property "Reference" "D3"
-			(at 76.2 46.482 90)
+			(at 81.28 45.212 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2413,7 +2410,7 @@
 			)
 		)
 		(property "Value" "SS24"
-			(at 75.438 52.324 90)
+			(at 80.518 51.054 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2422,7 +2419,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMB"
-			(at 70.485 49.53 0)
+			(at 75.565 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2431,7 +2428,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/88746/ss12.pdf"
-			(at 74.93 49.53 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2440,7 +2437,7 @@
 			)
 		)
 		(property "Description" "40V 2A Schottky Diode, SMB"
-			(at 74.93 49.53 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2449,7 +2446,7 @@
 			)
 		)
 		(property "LCSC" "C5190156"
-			(at 74.93 49.53 90)
+			(at 80.01 48.26 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2458,7 +2455,7 @@
 			)
 		)
 		(property "Observations" "550mV@2A"
-			(at 72.136 49.784 0)
+			(at 77.216 48.514 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2482,7 +2479,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Bridge_+-AA")
-		(at 88.9 73.66 0)
+		(at 93.98 72.39 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2490,7 +2487,7 @@
 		(dnp no)
 		(uuid "9605ada3-0652-448b-ac0d-5b58d993f9a5")
 		(property "Reference" "D10"
-			(at 89.154 73.406 0)
+			(at 94.234 72.136 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2498,7 +2495,7 @@
 			)
 		)
 		(property "Value" "D_Bridge"
-			(at 95.504 68.58 0)
+			(at 100.584 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2506,7 +2503,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:Diode_Bridge_Diotec_ABS"
-			(at 88.9 73.66 0)
+			(at 93.98 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2515,7 +2512,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C193012.pdf"
-			(at 88.9 73.66 0)
+			(at 93.98 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2524,7 +2521,7 @@
 			)
 		)
 		(property "Description" "Diode bridge, +ve/-ve/AC/AC"
-			(at 88.9 73.66 0)
+			(at 93.98 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2533,7 +2530,7 @@
 			)
 		)
 		(property "LCSC" "C193012"
-			(at 88.9 73.66 0)
+			(at 93.98 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2564,7 +2561,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 26.67 50.8 270)
+		(at 31.75 49.53 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2572,7 +2569,7 @@
 		(dnp no)
 		(uuid "967f27bd-b4fd-428f-bae8-026f1d960bb3")
 		(property "Reference" "D6"
-			(at 23.368 48.006 90)
+			(at 28.448 46.736 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2581,7 +2578,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 29.718 55.626 0)
+			(at 34.798 54.356 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2590,7 +2587,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 22.225 50.8 0)
+			(at 27.305 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2599,7 +2596,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 26.67 50.8 0)
+			(at 31.75 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2608,7 +2605,7 @@
 			)
 		)
 		(property "Description" "Diode Independent 100V 300mA Surface Mount SOD-123"
-			(at 26.67 50.8 0)
+			(at 31.75 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2617,7 +2614,7 @@
 			)
 		)
 		(property "LCSC" "C81598"
-			(at 26.67 50.8 0)
+			(at 31.75 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2626,7 +2623,7 @@
 			)
 		)
 		(property "Manufacturer" " ST(Semtech)"
-			(at 26.67 50.8 0)
+			(at 31.75 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2635,7 +2632,7 @@
 			)
 		)
 		(property "MPN" "1N4148W"
-			(at 26.67 50.8 0)
+			(at 31.75 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2644,7 +2641,7 @@
 			)
 		)
 		(property "Observations" "1V@150mA"
-			(at 31.75 51.816 0)
+			(at 36.83 50.546 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2668,7 +2665,7 @@
 	)
 	(symbol
 		(lib_id "Diode:BAT54S")
-		(at 40.64 74.93 270)
+		(at 45.72 73.66 270)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2677,7 +2674,7 @@
 		(dnp no)
 		(uuid "bc04cc2c-f5dc-44d6-bbeb-f61924d2c1b9")
 		(property "Reference" "D12"
-			(at 37.846 71.628 0)
+			(at 42.926 70.358 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2686,7 +2683,7 @@
 			)
 		)
 		(property "Value" "BAT54S"
-			(at 37.084 84.328 0)
+			(at 42.164 83.058 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2695,7 +2692,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 43.815 73.025 0)
+			(at 48.895 71.755 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2705,7 +2702,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds11005.pdf"
-			(at 40.64 77.978 0)
+			(at 45.72 76.708 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2714,7 +2711,7 @@
 			)
 		)
 		(property "Description" "Vr 30V, If 200mA, Dual schottky barrier diode, in series, SOT-323"
-			(at 40.64 74.93 0)
+			(at 45.72 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2723,7 +2720,7 @@
 			)
 		)
 		(property "LCSC" "C47546"
-			(at 40.64 74.93 0)
+			(at 45.72 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2732,7 +2729,7 @@
 			)
 		)
 		(property "Observations" "800mV@100mA"
-			(at 43.942 75.438 0)
+			(at 49.022 74.168 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2759,7 +2756,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 39.37 50.8 270)
+		(at 44.45 49.53 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2767,7 +2764,7 @@
 		(dnp no)
 		(uuid "bcf9d761-e723-4d9b-a1a6-cc10b09cfbff")
 		(property "Reference" "D7"
-			(at 36.322 48.26 90)
+			(at 41.402 46.99 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2776,7 +2773,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 42.418 55.626 0)
+			(at 47.498 54.356 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2785,7 +2782,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 34.925 50.8 0)
+			(at 40.005 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2794,7 +2791,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 39.37 50.8 0)
+			(at 44.45 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2803,7 +2800,7 @@
 			)
 		)
 		(property "Description" "Diode Independent 100V 300mA Surface Mount SOD-123"
-			(at 39.37 50.8 0)
+			(at 44.45 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2812,7 +2809,7 @@
 			)
 		)
 		(property "LCSC" "C83528"
-			(at 39.37 50.8 0)
+			(at 44.45 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2821,7 +2818,7 @@
 			)
 		)
 		(property "Manufacturer" "DIODES"
-			(at 39.37 50.8 0)
+			(at 44.45 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2830,7 +2827,7 @@
 			)
 		)
 		(property "MPN" "1N4148W-7-F"
-			(at 39.37 50.8 0)
+			(at 44.45 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2839,7 +2836,7 @@
 			)
 		)
 		(property "Observations" "900mV@300mA"
-			(at 44.45 51.816 0)
+			(at 49.53 50.546 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2863,7 +2860,7 @@
 	)
 	(symbol
 		(lib_id "Diode:SS34")
-		(at 87.63 49.53 270)
+		(at 92.71 48.26 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2871,7 +2868,7 @@
 		(dnp no)
 		(uuid "c7ca0e7b-36c1-456d-b764-a84b6efad60f")
 		(property "Reference" "D4"
-			(at 90.678 46.482 90)
+			(at 95.758 45.212 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2879,7 +2876,7 @@
 			)
 		)
 		(property "Value" "SS34"
-			(at 90.932 52.324 90)
+			(at 96.012 51.054 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2887,7 +2884,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMC_Handsoldering"
-			(at 83.185 49.53 0)
+			(at 88.265 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2896,7 +2893,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411211955_MDD-Microdiode-Semiconductor-SS34_C8678.pdf"
-			(at 87.63 49.53 0)
+			(at 92.71 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2905,7 +2902,7 @@
 			)
 		)
 		(property "Description" "40V Independent Type 3A 550mV@3A SMA(DO-214AC) Schottky Diodes ROHS"
-			(at 87.63 49.53 0)
+			(at 92.71 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2914,7 +2911,7 @@
 			)
 		)
 		(property "LCSC" "C8678"
-			(at 87.63 49.53 0)
+			(at 92.71 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2923,7 +2920,7 @@
 			)
 		)
 		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
-			(at 87.63 49.53 0)
+			(at 92.71 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2932,7 +2929,7 @@
 			)
 		)
 		(property "MPN" "SS34"
-			(at 87.63 49.53 0)
+			(at 92.71 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2941,7 +2938,7 @@
 			)
 		)
 		(property "Observations" "550mV@3A"
-			(at 85.09 49.53 0)
+			(at 90.17 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2965,7 +2962,7 @@
 	)
 	(symbol
 		(lib_id "Diode:SS14")
-		(at 64.77 49.53 270)
+		(at 69.85 48.26 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2973,7 +2970,7 @@
 		(dnp no)
 		(uuid "e0bdd0b5-e6e6-4ac5-9f8b-cab79061b52b")
 		(property "Reference" "D2"
-			(at 60.198 46.736 90)
+			(at 65.278 45.466 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2982,7 +2979,7 @@
 			)
 		)
 		(property "Value" "SS14"
-			(at 59.436 52.324 90)
+			(at 64.516 51.054 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2991,7 +2988,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 60.325 49.53 0)
+			(at 65.405 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3000,7 +2997,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/88746/ss12.pdf"
-			(at 64.77 49.53 0)
+			(at 69.85 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3009,7 +3006,7 @@
 			)
 		)
 		(property "Description" "40V 1A Schottky Diode, SMA"
-			(at 64.77 49.53 0)
+			(at 69.85 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3018,7 +3015,7 @@
 			)
 		)
 		(property "LCSC" "C2480"
-			(at 64.77 49.53 90)
+			(at 69.85 48.26 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3027,7 +3024,7 @@
 			)
 		)
 		(property "Observations" "550mV@1A"
-			(at 67.564 49.53 0)
+			(at 72.644 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)

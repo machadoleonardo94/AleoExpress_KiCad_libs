@@ -1,0 +1,31 @@
+AleoExpress KiCad 9 library - version 9.0.0
+============================================
+
+Contents
+  symbols\ALeoExpress.kicad_sym        in-house symbols
+  footprints\Aleoexpress.pretty        in-house footprints
+  Step files\                         3D models
+
+Requirement: KiCad 9.0.x. KiCad 10 also opens these files.
+
+Automatic install (Windows)
+  1. Extract this folder somewhere permanent.
+  2. Right-click install.ps1 -> "Run with PowerShell".
+  3. Restart KiCad.
+The script copies the library to Documents\KiCad\9.0\libraries\AleoExpress,
+points ALEOEXPRESS_3D at its Step files, and adds both libraries to your global
+tables, backing those files up first.
+
+Manual install
+  1. Copy this folder to a permanent location.
+  2. Preferences -> Configure Paths: add
+         ALEOEXPRESS_3D = <folder>\Step files
+  3. Preferences -> Manage Symbol Libraries -> add
+         (lib (name "ALeoExpress")(type "KiCad")(uri "<folder>/symbols/ALeoExpress.kicad_sym")(options "")(descr "AleoExpress symbols"))
+  4. Preferences -> Manage Footprint Libraries -> add
+         (lib (name "Aleoexpress")(type "KiCad")(uri "<folder>/footprints/Aleoexpress.pretty")(options "")(descr "AleoExpress footprints"))
+  5. Restart KiCad.
+
+Notes
+  - Symbol library nickname is "ALeoExpress"; footprint nickname is "Aleoexpress".
+  - Keep the files in KiCad 9 format if you send changes back.

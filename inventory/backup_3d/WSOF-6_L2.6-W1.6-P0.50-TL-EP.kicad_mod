@@ -1,0 +1,223 @@
+(footprint "WSOF-6_L2.6-W1.6-P0.50-TL-EP"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -4.5 0)
+		(layer "F.SilkS")
+		(uuid "f0724ea1-b410-4729-b7f2-aa632f2080f6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "WSOF-6_L2.6-W1.6-P0.50-TL-EP"
+		(at 0 4.5 0)
+		(layer "F.Fab")
+		(uuid "c7c84d16-b442-4cf1-87bd-150e440d1dc3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d1af454e-e5f2-44d2-808e-77a30e4cb360")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "881fd1c2-a2b4-4991-b268-e3fff91b2827")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC Part" "C78960"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "241d6537-f43a-474f-ac1a-87876e3adb6c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.58 -0.88)
+		(end 1.58 -0.88)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f76d66c6-143b-43eb-b6fc-061e1c5bfa89")
+	)
+	(fp_line
+		(start -1.58 0.88)
+		(end 1.58 0.88)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "67b64ef6-ee55-420c-b160-806a77b6acf7")
+	)
+	(fp_circle
+		(center -1.98 -0.5)
+		(end -1.9 -0.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "fc8e691e-224d-4d87-a546-bf1173f7e7fa")
+	)
+	(fp_circle
+		(center -1.5 -0.8)
+		(end -1.47 -0.8)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "763b1881-8258-48fe-b32c-a91c30520aa6")
+	)
+	(fp_circle
+		(center -1.8 -0.5)
+		(end -1.73 -0.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "Cmts.User")
+		(uuid "6da5d7fd-ecd9-45df-beeb-07e72200ed33")
+	)
+	(fp_line
+		(start -1.5 -0.8)
+		(end 1.5 -0.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f3f00d6d-7515-4233-8088-0223d6df633c")
+	)
+	(fp_line
+		(start -1.5 0.8)
+		(end -1.5 -0.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "771daa8b-4b05-4625-b183-b0827a7089e9")
+	)
+	(fp_line
+		(start 1.5 -0.8)
+		(end 1.5 0.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5dd99075-4981-424b-8211-8ff89678cd2b")
+	)
+	(fp_line
+		(start 1.5 0.8)
+		(end -1.5 0.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3b4b3e81-fe0e-4347-8c2e-ac57dc438c63")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "715a4889-376a-4fa5-8709-46f63526df9b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.43 -0.5)
+		(size 0.505 0.28)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "cb7ae4f7-c5e4-455c-9524-b03af977cbe9")
+	)
+	(pad "2" smd rect
+		(at -1.43 0)
+		(size 0.505 0.28)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b8315b77-cc4e-4286-85fb-2b98b7b70c83")
+	)
+	(pad "3" smd rect
+		(at -1.43 0.5)
+		(size 0.505 0.28)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5c6b2105-6e43-47ae-a187-75bea2509d56")
+	)
+	(pad "4" smd rect
+		(at 1.43 0.5)
+		(size 0.505 0.28)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "be8e98ee-5a06-4e06-a37c-fde3c960bbc5")
+	)
+	(pad "5" smd rect
+		(at 1.43 0)
+		(size 0.505 0.28)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9f1f2d7a-f8a4-467b-a14b-e2bbfc160db5")
+	)
+	(pad "6" smd rect
+		(at 1.43 -0.5)
+		(size 0.505 0.28)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e7a9700a-33c5-4d91-bae5-8e51111ac49e")
+	)
+	(pad "7" smd rect
+		(at 0 0)
+		(size 1.5 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "11941b2a-53db-4c77-b9a6-21cbd5a5effa")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/macha/OneDrive/Documentos/Medisom/MIC_V2/libs/easyeda/easyeda.3dshapes/WSOF-6_L1.6-W2.6-H0.8-P0.50.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
