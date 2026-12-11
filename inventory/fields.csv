@@ -1,0 +1,21 @@
+field,catalog_count,catalog_nonempty,catalog_blank,library_count,library_nonempty,distinct_values,example,used_by
+Datasheet,620,440,180,31,28,82,https://www.lcsc.com/datasheet/lcsc_datasheet_23 | https://www.lcsc.com/datasheet/lcsc_datasheet_23,82
+Description,620,607,13,31,21,185,RES 120Ω ±1% 62.5mW 0402 | 125mW Thick Film Resistors 150V ±100ppm/℃ ±1% 39,82
+Footprint,620,439,181,31,31,107,Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_Ha | Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_Ha,82
+Reference,620,620,0,31,31,555,R8 | R6,82
+Value,620,620,0,31,24,180,120R | 390R,82
+LCSC,394,394,0,19,19,170,C114758 | C25109,58
+MPN,221,197,24,17,17,108,CR0805-JW-121ELF | CRCW0805390RFKEA,31
+Observations,200,128,72,4,3,59,Accepts other suppliers | 35V 850mA 8x10.5mm,36
+Manufacturer,159,149,10,16,16,33,BOURNS | UNI-ROYAL(Uniroyal Elec),22
+Supplier Part,38,2,36,8,7,2,652-CR0805JW-121ELF | C49308084,11
+Type,32,27,5,0,0,2,SMD | THT,6
+Supplier,29,2,27,8,8,2,MOUSER | LCSC,8
+Sim.Device,9,7,2,1,1,2,D | NPN,3
+Sim.Pins,9,7,2,1,1,2,1=K 2=A | 1=B 2=E 3=C,3
+Color,4,2,2,0,0,2,Red | Blue,2
+Link,2,2,0,1,1,1,https://www.lcsc.com/product-detail/C2162971.htm | https://www.lcsc.com/product-detail/C2162971.htm,1
+Equivalent,1,1,0,0,0,1,C357622,1
+ki_fp_filters,0,0,0,10,10,0,6P6C* RJ12* RJ18* RJ25* | D*MiniMELF*,0
+ki_keywords,0,0,0,17,17,0,6P6C RJ socket connector | Ambient Light Sensors,0
+ki_locked,0,0,0,1,0,0,,0

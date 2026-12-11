@@ -1,0 +1,188 @@
+sheet,value,footprint,mpn,decoded,decoded_value,decoded_size,catalog_value,catalog_size,verdict
+0805resistors,330,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF3300TCE,RES 330Ω ±1% 62.5mW 0402,330,0402,330,,description-stale
+0805resistors,510,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF5100TCE,RES 510Ω ±1% 62.5mW 0402,510,0402,510,,description-stale
+0805resistors,470,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF4700TCE,RES 470Ω ±1% 62.5mW 0402,470,0402,470,,description-stale
+0805resistors,5.1k,R_0805_2012Metric,0805W8F5101T5E,RES 5.1kΩ ±1% 125mW 0805,5.1k,0805,5.1k,,description-stale
+0805resistors,5.6k,R_0805_2012Metric,0805W8F5601T5E,RES 5.6kΩ ±1% 125mW 0805,5.6k,0805,5.6k,,description-stale
+0805resistors,3.9k,R_0805_2012Metric,0805W8F3901T5E,RES 3.9kΩ ±1% 125mW 0805,3.9k,0805,3.9k,,description-stale
+0805resistors,0,R_0805_2012Metric,0805W8F0000T5E,RES 0Ω ±1% 125mW 0805,0,0805,0,,description-stale
+0805resistors,33k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF3302TCE,RES 33kΩ ±1% 62.5mW 0402,33k,0402,33k,,description-stale
+0805resistors,2k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF2001TCE,RES 2kΩ ±1% 62.5mW 0402,2k,0402,2k,,description-stale
+0805resistors,220mR 250mW,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1206W4J022KT5E,RES 0.22Ω ±5% 250mW 1206,0.22,1206,220mR 250mW,,description-stale
+0805resistors,33k,R_0805_2012Metric,0805W8F3302T5E,RES 33kΩ ±1% 125mW 0805,33k,0805,33k,,description-stale
+0805resistors,1M,R_0805_2012Metric,0805W8F1004T5E,RES 1MΩ ±1% 125mW 0805,1M,0805,1M,,description-stale
+0805resistors,4.7k,R_0805_2012Metric,0805W8F4701T5E,RES 4.7kΩ ±1% 125mW 0805,4.7k,0805,4.7k,,description-stale
+0805resistors,1k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF1001TCE,RES 1kΩ ±1% 62.5mW 0402,1k,0402,1k,,description-stale
+0805resistors,300,R_0805_2012Metric,0805W8F3000T5E,RES 300Ω ±1% 125mW 0805,300,0805,300,,description-stale
+0805resistors,15k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF1502TCE,RES 15kΩ ±1% 62.5mW 0402,15k,0402,15k,,description-stale
+0805resistors,47k,R_0805_2012Metric,0805W8F4702T5E,RES 47kΩ ±1% 125mW 0805,47k,0805,47k,,description-stale
+0805resistors,6.8k,R_0805_2012Metric,0805W8F6801T5E,RES 6.8kΩ ±1% 125mW 0805,6.8k,0805,6.8k,,description-stale
+0805resistors,2.7k,R_0805_2012Metric,0805W8F2701T5E,RES 2.7kΩ ±1% 125mW 0805,2.7k,0805,2.7k,,description-stale
+0805resistors,100k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF1003TCE,RES 100kΩ ±1% 62.5mW 0402,100k,0402,100k,,description-stale
+0805resistors,560,R_0805_2012Metric,0805W8F5600T5E,RES 560Ω ±1% 125mW 0805,560,0805,560,,description-stale
+0805resistors,10k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF1002TCE,RES 10kΩ ±1% 62.5mW 0402,10k,0402,10k,,description-stale
+0805resistors,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+0805resistors,22k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF2202TCE,RES 22kΩ ±1% 62.5mW 0402,22k,0402,22k,,description-stale
+0805resistors,20k,R_0805_2012Metric,0805W8F2002T5E,RES 20kΩ ±1% 125mW 0805,20k,0805,20k,,description-stale
+0805resistors,22k,R_0805_2012Metric,0805W8F2202T5E,RES 22kΩ ±1% 125mW 0805,22k,0805,22k,,description-stale
+0805resistors,15k,R_0805_2012Metric,0805W8F1502T5E,RES 15kΩ ±1% 125mW 0805,15k,0805,15k,,description-stale
+0805resistors,1.5k,R_0805_2012Metric,0805W8F1501T5E,RES 1.5kΩ ±1% 125mW 0805,1.5k,0805,1.5k,,description-stale
+0805resistors,1.2k,R_0805_2012Metric,0805W8F1201T5E,RES 1.2kΩ ±1% 125mW 0805,1.2k,0805,1.2k,,description-stale
+0805resistors,220k,R_0805_2012Metric,0805W8F2203T5E,RES 220kΩ ±1% 125mW 0805,220k,0805,220k,,description-stale
+0805resistors,120,R_0805_2012Metric,0805W8F1200T5E,RES 120Ω ±1% 125mW 0805,120,0805,120,,description-stale
+0805resistors,150,R_0805_2012Metric,0805W8F1500T5E,RES 150Ω ±1% 125mW 0805,150,0805,150,,description-stale
+0805resistors,1k,R_0805_2012Metric,0805W8F1001T5E,RES 1kΩ ±1% 125mW 0805,1k,0805,1k,,description-stale
+0805resistors,12k,R_0805_2012Metric,0805W8F1202T5E,RES 12kΩ ±1% 125mW 0805,12k,0805,12k,,description-stale
+0805resistors,3.3k,R_0805_2012Metric,0805W8F3301T5E,RES 3.3kΩ ±1% 125mW 0805,3.3k,0805,3.3k,,description-stale
+0805resistors,20k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF2002TCE,RES 20kΩ ±1% 62.5mW 0402,20k,0402,20k,,description-stale
+0805resistors,12k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF1202TCE,RES 12kΩ ±1% 62.5mW 0402,12k,0402,12k,,description-stale
+0805resistors,2.2k,R_0805_2012Metric,0805W8F2201T5E,RES 2.2kΩ ±1% 125mW 0805,2.2k,0805,2.2k,,description-stale
+0805resistors,8.2k,R_0805_2012Metric,0805W8F8201T5E,RES 8.2kΩ ±1% 125mW 0805,8.2k,0805,8.2k,,description-stale
+0805resistors,200k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF2003TCE,RES 200kΩ ±1% 62.5mW 0402,200k,0402,200k,,description-stale
+0805resistors,100k,R_0805_2012Metric,0805W8F1003T5E,RES 100kΩ ±1% 125mW 0805,100k,0805,100k,,description-stale
+0805resistors,150k,R_0805_2012Metric,0805W8F1503T5E,RES 150kΩ ±1% 125mW 0805,150k,0805,150k,,description-stale
+0805resistors,1.5k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF1501TCE,RES 1.5kΩ ±1% 62.5mW 0402,1.5k,0402,1.5k,,description-stale
+0805resistors,47k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF4702TCE,RES 47kΩ ±1% 62.5mW 0402,47k,0402,47k,,description-stale
+0805resistors,10,R_0805_2012Metric,0805W8F100JT5E,RES 10Ω ±1% 125mW 0805,10,0805,10,,description-stale
+0805resistors,100,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF1000TCE,RES 100Ω ±1% 62.5mW 0402,100,0402,100,,description-stale
+0805resistors,100,R_0805_2012Metric,0805W8F1000T5E,RES 100Ω ±1% 125mW 0805,100,0805,100,,description-stale
+0805resistors,220,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF2200TCE,RES 220Ω ±1% 62.5mW 0402,220,0402,220,,description-stale
+Capacitors,1nF,C_0805_2012Metric,CL21B102KBCNNNC,CAP 1nF ±10% 0805,1nF,0805,1nF,,description-stale
+Capacitors,220uF,Cap_polymer,35TKV220M8X10.5,CAP 220uF 35V ±20% 8x10.5,220uF,,220uF,,description-stale
+Capacitors,100nF,C_0805_2012Metric,CL05B104KB54PNC,CAP 100nF ±10% 0402,100nF,0402,100nF,,description-stale
+Capacitors,220uF,CP_Elec_6.3x7.7,35TKV220M8X10.5,CAP 220uF 35V ±20% 8x10.5,220uF,,220uF,,description-stale
+Capacitors,1uF,C_0805_2012Metric,CL21B105KBFNNNE,CAP 1uF ±10% 0805,1uF,0805,1uF,,description-stale
+Capacitors,4.7uF,C_0805_2012Metric,CL21A475KAQNNNE,CAP 4.7uF ±10% 0805,4.7uF,0805,4.7uF,,description-stale
+Capacitors,22nF,C_0805_2012Metric,CL21B223KBANNNC,CAP 22nF ±10% 0805,22nF,0805,22nF,,description-stale
+Capacitors,10nF,C_0805_2012Metric,CL21B103KBANNNC,CAP 10nF ±10% 0805,10nF,0805,10nF,,description-stale
+Capacitors,22uF,C_0805_2012Metric,CL21A226MAQNNNE,CAP 22uF ±20% 0805,22uF,0805,22uF,,description-stale
+Capacitors,10uF,C_0805_2012Metric,CL21A106KAYNNNE,CAP 10uF ±10% 0805,10uF,0805,10uF,,description-stale
+Capacitors,470nF,C_0805_2012Metric,CL21B474KBFNNNE,CAP 470nF ±10% 0805,470nF,0805,470nF,,description-stale
+Capacitors,220nF,C_0805_2012Metric,CL21B224KBFNNNE,CAP 220nF ±10% 0805,220nF,0805,220nF,,description-stale
+Capacitors,100uF,CP_Elec_6.3x7.7,35TZV100M6.3X8,CAP 100uF 35V ±20% 6.3x8,100uF,,100uF,,description-stale
+Capacitors,10nF,C_0805_2012Metric,CL05B103KB5NNNC,CAP 10nF ±10% 0402,10nF,0402,10nF,,description-stale
+Connectors,10k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+Connectors,10k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+Connectors,10k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+Connectors,10k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+Integrated_Circuits,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+Integrated_Circuits,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+Integrated_Circuits,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+Integrated_Circuits,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+Integrated_Circuits,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+microcontrollers,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+microcontrollers,2.2k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,0805W8F2201T5E,RES 2.2kΩ ±1% 125mW 0805,2.2k,0805,2.2k,,description-stale
+microcontrollers,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+microcontrollers,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+microcontrollers,2.2k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,0805W8F2201T5E,RES 2.2kΩ ±1% 125mW 0805,2.2k,0805,2.2k,,description-stale
+microcontrollers,2.2k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,0805W8F2201T5E,RES 2.2kΩ ±1% 125mW 0805,2.2k,0805,2.2k,,description-stale
+microcontrollers,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+microcontrollers,2.2k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,0805W8F2201T5E,RES 2.2kΩ ±1% 125mW 0805,2.2k,0805,2.2k,,description-stale
+misc_circuits,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+misc_circuits,1k,R_0805_2012Metric,0805W8F1001T5E,RES 1kΩ ±1% 125mW 0805,1k,0805,1k,,description-stale
+misc_circuits,10uF,C_0805_2012Metric,CL21A106KAYNNNE,CAP 10uF ±10% 0805,10uF,0805,10uF,,description-stale
+misc_circuits,330,R_0805_2012Metric,0805W8F3300T5E,RES 330Ω ±1% 125mW 0805,330,0805,330,,description-stale
+misc_circuits,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+misc_circuits,22k,R_0805_2012Metric,0805W8F2202T5E,RES 22kΩ ±1% 125mW 0805,22k,0805,22k,,description-stale
+misc_circuits,1nF,C_0805_2012Metric,CL21B102KBCNNNC,CAP 1nF ±10% 0805,1nF,0805,1nF,,description-stale
+misc_circuits,5k6,R_0805_2012Metric,0805W8F5601T5E,RES 5.6kΩ ±1% 125mW 0805,5.6k,0805,5k6,,description-stale
+misc_circuits,220k,R_0805_2012Metric,0805W8F2203T5E,RES 220kΩ ±1% 125mW 0805,220k,0805,220k,,description-stale
+misc_circuits,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+misc_circuits,1k,R_0805_2012Metric,0805W8F1001T5E,RES 1kΩ ±1% 125mW 0805,1k,0805,1k,,description-stale
+misc_circuits,10uF,C_0805_2012Metric,CL21A106KAYNNNE,CAP 10uF ±10% 0805,10uF,0805,10uF,,description-stale
+misc_circuits,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+misc_circuits,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+misc_circuits,330,R_0805_2012Metric,0805W8F3300T5E,RES 330Ω ±1% 125mW 0805,330,0805,330,,description-stale
+misc_circuits,330,R_0805_2012Metric,0805W8F3300T5E,RES 330Ω ±1% 125mW 0805,330,0805,330,,description-stale
+misc_circuits,1k,R_0805_2012Metric,0805W8F1001T5E,RES 1kΩ ±1% 125mW 0805,1k,0805,1k,,description-stale
+misc_circuits,330,R_0805_2012Metric,0805W8F3300T5E,RES 330Ω ±1% 125mW 0805,330,0805,330,,description-stale
+misc_circuits,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+misc_circuits,5k6,R_0805_2012Metric,0805W8F5601T5E,RES 5.6kΩ ±1% 125mW 0805,5.6k,0805,5k6,,description-stale
+misc_circuits,100k,R_0805_2012Metric,0805W8F1003T5E,RES 100kΩ ±1% 125mW 0805,100k,0805,100k,,description-stale
+misc_circuits,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+misc_circuits,2k2,R_0805_2012Metric,0805W8F2201T5E,RES 2.2kΩ ±1% 125mW 0805,2.2k,0805,2k2,,description-stale
+misc_circuits,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+misc_circuits,10uF,C_0805_2012Metric,CL21A106KAYNNNE,CAP 10uF ±10% 0805,10uF,0805,10uF,,description-stale
+misc_circuits,330,R_0805_2012Metric,0805W8F3300T5E,RES 330Ω ±1% 125mW 0805,330,0805,330,,description-stale
+misc_circuits,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+misc_circuits,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+misc_circuits,2k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF2001TCE,RES 2kΩ ±1% 62.5mW 0402,2k,0402,2k,,description-stale
+misc_circuits,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+misc_circuits,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+misc_circuits,100,R_0805_2012Metric,0805W8F1000T5E,RES 100Ω ±1% 125mW 0805,100,0805,100,,description-stale
+misc_circuits,330,R_0805_2012Metric,0805W8F3300T5E,RES 330Ω ±1% 125mW 0805,330,0805,330,,description-stale
+misc_circuits,220k,R_0805_2012Metric,0805W8F2203T5E,RES 220kΩ ±1% 125mW 0805,220k,0805,220k,,description-stale
+misc_circuits2,330,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,0805W8F3300T5E,RES 330Ω ±1% 125mW 0805,330,0805,330,,description-stale
+misc_circuits2,5.1k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,0805W8F5101T5E,RES 5.1kΩ ±1% 125mW 0805,5.1k,0805,5.1k,,description-stale
+misc_circuits2,2.2k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,0805W8F2201T5E,RES 2.2kΩ ±1% 125mW 0805,2.2k,0805,2.2k,,description-stale
+misc_circuits2,330,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,0805W8F3300T5E,RES 330Ω ±1% 125mW 0805,330,0805,330,,description-stale
+misc_circuits2,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+misc_circuits2,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+misc_circuits2,5.1k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,0805W8F5101T5E,RES 5.1kΩ ±1% 125mW 0805,5.1k,0805,5.1k,,description-stale
+misc_circuits2,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+misc_circuits2,220uF,Cap_polymer,35TKV220M8X10.5,CAP 220uF 35V ±20% 8x10.5,220uF,,220uF,,description-stale
+misc_circuits2,2.2k,R_0805_2012Metric,0805W8F2201T5E,RES 2.2kΩ ±1% 125mW 0805,2.2k,0805,2.2k,,description-stale
+misc_circuits2,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+Regulators,2.2k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,0805W8F2201T5E,RES 2.2kΩ ±1% 125mW 0805,2.2k,0805,2.2k,,description-stale
+Regulators,100uF,CP_Elec_6.3x7.7,35TZV100M6.3X8,CAP 100uF 35V ±20% 6.3x8,100uF,,100uF,,description-stale
+Regulators,10uF,C_0805_2012Metric,CL21A106KAYNNNE,CAP 10uF ±10% 0805,10uF,0805,10uF,,description-stale
+Regulators,100uF,CP_Elec_6.3x7.7,35TZV100M6.3X8,CAP 100uF 35V ±20% 6.3x8,100uF,,100uF,,description-stale
+Regulators,10uF,C_0805_2012Metric,CL21A106KAYNNNE,CAP 10uF ±10% 0805,10uF,0805,10uF,,description-stale
+Regulators,220uF,CP_Elec_6.3x7.7,35TKV220M8X10.5,CAP 220uF 35V ±20% 8x10.5,220uF,,220uF,,description-stale
+Regulators,220uF,CP_Elec_6.3x7.7,35TKV220M8X10.5,CAP 220uF 35V ±20% 8x10.5,220uF,,220uF,,description-stale
+Regulators,220uF,CP_Elec_6.3x7.7,35TKV220M8X10.5,CAP 220uF 35V ±20% 8x10.5,220uF,,220uF,,description-stale
+Regulators,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+Regulators,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+Regulators,220uF,CP_Elec_6.3x7.7,35TKV220M8X10.5,CAP 220uF 35V ±20% 8x10.5,220uF,,220uF,,description-stale
+Regulators,2.2k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,0805W8F2201T5E,RES 2.2kΩ ±1% 125mW 0805,2.2k,0805,2.2k,,description-stale
+Regulators,330,R_0805_2012Metric,0805W8F3300T5E,RES 330Ω ±1% 125mW 0805,330,0805,330,,description-stale
+Regulators,220uF,CP_Elec_6.3x7.7,35TKV220M8X10.5,CAP 220uF 35V ±20% 8x10.5,220uF,,220uF,,description-stale
+Resistors,330,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF3300TCE,RES 330Ω ±1% 62.5mW 0402,330,0402,330,,description-stale
+Resistors,510,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF5100TCE,RES 510Ω ±1% 62.5mW 0402,510,0402,510,,description-stale
+Resistors,470,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF4700TCE,RES 470Ω ±1% 62.5mW 0402,470,0402,470,,description-stale
+Resistors,5.1k,R_0805_2012Metric,0805W8F5101T5E,RES 5.1kΩ ±1% 125mW 0805,5.1k,0805,5.1k,,description-stale
+Resistors,5.1k,R_0805_2012Metric,0805W8F5101T5E,RES 5.1kΩ ±1% 125mW 0805,5.1k,0805,5.1k,,description-stale
+Resistors,5.6k,R_0805_2012Metric,0805W8F5601T5E,RES 5.6kΩ ±1% 125mW 0805,5.6k,0805,5.6k,,description-stale
+Resistors,3.9k,R_0805_2012Metric,0805W8F3901T5E,RES 3.9kΩ ±1% 125mW 0805,3.9k,0805,3.9k,,description-stale
+Resistors,0,R_0805_2012Metric,0805W8F0000T5E,RES 0Ω ±1% 125mW 0805,0,0805,0,,description-stale
+Resistors,33k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF3302TCE,RES 33kΩ ±1% 62.5mW 0402,33k,0402,33k,,description-stale
+Resistors,2k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF2001TCE,RES 2kΩ ±1% 62.5mW 0402,2k,0402,2k,,description-stale
+Resistors,220mR 250mW,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1206W4J022KT5E,RES 0.22Ω ±5% 250mW 1206,0.22,1206,220mR 250mW,,description-stale
+Resistors,33k,R_0805_2012Metric,0805W8F3302T5E,RES 33kΩ ±1% 125mW 0805,33k,0805,33k,,description-stale
+Resistors,1M,R_0805_2012Metric,0805W8F1004T5E,RES 1MΩ ±1% 125mW 0805,1M,0805,1M,,description-stale
+Resistors,4.7k,R_0805_2012Metric,0805W8F4701T5E,RES 4.7kΩ ±1% 125mW 0805,4.7k,0805,4.7k,,description-stale
+Resistors,1k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF1001TCE,RES 1kΩ ±1% 62.5mW 0402,1k,0402,1k,,description-stale
+Resistors,300,R_0805_2012Metric,0805W8F3000T5E,RES 300Ω ±1% 125mW 0805,300,0805,300,,description-stale
+Resistors,15k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF1502TCE,RES 15kΩ ±1% 62.5mW 0402,15k,0402,15k,,description-stale
+Resistors,47k,R_0805_2012Metric,0805W8F4702T5E,RES 47kΩ ±1% 125mW 0805,47k,0805,47k,,description-stale
+Resistors,6.8k,R_0805_2012Metric,0805W8F6801T5E,RES 6.8kΩ ±1% 125mW 0805,6.8k,0805,6.8k,,description-stale
+Resistors,2.7k,R_0805_2012Metric,0805W8F2701T5E,RES 2.7kΩ ±1% 125mW 0805,2.7k,0805,2.7k,,description-stale
+Resistors,100k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF1003TCE,RES 100kΩ ±1% 62.5mW 0402,100k,0402,100k,,description-stale
+Resistors,560,R_0805_2012Metric,0805W8F5600T5E,RES 560Ω ±1% 125mW 0805,560,0805,560,,description-stale
+Resistors,10k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF1002TCE,RES 10kΩ ±1% 62.5mW 0402,10k,0402,10k,,description-stale
+Resistors,10k,R_0805_2012Metric,0805W8F1002T5E,RES 10kΩ ±1% 125mW 0805,10k,0805,10k,,description-stale
+Resistors,22k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF2202TCE,RES 22kΩ ±1% 62.5mW 0402,22k,0402,22k,,description-stale
+Resistors,20k,R_0805_2012Metric,0805W8F2002T5E,RES 20kΩ ±1% 125mW 0805,20k,0805,20k,,description-stale
+Resistors,22k,R_0805_2012Metric,0805W8F2202T5E,RES 22kΩ ±1% 125mW 0805,22k,0805,22k,,description-stale
+Resistors,15k,R_0805_2012Metric,0805W8F1502T5E,RES 15kΩ ±1% 125mW 0805,15k,0805,15k,,description-stale
+Resistors,1.5k,R_0805_2012Metric,0805W8F1501T5E,RES 1.5kΩ ±1% 125mW 0805,1.5k,0805,1.5k,,description-stale
+Resistors,1.2k,R_0805_2012Metric,0805W8F1201T5E,RES 1.2kΩ ±1% 125mW 0805,1.2k,0805,1.2k,,description-stale
+Resistors,220k,R_0805_2012Metric,0805W8F2203T5E,RES 220kΩ ±1% 125mW 0805,220k,0805,220k,,description-stale
+Resistors,120,R_0805_2012Metric,0805W8F1200T5E,RES 120Ω ±1% 125mW 0805,120,0805,120,,description-stale
+Resistors,150,R_0805_2012Metric,0805W8F1500T5E,RES 150Ω ±1% 125mW 0805,150,0805,150,,description-stale
+Resistors,1k,R_0805_2012Metric,0805W8F1001T5E,RES 1kΩ ±1% 125mW 0805,1k,0805,1k,,description-stale
+Resistors,12k,R_0805_2012Metric,0805W8F1202T5E,RES 12kΩ ±1% 125mW 0805,12k,0805,12k,,description-stale
+Resistors,3.3k,R_0805_2012Metric,0805W8F3301T5E,RES 3.3kΩ ±1% 125mW 0805,3.3k,0805,3.3k,,description-stale
+Resistors,20k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF2002TCE,RES 20kΩ ±1% 62.5mW 0402,20k,0402,20k,,description-stale
+Resistors,12k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF1202TCE,RES 12kΩ ±1% 62.5mW 0402,12k,0402,12k,,description-stale
+Resistors,2.2k,R_0805_2012Metric,0805W8F2201T5E,RES 2.2kΩ ±1% 125mW 0805,2.2k,0805,2.2k,,description-stale
+Resistors,8.2k,R_0805_2012Metric,0805W8F8201T5E,RES 8.2kΩ ±1% 125mW 0805,8.2k,0805,8.2k,,description-stale
+Resistors,200k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF2003TCE,RES 200kΩ ±1% 62.5mW 0402,200k,0402,200k,,description-stale
+Resistors,100k,R_0805_2012Metric,0805W8F1003T5E,RES 100kΩ ±1% 125mW 0805,100k,0805,100k,,description-stale
+Resistors,150k,R_0805_2012Metric,0805W8F1503T5E,RES 150kΩ ±1% 125mW 0805,150k,0805,150k,,description-stale
+Resistors,1.5k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF1501TCE,RES 1.5kΩ ±1% 62.5mW 0402,1.5k,0402,1.5k,,description-stale
+Resistors,47k,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF4702TCE,RES 47kΩ ±1% 62.5mW 0402,47k,0402,47k,,description-stale
+Resistors,10,R_0805_2012Metric,0805W8F100JT5E,RES 10Ω ±1% 125mW 0805,10,0805,10,,description-stale
+Resistors,100,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF1000TCE,RES 100Ω ±1% 62.5mW 0402,100,0402,100,,description-stale
+Resistors,100,R_0805_2012Metric,0805W8F1000T5E,RES 100Ω ±1% 125mW 0805,100,0805,100,,description-stale
+Resistors,220,R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,0402WGF2200TCE,RES 220Ω ±1% 62.5mW 0402,220,0402,220,,description-stale

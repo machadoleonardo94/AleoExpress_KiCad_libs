@@ -1,0 +1,129 @@
+kind,sheet,lib_id,value,footprint,current_mpn,proposed_lcsc,proposed_mpn,proposed_manufacturer,match,confidence,source,note
+fill-lcsc,Capacitors,Device:C,180nF,Capacitor_THT:C_Rect_L10.0mm_W5.0mm_P5.00mm_P7.50mm,W222A184KD5L00A00A,C22363876,,,value+package,strong,EquiC0r3X\Arquivos de fabricação\PCBs\Controle de Travamento V12\bom.csv,C22363876 x2
+fill-lcsc,Combined_Common_Components_Pack,Connector:TestPoint,TP_pad_1mm,TestPoint:TestPoint_Pad_D1.0mm,,,,,,none,,
+fill-lcsc,Combined_Common_Components_Pack,Device:Buzzer,Buzzer,Buzzer_Beeper:Buzzer_12x9.5RM7.6,,C96491,,,value+package,strong,EquiC0r3X\Arquivos de fabricação\PCBs\Central Eclusa automática V30\bom.csv,C96491 x6
+fill-lcsc,Combined_Common_Components_Pack,Connector:TestPoint,TP_loop_2.54mm,TestPoint:TestPoint_Bridge_Pitch2.54mm_Drill0.7mm,,,,,,none,,
+fill-lcsc,Combined_Common_Components_Pack,Connector:TestPoint,TP_hole_1.5mm,TestPoint:TestPoint_Loop_D2.54mm_Drill1.5mm_Beaded,,,,,,none,,
+fill-lcsc,Combined_Common_Components_Pack,Mechanical:MountingHole,MountingHole,MountingHole:MountingHole_3.2mm_M3,,,,,,none,,
+fill-lcsc,Integrated_Circuits,Amplifier_Operational:LM358,LM358,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,,,,,none,,
+fill-lcsc,Integrated_Circuits,Amplifier_Operational:LM358,LM358,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,,,,,none,,
+fill-lcsc,Integrated_Circuits,Amplifier_Operational:LM358,LM358,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,,,,,none,,
+fill-lcsc,microcontrollers,ALeoExpress:ESP32-C3-DevKitM-1,ESP32-C3-Supermini,Aleoexpress:ESP32-C3-Supermini,,,,,value+package,none,Echoes of Termina\Hardware\PCBs\Marajoara_PCB\production\bom.csv,
+fill-lcsc,microcontrollers,RF_Module:ESP32-S3-WROOM-1,ESP32-S3-WROOM-1,RF_Module:ESP32-S3-WROOM-1,,,,,value+package,none,HabitatControl-hardware\Habitat_V5\production\bom.csv,
+fill-lcsc,misc_circuits,Diode:SM4007,SM4007,Diode_SMD:D_MELF,,,,,value+package,none,Brewers_control_panel\zero-crossing\production\bom.csv,
+fill-lcsc,misc_circuits,Device:R,1k,Resistor_SMD:R_0603_1608Metric,,,,,,none,,
+fill-lcsc,misc_circuits,Battery_Management:DW01A,DW01A,Package_TO_SOT_SMD:SOT-23-6,,,,,,none,,
+fill-lcsc,misc_circuits,Diode:PTVS5V0Z1USK,PTVS5V0Z1USK,Diode_SMD:Nexperia_DSN1608-2_1.6x0.8mm,,,,,,none,,
+fill-lcsc,misc_circuits,Device:R,5k6,Resistor_SMD:R_0603_1608Metric,,,,,,none,,
+fill-lcsc,misc_circuits,Device:C,100n,Capacitor_SMD:C_0603_1608Metric,,,,,,none,,
+fill-lcsc,misc_circuits,Device:R,1k,Resistor_SMD:R_0603_1608Metric,,,,,,none,,
+fill-lcsc,misc_circuits,Transistor_FET:FDS9926A,FDS9926A,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,,,,,none,,
+fill-lcsc,misc_circuits,Diode:PTVS5V0Z1USK,PTVS5V0Z1USK,Diode_SMD:Nexperia_DSN1608-2_1.6x0.8mm,,,,,,none,,
+fill-lcsc,misc_circuits,Transistor_BJT:BC817,BC817,Package_TO_SOT_SMD:SOT-23,,C52801,"BC817-40,215",Nexperia,value+package,strong,Brewers_control_panel\zero-crossing\production\bom.csv,C52801 x9
+fill-lcsc,misc_circuits,Device:R,1k,Resistor_SMD:R_0603_1608Metric,,,,,,none,,
+fill-lcsc,misc_circuits,Connector:USB_C_Plug_USB2.0,USB_C_Plug_USB2.0,Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12,,,,,,none,,
+fill-lcsc,misc_circuits,Diode:SM4007,SM4007,Diode_SMD:D_MELF,,,,,value+package,none,Brewers_control_panel\zero-crossing\production\bom.csv,
+fill-lcsc,misc_circuits,Device:R,5k6,Resistor_SMD:R_0603_1608Metric,,,,,,none,,
+fill-lcsc,misc_circuits,Device:LED,LED,LED_SMD:LED_0805_2012Metric,,C84256,,,value+package,strong,Brewers_control_panel\zero-crossing\production\bom.csv,C84256 x13
+fill-lcsc,misc_circuits,Device:R,2k2,Resistor_SMD:R_0603_1608Metric,,,,,,none,,
+fill-lcsc,misc_circuits,Diode:SM4007,SM4007,Diode_SMD:D_MELF,,,,,value+package,none,Brewers_control_panel\zero-crossing\production\bom.csv,
+fill-lcsc,misc_circuits,Diode:SM4007,SM4007,Diode_SMD:D_MELF,,,,,value+package,none,Brewers_control_panel\zero-crossing\production\bom.csv,
+fill-lcsc,misc_circuits,Battery_Management:TP4057,TP4057,Package_TO_SOT_SMD:TSOT-23-5,,,,,,none,,
+fill-lcsc,misc_circuits,Connector:Conn_01x02_Socket,Conn_01x02_Socket,Connector_Molex:Molex_KK-254_AE-6410-02A_1x02_P2.54mm_Vertical,,C49023803,,,value+package,strong,Echoes of Termina\Hardware\PCBs\Echoes_of_Termina\production\bom.csv,C49023803 x6
+fill-lcsc,misc_circuits,Device:R,0R22,Resistor_SMD:R_2010_5025Metric,,C2999625,,,value+package,strong,lux-et-tenebris\Hardware\lux-et-pcb\production\bom.csv,C2999625 x2
+fill-lcsc,misc_circuits,Connector:Conn_01x02_Pin,Conn_01x02_Pin,"Connector_Phoenix_GMSTB:PhoenixContact_GMSTBA_2,5_2-G-7,62_1x02_P7.62mm_Horizontal",,,,,value+package,none,Brewers_control_panel\zero-crossing\production\bom.csv,
+fill-lcsc,misc_circuits,Diode:SM4007,SM4007,Diode_SMD:D_MELF,,,,,value+package,none,Brewers_control_panel\zero-crossing\production\bom.csv,
+fill-lcsc,misc_circuits,Connector:Conn_01x02_Pin,Conn_01x02_Pin,"Connector_Phoenix_GMSTB:PhoenixContact_GMSTBA_2,5_2-G-7,62_1x02_P7.62mm_Horizontal",,,,,value+package,none,Brewers_control_panel\zero-crossing\production\bom.csv,
+fill-lcsc,misc_circuits,Device:R,100,Resistor_SMD:R_0603_1608Metric,,,,,,none,,
+fill-lcsc,misc_circuits,Device:LED,LED,LED_SMD:LED_0805_2012Metric,,C84256,,,value+package,strong,Brewers_control_panel\zero-crossing\production\bom.csv,C84256 x13
+fill-lcsc,misc_circuits,Motor:Motor_DC,Motor_DC,,,,,,,none,,
+fill-lcsc,misc_circuits,Connector:Conn_01x03_Socket,Conn_01x03_Socket,Connector_JST:JST_NV_B03P-NV_1x03_P5.00mm_Vertical,,,,,value+package,none,EquipaHA\Hardware\Central_V1\production\bom.csv,
+fill-lcsc,misc_circuits,Transistor_FET:FDS9926A,FDS9926A,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,,,,,none,,
+fill-lcsc,misc_circuits2,Connector:Conn_01x03_Socket,Conn_01x03_Socket,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,,,,value+package,none,Echoes of Termina\Hardware\PCBs\Echoes_of_Termina\production\bom.csv,
+fill-lcsc,Optoelectronics,Isolator:PC817,PC817XI,Package_DIP:DIP-4_W8.89mm_SMDSocket_LongPads,PC817B,C2936042,PC817B,Slkor,mpn,strong,EquiC0r3X\PCBs Produção\Controle do Travamento\production\BOM_Relay_board.csv,C2936042 x1
+fill-lcsc,Regulators,Converter_ACDC:HLK-5M05,HLK-5M05,Converter_ACDC:Converter_ACDC_Hi-Link_HLK-5Mxx,,,,,value+package,none,Brewers_control_panel\zero-crossing\production\bom.csv,
+fill-lcsc,Regulators,Jumper:SolderJumper_2_Open,SolderJumper_2_Open,Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,,,,,,none,,
+fill-lcsc,Regulators,Device:R,10k@25,Connector_PinHeader_1.27mm:PinHeader_1x02_P1.27mm_Vertical,,,,,,none,,
+fill-lcsc,Transistors,Transistor_BJT:BC817,BC817,Package_TO_SOT_SMD:SOT-23,"BC817-40,215",C52801,"BC817-40,215",Nexperia,mpn,strong,EquiC0r3X\PCBs Desenvolvimento\Equic0reX_detect\production\CPU_BOM.csv,C52801 x3
+enrich,Combined_Common_Components_Pack,Switch:SW_Push,SW_Push,Button_Switch_SMD:SW_SPST_SKQG_WithStem,,C318884,TS-1187A-B-A-B,XKB Connection,lcsc,strong,EquiC0r3X\Arquivos de fabricação\PCBs\CPU Equic0r3X V15\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Combined_Common_Components_Pack,Device:Polyfuse,Polyfuse,Fuse:Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder,,C22446878,1206L020/48NR,LUTE,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Connectors,Device:R,10k,Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Connectors,Device:R,10k,Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Connectors,Device:R,10k,Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Connectors,Device:R,10k,Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Integrated_Circuits,Device:R,10k,Resistor_SMD:R_0805_2012Metric,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Integrated_Circuits,Device:R,10k,Resistor_SMD:R_0805_2012Metric,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Integrated_Circuits,Device:R,10k,Resistor_SMD:R_0805_2012Metric,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Integrated_Circuits,Device:R,10k,Resistor_SMD:R_0805_2012Metric,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,microcontrollers,Device:R,10k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,microcontrollers,Device:R,2.2k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,C17520,0805W8F2201T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,microcontrollers,Device:R,10k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,microcontrollers,Device:C,100nF,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,,C49678,CC0805KRX7R9BB104,YAGEO,lcsc,strong,Echoes of Termina\Hardware\PCBs\Echoes_of_Termina\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,microcontrollers,Device:R,10k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,microcontrollers,Device:R,2.2k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,C17520,0805W8F2201T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,microcontrollers,Device:C,100nF,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,,C49678,CC0805KRX7R9BB104,YAGEO,lcsc,strong,Echoes of Termina\Hardware\PCBs\Echoes_of_Termina\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,microcontrollers,Device:R,2.2k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,C17520,0805W8F2201T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,microcontrollers,Device:R,10k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,microcontrollers,Device:R,2.2k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,C17520,0805W8F2201T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Device:R,10k,Resistor_SMD:R_0805_2012Metric,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Transistor_FET:2N7002K,2N7002K,Package_TO_SOT_SMD:SOT-23,,C65189,"2N7002,215",Nexperia,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Device:R,330,Resistor_SMD:R_0805_2012Metric,,C17630,0805W8F3300T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Device:R,10k,Resistor_SMD:R_0805_2012Metric,0805W8F1002T5E,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Device:LED,LED_RED,LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,,C84256,NCD0805R1,NATIONSTAR,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Device:R,10k,Resistor_SMD:R_0805_2012Metric,0805W8F1002T5E,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Transistor_FET:2N7002K,2N7002K,Package_TO_SOT_SMD:SOT-23,,C65189,"2N7002,215",Nexperia,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Device:R,10k,Resistor_SMD:R_0805_2012Metric,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Device:R_Potentiometer_Trim,10k,Potentiometer_THT:Potentiometer_Runtron_RM-065_Vertical,,C5205021,RM065-103(10K),BOCHEN,lcsc,strong,EquiC0r3X\Arquivos de fabricação\PCBs\Painel Eclusa V11\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Device:R,330,Resistor_SMD:R_0805_2012Metric,,C17630,0805W8F3300T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Device:R,330,Resistor_SMD:R_0805_2012Metric,,C17630,0805W8F3300T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Device:R,330,Resistor_SMD:R_0805_2012Metric,,C17630,0805W8F3300T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Device:R,10k,Resistor_SMD:R_0805_2012Metric,0805W8F1002T5E,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Device:R,10k,Resistor_SMD:R_0805_2012Metric,0805W8F1002T5E,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Device:R,330,Resistor_SMD:R_0805_2012Metric,,C17630,0805W8F3300T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Device:R,10k,Resistor_SMD:R_0805_2012Metric,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Transistor_FET:2N7002K,2N7002K,Package_TO_SOT_SMD:SOT-23,,C65189,"2N7002,215",Nexperia,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Transistor_FET:2N7002K,2N7002K,Package_TO_SOT_SMD:SOT-23,,C65189,"2N7002,215",Nexperia,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Transistor_FET:2N7002K,2N7002K,Package_TO_SOT_SMD:SOT-23,,C65189,"2N7002,215",Nexperia,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Device:R,10k,Resistor_SMD:R_0805_2012Metric,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Device:R,10k,Resistor_SMD:R_0805_2012Metric,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Transistor_FET:2N7002K,2N7002K,Package_TO_SOT_SMD:SOT-23,,C65189,"2N7002,215",Nexperia,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Transistor_FET:2N7002K,2N7002K,Package_TO_SOT_SMD:SOT-23,,C65189,"2N7002,215",Nexperia,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Device:LED,LED,LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,,C84256,NCD0805R1,NATIONSTAR,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits,Device:R,330,Resistor_SMD:R_0805_2012Metric,,C17630,0805W8F3300T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits2,Device:C,100n,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,,C49678,CC0805KRX7R9BB104,YAGEO,lcsc,strong,Echoes of Termina\Hardware\PCBs\Echoes_of_Termina\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits2,Device:R,330,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,C17630,0805W8F3300T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits2,Device:C,100n,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,,C49678,CC0805KRX7R9BB104,YAGEO,lcsc,strong,Echoes of Termina\Hardware\PCBs\Echoes_of_Termina\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits2,Device:R,2.2k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,C17520,0805W8F2201T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits2,Device:R,330,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,C17630,0805W8F3300T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits2,Transistor_FET:2N7002K,2N7002K,Package_TO_SOT_SMD:SOT-23,,C65189,"2N7002,215",Nexperia,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits2,Device:R,10k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits2,Device:R,10k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits2,Device:R,10k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits2,Device:R,2.2k,Resistor_SMD:R_0805_2012Metric,,C17520,0805W8F2201T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,misc_circuits2,Device:R,10k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Optoelectronics,Device:LED,LED_RED,LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,,C84256,NCD0805R1,NATIONSTAR,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Optoelectronics,Device:LED,LED_BLUE,LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,,C965817,XL-2012UBC,XINGLIGHT,lcsc,strong,Echoes of Termina\Hardware\PCBs\Echoes_of_Termina\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Optoelectronics,LED:WS2812B,WS2812B,LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm,,C2843785,XL-5050RGBC-2812B,XINGLIGHT,lcsc,strong,EquiC0r3X\Arquivos de fabricação\PCBs\Central Eclusa automática V30\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Regulators,Device:R,2.2k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,C17520,0805W8F2201T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Regulators,Device:LED,LED_RED,LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,,C84256,NCD0805R1,NATIONSTAR,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Regulators,Device:R,10k,Resistor_SMD:R_0805_2012Metric,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Regulators,Device:R,10k,Resistor_SMD:R_0805_2012Metric,,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Regulators,Transistor_FET:2N7002K,2N7002K,Package_TO_SOT_SMD:SOT-23,,C65189,"2N7002,215",Nexperia,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Regulators,Device:LED,LED_BLUE,LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,,C965817,XL-2012UBC,XINGLIGHT,lcsc,strong,Echoes of Termina\Hardware\PCBs\Echoes_of_Termina\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Regulators,Regulator_Linear:AP2112K-3.3,AP2112K-3.3,Package_TO_SOT_SMD:SOT-23-5,,C51118,AP2112K-3.3TRG1,DIODES,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Regulators,Device:LED,LED_RED,LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,,C84256,NCD0805R1,NATIONSTAR,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Regulators,Device:R,2.2k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,C17520,0805W8F2201T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Regulators,Device:R,330,Resistor_SMD:R_0805_2012Metric,,C17630,0805W8F3300T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Regulators,Device:LED,LED_BLUE,LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,,C965817,XL-2012UBC,XINGLIGHT,lcsc,strong,Echoes of Termina\Hardware\PCBs\Echoes_of_Termina\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Regulators,Transistor_FET:2N7002K,2N7002K,Package_TO_SOT_SMD:SOT-23,,C65189,"2N7002,215",Nexperia,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Resistors,Device:R_Potentiometer_Trim,10k,Potentiometer_THT:Potentiometer_Runtron_RM-065_Vertical,,C5205021,RM065-103(10K),BOCHEN,lcsc,strong,EquiC0r3X\Arquivos de fabricação\PCBs\Painel Eclusa V11\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Resistors,Device:R,5.6k,Resistor_SMD:R_0805_2012Metric,0805W8F5601T5E,C4382,0805W8F5601T5E,UNI-ROYAL,lcsc,strong,EquiC0r3X\Arquivos de fabricação\PCBs\Controle de Travamento V12\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Resistors,Device:R,3.9k,Resistor_SMD:R_0805_2012Metric,0805W8F3901T5E,C17614,0805W8F3901T5E,UNI-ROYAL,lcsc,strong,EquiC0r3X\Arquivos de fabricação\PCBs\DCDC V13\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Resistors,Device:R,4.7k,Resistor_SMD:R_0805_2012Metric,0805W8F4701T5E,C17673,0805W8F4701T5E,UNI-ROYAL,lcsc,strong,EquiC0r3X\Arquivos de fabricação\PCBs\Controle de Travamento V12\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Resistors,Device:R,47k,Resistor_SMD:R_0805_2012Metric,0805W8F4702T5E,C17713,0805W8F4702T5E,UNI-ROYAL,lcsc,strong,EquiC0r3X\Arquivos de fabricação\PCBs\DCDC V13\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Resistors,Device:R,2.7k,Resistor_SMD:R_0805_2012Metric,0805W8F2701T5E,C17530,ERA6AEB272V,UNI-ROYAL,lcsc,strong,EquiC0r3X\Arquivos de fabricação\PCBs\CPU Equic0r3X V15\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Resistors,Device:R,10k,Resistor_SMD:R_0805_2012Metric,0805W8F1002T5E,C17414,0805W8F1002T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Resistors,Device:R,20k,Resistor_SMD:R_0805_2012Metric,0805W8F2002T5E,C4328,0805W8F2002T5E,UNI-ROYAL,lcsc,strong,EquiC0r3X\Arquivos de fabricação\PCBs\DCDC V13\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Resistors,Device:R,1k,Resistor_SMD:R_0805_2012Metric,0805W8F1001T5E,C17513,0805W8F1001T5E,UNI-ROYAL,lcsc,strong,EquiC0r3X\Arquivos de fabricação\PCBs\Controle de Travamento V12\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Resistors,Device:R,2.2k,Resistor_SMD:R_0805_2012Metric,0805W8F2201T5E,C17520,0805W8F2201T5E,UNI-ROYAL,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"
+enrich,Transistors,Transistor_FET:2N7002K,2N7002K,Package_TO_SOT_SMD:SOT-23,,C65189,"2N7002,215",Nexperia,lcsc,strong,Brewers_control_panel\zero-crossing\production\bom.csv,"1 MPN, 1 manufacturer"

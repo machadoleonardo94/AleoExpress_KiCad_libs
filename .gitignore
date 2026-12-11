@@ -9,3 +9,11 @@
 /PMOS load switcher/**/*.db
 /PMOS load switcher/**/*.pyc
 /PMOS load switcher/tools/__pycache__/
+
+# KiCad lock files
+*.lck
+
+# inventory working copies and scratch output
+/inventory/backup*/
+/inventory/staging/
+/inventory/validation/
