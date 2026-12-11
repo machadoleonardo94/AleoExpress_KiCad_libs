@@ -181,6 +181,1156 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "ALeoExpress:TP4056"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Aleoexpress:ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP"
+				(at 1.27 12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2410121619_TOPPOWER-Nanjing-Extension-Microelectronics-TP4056-42-ESOP8_C16581.pdf"
+				(at 1.778 -15.24 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "The Chip Type:Linear charging chip Supply Voltage:4V~6V Supply Voltage:4V~6V Maximum Charge Current:1A Charging Saturation Voltage:4.2V Type of Battery:Lithium-ion/Polymer Number of Cells:1 Number of Cells:1 Operating Temperature:-40°C~+85°C Operating Tempe"
+				(at 5.334 -10.414 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "TP4056"
+				(at -0.254 18.034 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "TPOWER(天源)"
+				(at 0.508 15.748 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part" "C382139"
+				(at 12.192 15.748 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 0 -17.526 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TP4056_1_0"
+				(rectangle
+					(start -10.16 -7.62)
+					(end 10.16 7.62)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -12.7 5.08 0)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -12.7 1.27 0)
+					(length 2.54)
+					(name "CE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -12.7 -2.54 0)
+					(length 2.54)
+					(name "CHRG#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -12.7 -5.08 0)
+					(length 2.54)
+					(name "STDBY#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 1.27 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 3.81 -10.16 90)
+					(length 2.54)
+					(name "EP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 12.7 5.08 180)
+					(length 2.54)
+					(name "BAT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 12.7 -1.27 180)
+					(length 2.54)
+					(name "TEMP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 12.7 -3.81 180)
+					(length 2.54)
+					(name "PROG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ALeoExpress:TP5100_C379389"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_DFN_QFN:TQFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/TP5100/351706.html"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "The Chip Type:Charging IC Voltage - Supply:5V~12V Voltage - Supply:5V~12V Charge Current - Max:2A Charging Saturation Voltage:8.4V；4.2V End-Off Voltage:- Type of Battery:Lithium-ion/Polymer Number of Cells:1~2 Number of Cells:1~2 Operating Temperature:-20"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "TP5100"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "TOPPOWER(南京拓微)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C379389"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TP5100_C379389_1_0"
+				(rectangle
+					(start -12.7 -12.7)
+					(end 12.7 12.7)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -11.43 11.43)
+					(radius 0.381)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 7.62 0)
+					(length 2.54)
+					(name "CS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 5.08 0)
+					(length 2.54)
+					(name "PWR_ON-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 -2.54 0)
+					(length 2.54)
+					(name "CHRG#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 -5.08 0)
+					(length 2.54)
+					(name "STDBY#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 -7.62 0)
+					(length 2.54)
+					(name "VREG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 -10.16 0)
+					(length 2.54)
+					(name "RTRICK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 15.24 270)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 15.24 270)
+					(length 2.54)
+					(hide yes)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 15.24 270)
+					(length 2.54)
+					(hide yes)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 15.24 270)
+					(length 2.54)
+					(hide yes)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -15.24 90)
+					(length 2.54)
+					(hide yes)
+					(name "EP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -15.24 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 15.24 8.89 180)
+					(length 2.54)
+					(name "LX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 15.24 8.89 180)
+					(length 2.54)
+					(hide yes)
+					(name "LX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 15.24 -2.54 180)
+					(length 2.54)
+					(name "VS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 15.24 -6.35 180)
+					(length 2.54)
+					(name "BAT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 15.24 -10.16 180)
+					(length 2.54)
+					(name "TS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ALeoExpress:XL4001E1_C2988027"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Aleoexpress:ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP"
+				(at 0 -12.446 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20250109/CE5617A0B13B4DF916F480436830C7F5.pdf"
+				(at 1.016 -10.922 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Function:Buck Output Type:Adjustable Voltage - Supply:4.5V~40V Voltage - Supply:4.5V~40V Output Voltage:1.235V~37V Output Voltage:1.235V~37V Output Current:2A Frequency - Switching:150kHz Frequency - Switching:150kHz Operating Temperature:-40°C~+125°C@(TJ)"
+				(at 0.508 16.51 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "XL4001E1"
+				(at -13.208 12.446 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "XLSEMI(芯龙)"
+				(at 14.224 12.192 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part" "C2988027"
+				(at 1.016 13.716 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 20.828 7.366 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "XL4001E1_C2988027_1_0"
+				(rectangle
+					(start -6.35 10.16)
+					(end 6.35 -5.08)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -8.89 7.62 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -8.89 5.08 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -8.89 1.27 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -8.89 -1.27 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -8.89 -3.81 0)
+					(length 2.54)
+					(name "EP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 8.89 7.62 180)
+					(length 2.54)
+					(name "SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 8.89 5.08 180)
+					(length 2.54)
+					(name "SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 8.89 0 180)
+					(length 2.54)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 8.89 -2.54 180)
+					(length 2.54)
+					(name "CS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ALeoExpress:XL6019"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U5"
+				(at -0.254 6.604 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "XL6019"
+				(at 0.254 2.794 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:TO-263-5_TabPin3"
+				(at 1.27 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2409272332_XLSEMI-XL6019E1_C73018.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Boost type 60V 5V~40V 5A TO-263-5 DC-DC Converters ROHS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C73018"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "XLSEMI"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "XL6019E1"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Observations" "Accepts other suppliers"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Step-Down Voltage Regulator 12V 3A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TO?263*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "XL6019_0_1"
+				(rectangle
+					(start -10.16 5.08)
+					(end 10.16 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "XL6019_1_1"
+				(pin bidirectional line
+					(at -12.7 2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -2.54 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x02_Socket"
 			(pin_names
 				(offset 1.016)
@@ -2191,7 +3341,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Library:SOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP"
+			(property "Footprint" "Aleoexpress:ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP"
 				(at 1.27 12.7 0)
 				(effects
 					(font
@@ -2218,7 +3368,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer Part" "TP4056"
+			(property "MPN" "TP4056"
 				(at -0.254 18.034 0)
 				(effects
 					(font
@@ -2247,15 +3397,6 @@
 			)
 			(property "Supplier" "LCSC"
 				(at 0 -17.526 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "LCSC Part Name" "1A锂电池充电IC"
-				(at -0.762 10.16 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2460,7 +3601,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Library:ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP"
+			(property "Footprint" "Aleoexpress:ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP"
 				(at 0 -12.446 0)
 				(effects
 					(font
@@ -2487,7 +3628,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer Part" "XL4001E1"
+			(property "MPN" "XL4001E1"
 				(at -13.208 12.446 0)
 				(effects
 					(font
@@ -2516,15 +3657,6 @@
 			)
 			(property "Supplier" "LCSC"
 				(at 20.828 7.366 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "LCSC Part Name" "XL4001E1"
-				(at -22.606 9.652 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -3492,15 +4624,6 @@
 					(hide yes)
 				)
 			)
-			(property "Sim.Type" "VDMOS"
-				(at 0 -19.05 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
 			(property "Sim.Pins" "1=D 2=G 3=S"
 				(at 0 -15.24 0)
 				(effects
@@ -3764,7 +4887,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Safeboat_footprints:TQFN-16_L4.0-W4.0-P0.65-BL-EP"
+			(property "Footprint" "Package_DFN_QFN:TQFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3791,7 +4914,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer Part" "TP5100"
+			(property "MPN" "TP5100"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3819,15 +4942,6 @@
 				)
 			)
 			(property "Supplier" "LCSC"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "LCSC Part Name" "支持2A开关降压的8.4V/4.2V电池充电芯片"
 				(at 0 0 0)
 				(effects
 					(font
@@ -5122,8 +6236,8 @@
 		(uuid 826889b6-0929-4c24-a951-ce0ee80c7e08)
 	)
 	(rectangle
-		(start 219.71 62.23)
-		(end 283.21 103.505)
+		(start 223.52 63.5)
+		(end 283.21 99.06)
 		(stroke
 			(width 0)
 			(type default)
@@ -5131,7 +6245,7 @@
 		(fill
 			(type none)
 		)
-		(uuid 9e12602b-df18-4149-a893-6dba681f8da6)
+		(uuid 8f447487-66d2-4bb1-bd4d-a3dc33d56bb5)
 	)
 	(rectangle
 		(start 228.6 106.68)
@@ -5156,6 +6270,18 @@
 			(type none)
 		)
 		(uuid d953f530-66bc-4f33-a1bb-0c33a6354fd7)
+	)
+	(text "1S 500mA charger"
+		(exclude_from_sim no)
+		(at 242.824 92.456 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+			)
+		)
+		(uuid "0230730c-c008-42fe-887d-b0fac693cb74")
 	)
 	(text "Off: CS low\n1S: CS floating\n2S: CS high"
 		(exclude_from_sim no)
@@ -5206,16 +6332,6 @@
 			)
 		)
 		(uuid "83980d87-4dc0-4546-839a-a7b220ee2544")
-	)
-	(text "1S 500mA linear charger"
-		(exclude_from_sim no)
-		(at 251.714 100.838 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-			)
-		)
-		(uuid "8850f66e-0c34-4389-b70a-e5810a0e5457")
 	)
 	(text "40V to 5V 100mA"
 		(exclude_from_sim no)
@@ -5284,18 +6400,6 @@
 		(uuid "0817133c-4bac-496d-a95d-2b541e25706e")
 	)
 	(junction
-		(at 242.57 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0a66220e-030f-4d3a-8755-a26b449a204b")
-	)
-	(junction
-		(at 278.13 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0b521e05-bf82-47c1-9433-b0f932be49e6")
-	)
-	(junction
 		(at 86.36 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5320,6 +6424,12 @@
 		(uuid "131f5ecb-1d20-4eeb-a6a7-645d393b6341")
 	)
 	(junction
+		(at 261.62 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1d5c072e-7e4f-444d-9616-5fa9e85381a7")
+	)
+	(junction
 		(at 52.07 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5332,22 +6442,16 @@
 		(uuid "269213b5-8c24-45ff-a08e-a1abb18855a4")
 	)
 	(junction
-		(at 231.14 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "269c689e-01cd-490f-b549-6e12d665a155")
-	)
-	(junction
-		(at 259.08 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2edf41fd-1b29-432a-84b2-3adb6a48bcf2")
-	)
-	(junction
 		(at 140.97 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "31ed333f-b980-49c1-aae6-7a17c3238738")
+	)
+	(junction
+		(at 228.6 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "34c15b01-3792-4dbf-8f39-8c36ae49ec36")
 	)
 	(junction
 		(at 87.63 69.85)
@@ -5408,6 +6512,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7fd8c4cc-4f8a-49cf-91af-e2ed7a315a1c")
+	)
+	(junction
+		(at 276.86 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "803f5e08-9b27-4d52-b0e2-c68b56717e09")
 	)
 	(junction
 		(at 77.47 107.95)
@@ -5518,16 +6628,22 @@
 		(uuid "d1c0eec4-e2d1-408d-92fa-7d7f8e41c760")
 	)
 	(junction
+		(at 245.11 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e2ebecd7-595d-4249-97ac-141fbea07178")
+	)
+	(junction
+		(at 245.11 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6987fd6-11eb-4be3-abb3-e358f067b978")
+	)
+	(junction
 		(at 101.6 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e78969d3-78d7-4c4d-9c1b-b65fd586282a")
-	)
-	(junction
-		(at 226.06 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ea8e533b-e3f1-4a96-a713-2c29e1e751cf")
 	)
 	(junction
 		(at 31.75 107.95)
@@ -5544,6 +6660,16 @@
 			(type default)
 		)
 		(uuid "00810105-a296-4158-9c52-1d4baab309cf")
+	)
+	(wire
+		(pts
+			(xy 228.6 76.2) (xy 228.6 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01853cf7-fbdb-4ded-9e34-a67eb06a65fc")
 	)
 	(wire
 		(pts
@@ -5607,13 +6733,13 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 81.28) (xy 267.97 85.09)
+			(xy 242.57 86.36) (xy 242.57 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0a6d2a98-c127-4da9-8cd1-95d15cdbfad0")
+		(uuid "0890054d-7649-4a84-b20a-7d66e76cfe4f")
 	)
 	(wire
 		(pts
@@ -5654,6 +6780,16 @@
 			(type default)
 		)
 		(uuid "154a6ca4-11f7-47a6-a3c5-c7028eafa0de")
+	)
+	(wire
+		(pts
+			(xy 276.86 81.28) (xy 276.86 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15cb8e3f-d320-4b20-99ff-1101df7fcc7d")
 	)
 	(wire
 		(pts
@@ -5797,6 +6933,16 @@
 	)
 	(wire
 		(pts
+			(xy 273.05 78.74) (xy 273.05 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c342bde-3361-4925-a1fd-b4d1959a23b2")
+	)
+	(wire
+		(pts
 			(xy 73.66 74.93) (xy 87.63 74.93)
 		)
 		(stroke
@@ -5804,6 +6950,16 @@
 			(type default)
 		)
 		(uuid "2c7ee914-3ce6-41a4-8828-53400891d574")
+	)
+	(wire
+		(pts
+			(xy 228.6 86.36) (xy 228.6 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ca4ae5e-78a9-49c8-a1a4-7a019314e3ac")
 	)
 	(wire
 		(pts
@@ -5827,6 +6983,16 @@
 	)
 	(wire
 		(pts
+			(xy 270.51 72.39) (xy 276.86 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e4fd5b7-8f4b-4612-b137-cecd9e8e720c")
+	)
+	(wire
+		(pts
 			(xy 19.05 110.49) (xy 19.05 107.95)
 		)
 		(stroke
@@ -5834,6 +7000,26 @@
 			(type default)
 		)
 		(uuid "34b53cd1-2ee8-46cc-9c65-dee9e02b4693")
+	)
+	(wire
+		(pts
+			(xy 261.62 87.63) (xy 261.62 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34ea52fe-1cc8-44f7-a4bf-1f412e357e64")
+	)
+	(wire
+		(pts
+			(xy 231.14 76.2) (xy 228.6 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "350f7a33-7928-4e9c-ba29-d260a17a3e03")
 	)
 	(wire
 		(pts
@@ -5917,16 +7103,6 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 87.63) (xy 240.03 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39f5c11c-acb7-4165-97a6-1f7fe3f81520")
-	)
-	(wire
-		(pts
 			(xy 72.39 111.76) (xy 72.39 107.95)
 		)
 		(stroke
@@ -5934,6 +7110,16 @@
 			(type default)
 		)
 		(uuid "3af96143-2884-4264-814a-15034bc87536")
+	)
+	(wire
+		(pts
+			(xy 245.11 88.9) (xy 245.11 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c0b85dd-31d8-4759-a388-7030efad9ee1")
 	)
 	(wire
 		(pts
@@ -5997,6 +7183,16 @@
 	)
 	(wire
 		(pts
+			(xy 276.86 71.12) (xy 276.86 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "452f7e66-f140-4ad2-a91b-1abb2bc354bc")
+	)
+	(wire
+		(pts
 			(xy 224.79 30.48) (xy 228.6 30.48)
 		)
 		(stroke
@@ -6004,26 +7200,6 @@
 			(type default)
 		)
 		(uuid "45e71435-d72e-46ac-bcab-b6a9aaaaf4ac")
-	)
-	(wire
-		(pts
-			(xy 271.78 78.74) (xy 271.78 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46964f6f-650c-47f2-92c9-ed7419210d89")
-	)
-	(wire
-		(pts
-			(xy 242.57 76.2) (xy 242.57 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4754b3ab-9234-4c15-89c8-5c9e9f8dcf18")
 	)
 	(wire
 		(pts
@@ -6064,6 +7240,16 @@
 			(type default)
 		)
 		(uuid "4d1c7cec-2469-4fb3-9c2f-c58d01089788")
+	)
+	(wire
+		(pts
+			(xy 228.6 69.85) (xy 232.41 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d74b1a2-d4a6-43cd-ac17-b4a66a7a3be8")
 	)
 	(wire
 		(pts
@@ -6147,6 +7333,16 @@
 	)
 	(wire
 		(pts
+			(xy 245.11 72.39) (xy 245.11 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "558ecc31-73bb-43fc-b636-500019cdd68c")
+	)
+	(wire
+		(pts
 			(xy 77.47 104.14) (xy 77.47 107.95)
 		)
 		(stroke
@@ -6194,16 +7390,6 @@
 			(type default)
 		)
 		(uuid "5964cc08-ba4a-4ad5-8bf9-81bb8f1eb858")
-	)
-	(wire
-		(pts
-			(xy 259.08 87.63) (xy 259.08 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a9274fe-a093-4371-abfe-b5cb31f23214")
 	)
 	(wire
 		(pts
@@ -6337,16 +7523,6 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 72.39) (xy 231.14 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ee853eb-330d-4bd1-b1a5-b7b243a4cadf")
-	)
-	(wire
-		(pts
 			(xy 82.55 34.29) (xy 82.55 26.67)
 		)
 		(stroke
@@ -6357,13 +7533,13 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 87.63) (xy 259.08 87.63)
+			(xy 270.51 81.28) (xy 270.51 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6f55e1b0-d34e-485e-868e-a9bf54601947")
+		(uuid "6fcd9065-832f-457b-9da5-39e56a2e051f")
 	)
 	(wire
 		(pts
@@ -6437,16 +7613,6 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 90.17) (xy 242.57 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "794a5e67-5bc5-4a73-8f24-7b65211338f1")
-	)
-	(wire
-		(pts
 			(xy 92.71 26.67) (xy 97.79 26.67)
 		)
 		(stroke
@@ -6454,16 +7620,6 @@
 			(type default)
 		)
 		(uuid "79b3c4c0-e0f8-450d-825a-ecf6cd492c4b")
-	)
-	(wire
-		(pts
-			(xy 226.06 87.63) (xy 226.06 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79c2de3c-670f-4f5e-912e-6f27aff9fa25")
 	)
 	(wire
 		(pts
@@ -6484,6 +7640,16 @@
 			(type default)
 		)
 		(uuid "7c8d652a-81f3-420f-b05b-6dcc5124e9af")
+	)
+	(wire
+		(pts
+			(xy 270.51 78.74) (xy 273.05 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7dcc013b-f917-4d86-967a-debd5a0c5780")
 	)
 	(wire
 		(pts
@@ -6547,6 +7713,16 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 69.85) (xy 222.25 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "909aa4be-5de6-4156-9982-c9e282829998")
+	)
+	(wire
+		(pts
 			(xy 19.05 67.31) (xy 19.05 69.85)
 		)
 		(stroke
@@ -6554,16 +7730,6 @@
 			(type default)
 		)
 		(uuid "9124dc04-2227-4867-9138-67b7377723e9")
-	)
-	(wire
-		(pts
-			(xy 267.97 78.74) (xy 271.78 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93443d99-6231-45e8-bffa-2807a7f15c95")
 	)
 	(wire
 		(pts
@@ -6594,6 +7760,16 @@
 			(type default)
 		)
 		(uuid "97f93ea2-021b-4443-9eee-41d8afb2323f")
+	)
+	(wire
+		(pts
+			(xy 259.08 87.63) (xy 261.62 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c2ba19e-f7a1-4909-8166-966b69d729fd")
 	)
 	(wire
 		(pts
@@ -6664,16 +7840,6 @@
 			(type default)
 		)
 		(uuid "9f6f5126-fd53-4c6b-ac46-82f4ab80df4e")
-	)
-	(wire
-		(pts
-			(xy 226.06 90.17) (xy 242.57 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9fbccd38-8920-4473-95b9-bb9f8284360b")
 	)
 	(wire
 		(pts
@@ -6814,16 +7980,6 @@
 			(type default)
 		)
 		(uuid "aab05b58-8b84-459b-bdb2-5c50e4b25c72")
-	)
-	(wire
-		(pts
-			(xy 267.97 72.39) (xy 278.13 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab879d67-834a-4aa7-87b3-a30bf513d222")
 	)
 	(wire
 		(pts
@@ -7027,6 +8183,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 80.01) (xy 245.11 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc00b447-c220-43ab-9887-089573ae4462")
+	)
+	(wire
+		(pts
 			(xy 219.71 36.83) (xy 224.79 36.83)
 		)
 		(stroke
@@ -7047,6 +8213,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 88.9) (xy 245.11 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cebc5a7a-3ff2-4b06-815d-4b74a7fa95fa")
+	)
+	(wire
+		(pts
 			(xy 184.15 48.26) (xy 186.69 48.26)
 		)
 		(stroke
@@ -7064,16 +8240,6 @@
 			(type default)
 		)
 		(uuid "d562ee67-f49f-4fa8-a62a-bf40f0af9326")
-	)
-	(wire
-		(pts
-			(xy 231.14 72.39) (xy 234.95 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d708edfb-bb96-4806-abb0-4273534ecf6e")
 	)
 	(wire
 		(pts
@@ -7124,6 +8290,26 @@
 			(type default)
 		)
 		(uuid "e211ed43-8906-405e-bc7e-e8337c631942")
+	)
+	(wire
+		(pts
+			(xy 238.76 76.2) (xy 245.11 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e219265b-9921-47d0-845c-7a501d28af18")
+	)
+	(wire
+		(pts
+			(xy 245.11 69.85) (xy 245.11 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e282f4d0-c119-4972-881f-aa025e5a836d")
 	)
 	(wire
 		(pts
@@ -7187,13 +8373,13 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 80.01) (xy 242.57 80.01)
+			(xy 240.03 69.85) (xy 245.11 69.85)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "eeac262f-536e-4dac-a687-e4b557a13115")
+		(uuid "ee8c0709-cb2d-4dcf-a151-0bf047acbebc")
 	)
 	(wire
 		(pts
@@ -7224,16 +8410,6 @@
 			(type default)
 		)
 		(uuid "f10afdd8-793c-44f6-9d29-2d99682cf546")
-	)
-	(wire
-		(pts
-			(xy 240.03 87.63) (xy 240.03 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f11c81c6-2983-4158-bc31-47187df85fc3")
 	)
 	(wire
 		(pts
@@ -7277,6 +8453,26 @@
 	)
 	(wire
 		(pts
+			(xy 236.22 86.36) (xy 242.57 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f82eec16-2d09-473e-b40d-67fae9919be6")
+	)
+	(wire
+		(pts
+			(xy 228.6 78.74) (xy 236.22 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8626851-c1a9-4e15-9869-bd81c76db6ca")
+	)
+	(wire
+		(pts
 			(xy 172.72 31.75) (xy 172.72 43.18)
 		)
 		(stroke
@@ -7314,6 +8510,26 @@
 			(type default)
 		)
 		(uuid "fc926b4e-52ff-49f5-b0a3-e993bee63b99")
+	)
+	(label "STDBY"
+		(at 245.11 88.9 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "398ffc5d-ef41-4025-bac8-3888ddce1bdc")
+	)
+	(label "CHRG"
+		(at 242.57 86.36 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6fb6d2f0-11d2-4ef6-b9ec-6f8c82da6bf1")
 	)
 	(global_label "PWR_EN"
 		(shape input)
@@ -7830,6 +9046,217 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 270.51 88.9 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "08d451d5-c326-4a9c-8db7-440e02a90bf3")
+		(property "Reference" "R64"
+			(at 268.478 90.17 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2.2k"
+			(at 272.796 91.44 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 272.288 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17520.pdf"
+			(at 270.51 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "RES 2.2kΩ ±1% 125mW 0805"
+			(at 270.51 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F2201T5E"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17520"
+			(at 270.51 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" ""
+			(at 270.51 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "583545d3-c535-4221-a17b-8e4f7f4e77d1")
+		)
+		(pin "2"
+			(uuid "968bb21d-4487-4620-aa48-5df70900fcbc")
+		)
+		(instances
+			(project "Combined_Common_Components_Pack"
+				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
+					(reference "R64")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ALeoExpress:TP4056")
+		(at 257.81 77.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0b3b0c2b-3fa8-4f0c-9e6a-b40967b9decb")
+		(property "Reference" "U10"
+			(at 257.556 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TP4056"
+			(at 257.81 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Aleoexpress:ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP"
+			(at 259.08 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2410121619_TOPPOWER-Nanjing-Extension-Microelectronics-TP4056-42-ESOP8_C16581.pdf"
+			(at 259.588 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "The Chip Type:Linear charging chip Supply Voltage:4V~6V Supply Voltage:4V~6V Maximum Charge Current:1A Charging Saturation Voltage:4.2V Type of Battery:Lithium-ion/Polymer Number of Cells:1 Number of Cells:1 Operating Temperature:-40°C~+85°C Operating Tempe"
+			(at 263.144 87.884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C382139"
+			(at 257.81 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" ""
+			(at 257.81 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "6"
+			(uuid "ebf5b324-1d27-4394-abd2-43a9a9de3d1b")
+		)
+		(pin "4"
+			(uuid "96dee1fa-2dcd-4ea5-a80b-b90bc8835dff")
+		)
+		(pin "3"
+			(uuid "05512d9d-730a-4048-8919-36ff7c273ae1")
+		)
+		(pin "2"
+			(uuid "d78adc06-9a20-4627-815f-2539a69ea051")
+		)
+		(pin "9"
+			(uuid "6250f84e-380e-4317-b4c6-e62c2e73d52a")
+		)
+		(pin "5"
+			(uuid "4ad41ed8-ad51-41ab-8749-06b25e700973")
+		)
+		(pin "8"
+			(uuid "a9f6b67b-efb4-4d59-993e-d82d455ac535")
+		)
+		(pin "7"
+			(uuid "3c5956bf-0a0d-4ad1-a310-b2f310047472")
+		)
+		(pin "1"
+			(uuid "5e270380-2b02-422d-8e2f-477e280f0052")
+		)
+		(instances
+			(project "Combined_Common_Components_Pack"
+				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
+					(reference "U10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 177.8 27.94 90)
 		(unit 1)
@@ -7866,7 +9293,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C84256.pdf"
 			(at 177.8 27.94 0)
 			(effects
 				(font
@@ -7877,6 +9304,24 @@
 		)
 		(property "Description" "Light emitting diode"
 			(at 177.8 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "NATIONSTAR"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "NCD0805R1"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7942,7 +9387,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C60490.pdf"
 			(at 25.4 83.82 0)
 			(effects
 				(font
@@ -7969,15 +9414,6 @@
 				(hide yes)
 			)
 		)
-		(property "ASSEMBLY" ""
-			(at 25.4 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(pin "1"
 			(uuid "0a73633e-965a-493b-9c9f-e38803ecb0fa")
 		)
@@ -7995,15 +9431,15 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 278.13 72.39 0)
+		(at 276.86 71.12 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "1076f08f-c4a8-4816-b0cb-75846a03dcdc")
-		(property "Reference" "#PWR36"
-			(at 278.13 76.2 0)
+		(property "Reference" "#PWR0157"
+			(at 276.86 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8012,7 +9448,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 272.542 70.358 0)
+			(at 276.606 67.056 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8020,7 +9456,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 278.13 72.39 0)
+			(at 276.86 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8029,7 +9465,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 278.13 72.39 0)
+			(at 276.86 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8038,7 +9474,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 278.13 72.39 0)
+			(at 276.86 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8052,7 +9488,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
-					(reference "#PWR36")
+					(reference "#PWR0157")
 					(unit 1)
 				)
 			)
@@ -8094,7 +9530,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C516070.pdf"
 			(at 25.4 29.21 0)
 			(effects
 				(font
@@ -8245,7 +9681,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C60491.pdf"
 			(at 184.15 52.07 0)
 			(effects
 				(font
@@ -8265,15 +9701,6 @@
 		)
 		(property "LCSC" "C60491"
 			(at 184.15 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 184.15 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8341,7 +9768,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+105℃ 160mΩ 2000hrs@105℃ 220uF 25V 6.3mm 600mA 7.7mm ±20% SMD,D6.3xL7.7mm Aluminum Electrolytic Capacitors - SMD ROHS"
+		(property "Description" "CAP 100uF 35V ±20% 6.3x8"
 			(at 19.05 38.1 0)
 			(effects
 				(font
@@ -8359,7 +9786,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "Rubycon"
+		(property "Manufacturer" "Rubycon"
 			(at 19.05 38.1 0)
 			(effects
 				(font
@@ -8368,7 +9795,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "35TZV100M6.3X8"
+		(property "MPN" "35TZV100M6.3X8"
 			(at 19.05 38.1 0)
 			(effects
 				(font
@@ -8403,15 +9830,15 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 278.13 80.01 0)
+		(at 276.86 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "18afaae2-1d39-4733-811b-1bf9c644c5a2")
-		(property "Reference" "#PWR37"
-			(at 278.13 86.36 0)
+		(property "Reference" "#PWR0158"
+			(at 276.86 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8420,7 +9847,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 278.13 84.074 0)
+			(at 276.86 85.344 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8428,7 +9855,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 278.13 80.01 0)
+			(at 276.86 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8437,7 +9864,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 278.13 80.01 0)
+			(at 276.86 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8446,7 +9873,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 278.13 80.01 0)
+			(at 276.86 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8460,7 +9887,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
-					(reference "#PWR37")
+					(reference "#PWR0158")
 					(unit 1)
 				)
 			)
@@ -8511,7 +9938,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "CAP 10uF ±10% 0805"
 			(at 46.99 38.1 0)
 			(effects
 				(font
@@ -8529,7 +9956,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "Samsung Electro-Mechanics"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 46.99 38.1 0)
 			(effects
 				(font
@@ -8538,7 +9965,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "CL21A106KAYNNNE"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 46.99 38.1 0)
 			(effects
 				(font
@@ -8634,7 +10061,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "ST"
+		(property "Manufacturer" "ST"
 			(at 105.41 26.67 0)
 			(effects
 				(font
@@ -8643,7 +10070,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "L78L05ABUTR"
+		(property "MPN" "L78L05ABUTR"
 			(at 105.41 26.67 0)
 			(effects
 				(font
@@ -8674,6 +10101,100 @@
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
 					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 236.22 69.85 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1bdf542d-cc2e-4d4b-8994-d0aa677a1273")
+		(property "Reference" "R60"
+			(at 235.966 69.85 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220mR 1W 1%"
+			(at 236.474 72.136 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 236.22 71.628 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C4382.pdf"
+			(at 236.22 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "220mΩ ±1% 1W Current Sense Resistor"
+			(at 236.22 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2683384"
+			(at 236.22 69.85 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Observations" ""
+			(at 236.22 69.85 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" ""
+			(at 236.22 69.85 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cfb7a851-17cc-495e-af54-44d55c7edabf")
+		)
+		(pin "2"
+			(uuid "c34710db-fb9b-4940-a3a3-414097797f28")
+		)
+		(instances
+			(project "Combined_Common_Components_Pack"
+				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
+					(reference "R60")
 					(unit 1)
 				)
 			)
@@ -8724,7 +10245,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+105℃ 160mΩ 2000hrs@105℃ 220uF 25V 6.3mm 600mA 7.7mm ±20% SMD,D6.3xL7.7mm Aluminum Electrolytic Capacitors - SMD ROHS"
+		(property "Description" "CAP 100uF 35V ±20% 6.3x8"
 			(at 82.55 38.1 0)
 			(effects
 				(font
@@ -8742,7 +10263,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "Rubycon"
+		(property "Manufacturer" "Rubycon"
 			(at 82.55 38.1 0)
 			(effects
 				(font
@@ -8751,7 +10272,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "35TZV100M6.3X8"
+		(property "MPN" "35TZV100M6.3X8"
 			(at 82.55 38.1 0)
 			(effects
 				(font
@@ -8818,7 +10339,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C60491.pdf"
 			(at 48.26 80.01 0)
 			(effects
 				(font
@@ -8838,15 +10359,6 @@
 		)
 		(property "LCSC" "C60491"
 			(at 48.26 80.01 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 48.26 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8914,7 +10426,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "CAP 10uF ±10% 0805"
 			(at 60.96 38.1 0)
 			(effects
 				(font
@@ -8932,7 +10444,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "Samsung Electro-Mechanics"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 60.96 38.1 0)
 			(effects
 				(font
@@ -8941,7 +10453,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "CL21A106KAYNNNE"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 60.96 38.1 0)
 			(effects
 				(font
@@ -9011,7 +10523,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C162422.pdf"
 			(at 274.32 34.29 0)
 			(effects
 				(font
@@ -9030,15 +10542,6 @@
 			)
 		)
 		(property "LCSC" "C162422"
-			(at 274.32 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
 			(at 274.32 34.29 0)
 			(effects
 				(font
@@ -9159,15 +10662,15 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 271.78 81.28 0)
+		(at 273.05 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "313be1b6-8fd6-4eef-b200-8d23cc495a5a")
-		(property "Reference" "#PWR38"
-			(at 271.78 87.63 0)
+		(property "Reference" "#PWR0156"
+			(at 273.05 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9176,7 +10679,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 271.78 85.344 0)
+			(at 273.05 85.344 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9184,7 +10687,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 271.78 81.28 0)
+			(at 273.05 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9193,7 +10696,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 271.78 81.28 0)
+			(at 273.05 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9202,7 +10705,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 271.78 81.28 0)
+			(at 273.05 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9216,7 +10719,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
-					(reference "#PWR38")
+					(reference "#PWR0156")
 					(unit 1)
 				)
 			)
@@ -9259,7 +10762,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C49023803.pdf"
 			(at 83.82 101.6 0)
 			(effects
 				(font
@@ -9402,7 +10905,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2999625.pdf"
 			(at 261.62 29.21 0)
 			(effects
 				(font
@@ -9573,7 +11076,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "YAGEO"
+		(property "Manufacturer" "YAGEO"
 			(at 68.58 38.1 0)
 			(effects
 				(font
@@ -9582,7 +11085,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "CC0805KRX7R9BB104"
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 68.58 38.1 0)
 			(effects
 				(font
@@ -9812,72 +11315,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 226.06 72.39 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "3b8ff169-21d8-48c6-a9bc-89e6b6e1b0f8")
-		(property "Reference" "#PWR35"
-			(at 226.06 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 229.108 70.612 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 226.06 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 226.06 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3beca200-ef65-4772-8fbd-54e5cf9ebc90")
-		)
-		(instances
-			(project "Combined_Common_Components_Pack"
-				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
-					(reference "#PWR35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "1_Library_GF:XL6019")
+		(lib_id "ALeoExpress:XL6019")
 		(at 128.27 76.2 0)
 		(mirror x)
 		(unit 1)
@@ -9940,7 +11378,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "XLSEMI"
+		(property "Manufacturer" "XLSEMI"
 			(at 128.27 76.2 0)
 			(effects
 				(font
@@ -9949,7 +11387,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "XL6019E1"
+		(property "MPN" "XL6019E1"
 			(at 128.27 76.2 0)
 			(effects
 				(font
@@ -9985,85 +11423,6 @@
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
 					(reference "U8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 231.14 76.2 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "465075b5-660a-4e9b-bcb8-6c125997fa2a")
-		(property "Reference" "D26"
-			(at 231.648 73.914 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "LED_RED"
-			(at 234.95 79.0574 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
-			(at 231.14 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 231.14 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 231.14 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C84256"
-			(at 231.14 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "7838e617-03d3-421e-90f8-3ea92d73ee91")
-		)
-		(pin "1"
-			(uuid "2637b3d9-61a3-495e-8c5a-46a5fce14c36")
-		)
-		(instances
-			(project "Combined_Common_Components_Pack"
-				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
-					(reference "D26")
 					(unit 1)
 				)
 			)
@@ -10180,7 +11539,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+105℃ 10.5mm 2000hrs@105℃ 220uF 35V 80mΩ@100kHz 850mA@100kHz 8mm ±20% SMD,D8xL10.5mm Aluminum Electrolytic Capacitors - SMD ROHS"
+		(property "Description" "CAP 220uF 35V ±20% 8x10.5"
 			(at 40.64 82.55 0)
 			(effects
 				(font
@@ -10198,7 +11557,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "Rubycon"
+		(property "Manufacturer" "Rubycon"
 			(at 40.64 82.55 0)
 			(effects
 				(font
@@ -10207,7 +11566,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "35TKV220M8X10.5"
+		(property "MPN" "35TKV220M8X10.5"
 			(at 40.64 82.55 0)
 			(effects
 				(font
@@ -10350,7 +11709,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+105℃ 10.5mm 2000hrs@105℃ 220uF 35V 80mΩ@100kHz 850mA@100kHz 8mm ±20% SMD,D8xL10.5mm Aluminum Electrolytic Capacitors - SMD ROHS"
+		(property "Description" "CAP 220uF 35V ±20% 8x10.5"
 			(at 19.05 114.3 0)
 			(effects
 				(font
@@ -10368,7 +11727,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "Rubycon"
+		(property "Manufacturer" "Rubycon"
 			(at 19.05 114.3 0)
 			(effects
 				(font
@@ -10377,7 +11736,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "35TKV220M8X10.5"
+		(property "MPN" "35TKV220M8X10.5"
 			(at 19.05 114.3 0)
 			(effects
 				(font
@@ -10455,7 +11814,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+105℃ 10.5mm 2000hrs@105℃ 220uF 35V 80mΩ@100kHz 850mA@100kHz 8mm ±20% SMD,D8xL10.5mm Aluminum Electrolytic Capacitors - SMD ROHS"
+		(property "Description" "CAP 220uF 35V ±20% 8x10.5"
 			(at 72.39 115.57 0)
 			(effects
 				(font
@@ -10473,7 +11832,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "Rubycon"
+		(property "Manufacturer" "Rubycon"
 			(at 72.39 115.57 0)
 			(effects
 				(font
@@ -10482,7 +11841,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "35TKV220M8X10.5"
+		(property "MPN" "35TKV220M8X10.5"
 			(at 72.39 115.57 0)
 			(effects
 				(font
@@ -10681,7 +12040,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C60490.pdf"
 			(at 162.56 30.48 0)
 			(effects
 				(font
@@ -10701,15 +12060,6 @@
 		)
 		(property "LCSC" "C60490"
 			(at 162.56 30.48 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 162.56 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10768,7 +12118,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C1525.pdf"
 			(at 245.11 34.29 0)
 			(effects
 				(font
@@ -10787,15 +12137,6 @@
 			)
 		)
 		(property "LCSC" "C1525"
-			(at 245.11 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
 			(at 245.11 34.29 0)
 			(effects
 				(font
@@ -10924,7 +12265,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17414.pdf"
 			(at 101.6 124.46 0)
 			(effects
 				(font
@@ -10933,8 +12274,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 10kΩ ±1% 125mW 0805"
 			(at 101.6 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10944,15 +12303,6 @@
 		)
 		(property "LCSC" "C17414"
 			(at 101.6 124.46 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 101.6 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11206,7 +12556,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C60490.pdf"
 			(at 152.4 45.72 0)
 			(effects
 				(font
@@ -11226,15 +12576,6 @@
 		)
 		(property "LCSC" "C60490"
 			(at 152.4 45.72 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 152.4 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11359,7 +12700,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25879.pdf"
 			(at 184.15 21.59 0)
 			(effects
 				(font
@@ -11632,7 +12973,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17414.pdf"
 			(at 109.22 109.22 0)
 			(effects
 				(font
@@ -11641,8 +12982,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 10kΩ ±1% 125mW 0805"
 			(at 109.22 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11652,15 +13011,6 @@
 		)
 		(property "LCSC" "C17414"
 			(at 109.22 109.22 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 109.22 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11852,7 +13202,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C1525.pdf"
 			(at 175.26 52.07 0)
 			(effects
 				(font
@@ -11871,15 +13221,6 @@
 			)
 		)
 		(property "LCSC" "C1525"
-			(at 175.26 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
 			(at 175.26 52.07 0)
 			(effects
 				(font
@@ -12004,7 +13345,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C1525.pdf"
 			(at 266.7 34.29 0)
 			(effects
 				(font
@@ -12023,15 +13364,6 @@
 			)
 		)
 		(property "LCSC" "C1525"
-			(at 266.7 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
 			(at 266.7 34.29 0)
 			(effects
 				(font
@@ -12184,15 +13516,6 @@
 				(hide yes)
 			)
 		)
-		(property "ASSEMBLY" ""
-			(at 59.69 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(pin "2"
 			(uuid "8b944cb1-1d4d-467d-bbd6-3d8c86ba53fa")
 		)
@@ -12331,8 +13654,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C65189"
-			(at 106.68 120.65 0)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12340,7 +13663,16 @@
 				(hide yes)
 			)
 		)
-		(property "ASSEMBLY" ""
+		(property "MPN" "2N7002,215"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C65189"
 			(at 106.68 120.65 0)
 			(effects
 				(font
@@ -12362,84 +13694,6 @@
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
 					(reference "Q9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 231.14 83.82 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "7d2bfa96-c0dd-4a1a-905c-ef6223118ce1")
-		(property "Reference" "R64"
-			(at 228.854 85.09 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "2.2k"
-			(at 231.14 85.598 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 232.918 83.82 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 231.14 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 231.14 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C17520"
-			(at 231.14 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "254b6b30-85ac-477f-baf8-386dc4024189")
-		)
-		(pin "2"
-			(uuid "ad1ca7a6-4ba8-4e06-9652-e3d5b3e0ce98")
-		)
-		(instances
-			(project "Combined_Common_Components_Pack"
-				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
-					(reference "R64")
 					(unit 1)
 				)
 			)
@@ -12509,82 +13763,6 @@
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
 					(reference "NTC1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 238.76 72.39 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "7fe8a426-22e5-4934-8129-8fbd2ebf3351")
-		(property "Reference" "R60"
-			(at 238.76 69.85 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R22"
-			(at 238.506 68.072 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_2010_5025Metric"
-			(at 238.76 74.168 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 238.76 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 238.76 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C2999625"
-			(at 238.76 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7869429b-d251-4d6e-ab05-5aff004c8968")
-		)
-		(pin "2"
-			(uuid "04e2244d-b869-4a7e-916d-5f5dc2a62315")
-		)
-		(instances
-			(project "Combined_Common_Components_Pack"
-				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
-					(reference "R60")
 					(unit 1)
 				)
 			)
@@ -12824,7 +14002,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C965817.pdf"
 			(at 172.72 27.94 0)
 			(effects
 				(font
@@ -12835,6 +14013,24 @@
 		)
 		(property "Description" "Light emitting diode"
 			(at 172.72 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "XINGLIGHT"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "XL-2012UBC"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12861,6 +14057,72 @@
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
 					(reference "D21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 228.6 69.85 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "888c4756-56c0-4e32-b292-fd9adf6e1289")
+		(property "Reference" "#PWR026"
+			(at 228.6 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VUSB"
+			(at 228.346 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 228.6 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4d8e5ba0-4144-4f1b-a50d-92ae9e91a0dc")
+		)
+		(instances
+			(project "Combined_Common_Components_Pack"
+				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -13293,15 +14555,15 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 259.08 92.71 0)
+		(at 261.62 92.71 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "99703275-831b-4dd0-8969-35b3d9096f26")
-		(property "Reference" "#PWR46"
-			(at 259.08 99.06 0)
+		(property "Reference" "#PWR0132"
+			(at 261.62 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13310,7 +14572,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 259.08 97.028 0)
+			(at 261.62 97.028 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13318,7 +14580,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 259.08 92.71 0)
+			(at 261.62 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13327,7 +14589,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 259.08 92.71 0)
+			(at 261.62 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13336,7 +14598,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 259.08 92.71 0)
+			(at 261.62 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13350,86 +14612,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
-					(reference "#PWR46")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 226.06 76.2 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "9979e464-736c-497c-8271-5eaab3ad90b2")
-		(property "Reference" "D25"
-			(at 226.568 73.914 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "LED_BLUE"
-			(at 229.87 79.0574 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
-			(at 226.06 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 226.06 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 226.06 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C965817"
-			(at 226.06 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "06b6ab3f-ea2b-49c5-8ac5-a80e95e07f7f")
-		)
-		(pin "1"
-			(uuid "911046f7-c03f-4ad3-b947-8bd6c225dc99")
-		)
-		(instances
-			(project "Combined_Common_Components_Pack"
-				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
-					(reference "D25")
+					(reference "#PWR0132")
 					(unit 1)
 				)
 			)
@@ -13498,7 +14681,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "YAGEO"
+		(property "Manufacturer" "YAGEO"
 			(at 92.71 38.1 0)
 			(effects
 				(font
@@ -13507,7 +14690,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "CC0805KRX7R9BB104"
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 92.71 38.1 0)
 			(effects
 				(font
@@ -13586,6 +14769,24 @@
 		)
 		(property "Description" "600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"
 			(at 38.1 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "DIODES"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "AP2112K-3.3TRG1"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13726,7 +14927,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C108962.pdf"
 			(at 55.88 29.21 0)
 			(effects
 				(font
@@ -13745,15 +14946,6 @@
 			)
 		)
 		(property "LCSC" "C108962"
-			(at 55.88 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
 			(at 55.88 29.21 0)
 			(effects
 				(font
@@ -13942,7 +15134,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C167885.pdf"
 			(at 66.04 107.95 0)
 			(effects
 				(font
@@ -13962,15 +15154,6 @@
 		)
 		(property "LCSC" "C167885"
 			(at 66.04 107.95 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 66.04 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14029,7 +15212,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C1525.pdf"
 			(at 228.6 34.29 0)
 			(effects
 				(font
@@ -14048,15 +15231,6 @@
 			)
 		)
 		(property "LCSC" "C1525"
-			(at 228.6 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
 			(at 228.6 34.29 0)
 			(effects
 				(font
@@ -14143,7 +15317,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "HXY MOSFET"
+		(property "Manufacturer" "HXY MOSFET"
 			(at 158.75 76.2 0)
 			(effects
 				(font
@@ -14152,7 +15326,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "LM2596S-ADJ"
+		(property "MPN" "LM2596S-ADJ"
 			(at 158.75 76.2 0)
 			(effects
 				(font
@@ -14194,122 +15368,7 @@
 		)
 	)
 	(symbol
-		(lib_id "New_Library:TP4056")
-		(at 255.27 77.47 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "b663a22f-6662-4d8c-878c-47bf0056ae16")
-		(property "Reference" "U10"
-			(at 247.142 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TP4056"
-			(at 255.27 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Library:SOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP"
-			(at 256.54 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2410121619_TOPPOWER-Nanjing-Extension-Microelectronics-TP4056-42-ESOP8_C16581.pdf"
-			(at 257.048 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "The Chip Type:Linear charging chip Supply Voltage:4V~6V Supply Voltage:4V~6V Maximum Charge Current:1A Charging Saturation Voltage:4.2V Type of Battery:Lithium-ion/Polymer Number of Cells:1 Number of Cells:1 Operating Temperature:-40°C~+85°C Operating Tempe"
-			(at 260.604 87.884 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part" "TP4056"
-			(at 255.016 59.436 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part Name" "1A锂电池充电IC"
-			(at 254.508 67.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C382139"
-			(at 255.27 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "6"
-			(uuid "c59a53ec-381b-4281-9e8f-3479dbfb5c04")
-		)
-		(pin "4"
-			(uuid "064ec4e9-7972-493a-bb7a-2982a4569f87")
-		)
-		(pin "3"
-			(uuid "6d38175b-051b-49c1-b074-20e101772daf")
-		)
-		(pin "2"
-			(uuid "3eec2761-d22c-49e2-83b8-713856226425")
-		)
-		(pin "9"
-			(uuid "a38437f7-857e-45c3-b9a6-ba83f7367a58")
-		)
-		(pin "5"
-			(uuid "fb3f0ad6-6952-4af7-9a00-e017294e3863")
-		)
-		(pin "8"
-			(uuid "fa46508d-2dea-4f9a-8ae0-32da23a8fb08")
-		)
-		(pin "7"
-			(uuid "7f6011bd-67e5-4a99-ba1d-03cf05df56be")
-		)
-		(pin "1"
-			(uuid "22568340-af43-4a2d-9885-8df3f3d29c69")
-		)
-		(instances
-			(project "Combined_Common_Components_Pack"
-				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
-					(reference "U10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "New_Library:XL4001E1_C2988027")
+		(lib_id "ALeoExpress:XL4001E1_C2988027")
 		(at 43.18 115.57 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14333,7 +15392,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP"
+		(property "Footprint" "Aleoexpress:ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP"
 			(at 43.18 115.57 0)
 			(effects
 				(font
@@ -14360,16 +15419,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part" "XL4001E1"
-			(at 43.18 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part Name" "XL4001E1"
+		(property "MPN" "XL4001E1"
 			(at 43.18 115.57 0)
 			(effects
 				(font
@@ -14477,7 +15527,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+105℃ 10.5mm 2000hrs@105℃ 220uF 35V 80mΩ@100kHz 850mA@100kHz 8mm ±20% SMD,D8xL10.5mm Aluminum Electrolytic Capacitors - SMD ROHS"
+		(property "Description" "CAP 220uF 35V ±20% 8x10.5"
 			(at 87.63 80.01 0)
 			(effects
 				(font
@@ -14495,7 +15545,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "Rubycon"
+		(property "Manufacturer" "Rubycon"
 			(at 87.63 80.01 0)
 			(effects
 				(font
@@ -14504,7 +15554,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "35TKV220M8X10.5"
+		(property "MPN" "35TKV220M8X10.5"
 			(at 87.63 80.01 0)
 			(effects
 				(font
@@ -14571,7 +15621,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2999625.pdf"
 			(at 208.28 21.59 0)
 			(effects
 				(font
@@ -14608,6 +15658,120 @@
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
 					(reference "R53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 236.22 82.55 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bae935e6-3fca-4b19-bf15-68af87d0d0ab")
+		(property "Reference" "D26"
+			(at 236.728 80.264 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED_RED"
+			(at 240.03 85.4074 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+			(at 236.22 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C84256.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=FlZaAQIDFQIIVF1WFVJdUABRRAdXBlUHRwMKUlFfFFIxVlNfQlFcV1RTQlhbVTsOAxUeFF5JWBYZEEoKFBINSQcJGk4eFQsCAgIaSgADAwAHC0slTldbX1VRWQkaCgg%3D"
+			(at 236.22 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "LED RED 0805 SMD"
+			(at 236.22 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "NATIONSTAR"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "NCD0805R1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C84256"
+			(at 236.22 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Color" "Red"
+			(at 233.426 82.296 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part" ""
+			(at 236.22 82.55 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "edda7af6-4b91-47ef-b56c-54050f2d3c71")
+		)
+		(pin "1"
+			(uuid "7d13573d-a71f-4da1-b40a-5e122acdf8f0")
+		)
+		(instances
+			(project "Combined_Common_Components_Pack"
+				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
+					(reference "D26")
 					(unit 1)
 				)
 			)
@@ -14878,15 +16042,15 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 226.06 83.82 180)
+		(at 234.95 76.2 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c88b7efd-bd8e-4d07-afa2-fcf3ec124ed2")
+		(uuid "c40b3361-a6d3-484e-8775-713698cac6ce")
 		(property "Reference" "R63"
-			(at 223.774 85.09 90)
+			(at 233.172 73.914 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14895,7 +16059,7 @@
 			)
 		)
 		(property "Value" "2.2k"
-			(at 226.06 85.852 90)
+			(at 232.918 76.2 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14903,8 +16067,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 227.838 83.82 90)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 234.95 77.978 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14912,8 +16076,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 226.06 83.82 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17520.pdf"
+			(at 234.95 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14921,8 +16085,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 226.06 83.82 0)
+		(property "Description" "RES 2.2kΩ ±1% 125mW 0805"
+			(at 234.95 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F2201T5E"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14931,7 +16113,16 @@
 			)
 		)
 		(property "LCSC" "C17520"
-			(at 226.06 83.82 0)
+			(at 234.95 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" ""
+			(at 234.95 76.2 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14940,10 +16131,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "9d056bac-383e-4434-ae42-dece97a95e99")
+			(uuid "47c290f4-6148-4c7b-a025-7442f5031dd3")
 		)
 		(pin "2"
-			(uuid "3f7eb353-4610-4805-984c-054c015c636f")
+			(uuid "0b8fd8b8-5684-447a-8724-6393d7cdc52e")
 		)
 		(instances
 			(project "Combined_Common_Components_Pack"
@@ -14988,7 +16179,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17630.pdf"
 			(at 219.71 33.02 0)
 			(effects
 				(font
@@ -14997,8 +16188,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 330Ω ±1% 125mW 0805"
 			(at 219.71 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F3300T5E"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15008,15 +16217,6 @@
 		)
 		(property "LCSC" "C17630"
 			(at 219.71 33.02 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 219.71 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15138,7 +16338,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2999625.pdf"
 			(at 86.36 115.57 0)
 			(effects
 				(font
@@ -15366,15 +16566,6 @@
 		)
 		(property "LCSC" "C154901"
 			(at 25.4 72.39 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 25.4 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15683,94 +16874,16 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 267.97 88.9 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e668c3ed-f606-4b7a-b0ad-45440e10e41e")
-		(property "Reference" "R65"
-			(at 265.938 90.17 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "2.2k"
-			(at 270.256 91.44 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 269.748 88.9 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 267.97 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 267.97 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C17520"
-			(at 267.97 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8cc8eb57-ee7f-4dc4-8756-73d0bb89be11")
-		)
-		(pin "2"
-			(uuid "0c38bbf1-269f-4505-b0ac-c3ac293a370a")
-		)
-		(instances
-			(project "Combined_Common_Components_Pack"
-				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
-					(reference "R65")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 267.97 92.71 0)
+		(at 270.51 92.71 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "e6dff976-e7fe-414d-9621-d29cdb6ba3b4")
-		(property "Reference" "#PWR47"
-			(at 267.97 99.06 0)
+		(property "Reference" "#PWR0155"
+			(at 270.51 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15779,7 +16892,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 267.97 96.774 0)
+			(at 270.51 96.774 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15787,7 +16900,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 267.97 92.71 0)
+			(at 270.51 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15796,7 +16909,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 267.97 92.71 0)
+			(at 270.51 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15805,7 +16918,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 267.97 92.71 0)
+			(at 270.51 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15819,94 +16932,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
-					(reference "#PWR47")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 278.13 76.2 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e7bd3b36-0deb-44d9-bf14-8c7dfbab18ca")
-		(property "Reference" "C36"
-			(at 271.272 75.946 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10u"
-			(at 273.304 79.248 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 279.0952 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 278.13 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 278.13 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C380331"
-			(at 278.13 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 278.13 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "9645bb6e-d5df-48f2-ba86-30e2309f21b4")
-		)
-		(pin "1"
-			(uuid "1653a259-77cf-48a5-ab15-14b9234b2c33")
-		)
-		(instances
-			(project "Combined_Common_Components_Pack"
-				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
-					(reference "C36")
+					(reference "#PWR0155")
 					(unit 1)
 				)
 			)
@@ -16015,7 +17041,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C162422.pdf"
 			(at 252.73 34.29 0)
 			(effects
 				(font
@@ -16034,15 +17060,6 @@
 			)
 		)
 		(property "LCSC" "C162422"
-			(at 252.73 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
 			(at 252.73 34.29 0)
 			(effects
 				(font
@@ -16100,7 +17117,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C60490.pdf"
 			(at 140.97 29.21 0)
 			(effects
 				(font
@@ -16127,15 +17144,6 @@
 				(hide yes)
 			)
 		)
-		(property "ASSEMBLY" ""
-			(at 140.97 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(pin "1"
 			(uuid "00c8025e-1f83-4f31-a70c-73ffa037c98b")
 		)
@@ -16146,6 +17154,120 @@
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
 					(reference "R54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 228.6 82.55 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "eedb648c-0197-4cab-98db-b0f74d130bb0")
+		(property "Reference" "D25"
+			(at 229.108 80.264 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED_BLUE"
+			(at 232.41 85.4074 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+			(at 228.6 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C965817.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=FlZaAQIDFQIIVF1WFVJdUABRRAdXBlUHRwMKUlFfFFIxVlNfQlFcV1RUR1BXVzsOAxUeFF5JWBYZEEoKFBINSQcJGk4%3D"
+			(at 228.6 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "LED BLUE WATER CLEAR 0805 SMD"
+			(at 228.6 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "XINGLIGHT"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "XL-2012UBC"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C965817"
+			(at 228.6 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Color" "Blue"
+			(at 226.06 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part" ""
+			(at 228.6 82.55 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "cea34fd4-0452-4497-aa00-b02d1d99f158")
+		)
+		(pin "1"
+			(uuid "2c9cf197-7368-4733-9fe5-55b2bf29a7ff")
+		)
+		(instances
+			(project "Combined_Common_Components_Pack"
+				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
+					(reference "D25")
 					(unit 1)
 				)
 			)
@@ -16303,7 +17425,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Symbols:TP5100_C379389")
+		(lib_id "ALeoExpress:TP5100_C379389")
 		(at 201.93 38.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -16327,7 +17449,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Safeboat_footprints:TQFN-16_L4.0-W4.0-P0.65-BL-EP"
+		(property "Footprint" "Package_DFN_QFN:TQFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm"
 			(at 201.93 38.1 0)
 			(effects
 				(font
@@ -16354,7 +17476,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part" "TP5100"
+		(property "MPN" "TP5100"
 			(at 201.93 38.1 0)
 			(effects
 				(font
@@ -16364,15 +17486,6 @@
 			)
 		)
 		(property "LCSC" "C379389"
-			(at 201.93 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part Name" "支持2A开关降压的8.4V/4.2V电池充电芯片"
 			(at 201.93 38.1 0)
 			(effects
 				(font
@@ -16564,8 +17677,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C65189"
-			(at 160.02 40.64 0)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16573,7 +17686,16 @@
 				(hide yes)
 			)
 		)
-		(property "ASSEMBLY" ""
+		(property "MPN" "2N7002,215"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C65189"
 			(at 160.02 40.64 0)
 			(effects
 				(font
@@ -16711,7 +17833,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+105℃ 10.5mm 2000hrs@105℃ 220uF 35V 80mΩ@100kHz 850mA@100kHz 8mm ±20% SMD,D8xL10.5mm Aluminum Electrolytic Capacitors - SMD ROHS"
+		(property "Description" "CAP 220uF 35V ±20% 8x10.5"
 			(at 96.52 80.01 0)
 			(effects
 				(font
@@ -16729,7 +17851,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "Rubycon"
+		(property "Manufacturer" "Rubycon"
 			(at 96.52 80.01 0)
 			(effects
 				(font
@@ -16738,7 +17860,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "35TKV220M8X10.5"
+		(property "MPN" "35TKV220M8X10.5"
 			(at 96.52 80.01 0)
 			(effects
 				(font
@@ -16965,7 +18087,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "YAGEO"
+		(property "Manufacturer" "YAGEO"
 			(at 116.84 38.1 0)
 			(effects
 				(font
@@ -16974,7 +18096,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "CC0805KRX7R9BB104"
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 116.84 38.1 0)
 			(effects
 				(font
@@ -17002,6 +18124,94 @@
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
 					(reference "C34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 276.86 76.2 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fb5944de-5714-465a-8744-c36ffe16b174")
+		(property "Reference" "C36"
+			(at 273.304 74.676 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 273.812 76.962 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 275.8948 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C162422.pdf"
+			(at 276.86 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 276.86 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C162422"
+			(at 276.86 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" ""
+			(at 276.86 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1f6e0f28-9051-4112-8f15-e5fd03f63bf6")
+		)
+		(pin "1"
+			(uuid "4edde652-6095-44f0-ba2d-989350b2eb37")
+		)
+		(instances
+			(project "Combined_Common_Components_Pack"
+				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7990ce60-ce2d-4da1-ac1a-0f0a16c9254e"
+					(reference "C36")
 					(unit 1)
 				)
 			)
@@ -17116,7 +18326,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "2.5A 22uH 170mΩ 3A Molded Inductor ±20% SMD,7x6.6mm Fixed Inductors RoHS"
+		(property "Description" "FIXED IND 22uH 2.5A 170mΩ SMD,7x6.6mm"
 			(at 82.55 69.85 0)
 			(effects
 				(font
@@ -17183,7 +18393,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5349702.pdf"
 			(at 240.03 29.21 0)
 			(effects
 				(font
@@ -17192,7 +18402,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "FIXED IND 22uH 2.5A 170mΩ SMD,7x6.6mm"
 			(at 240.03 29.21 0)
 			(effects
 				(font
@@ -17203,15 +18413,6 @@
 		)
 		(property "LCSC" "C5349702"
 			(at 240.03 29.21 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 240.03 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17290,15 +18491,6 @@
 		)
 		(property "LCSC" "C5190156"
 			(at 234.95 33.02 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 234.95 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)

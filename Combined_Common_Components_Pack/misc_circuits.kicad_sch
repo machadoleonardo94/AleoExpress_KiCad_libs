@@ -59,7 +59,7 @@
 					)
 				)
 			)
-			(property "Part Number" ""
+			(property "MPN" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -75,23 +75,7 @@
 					)
 				)
 			)
-			(property "CPN" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer " ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mfr. Part Number" ""
+			(property "Manufacturer" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -107,15 +91,7 @@
 					)
 				)
 			)
-			(property "Sup. Part Number" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Package" ""
+			(property "Supplier Part" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -259,7 +235,7 @@
 					)
 				)
 			)
-			(property "Part Number" ""
+			(property "MPN" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -275,23 +251,7 @@
 					)
 				)
 			)
-			(property "CPN" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer " ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mfr. Part Number" ""
+			(property "Manufacturer" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -307,15 +267,7 @@
 					)
 				)
 			)
-			(property "Sup. Part Number" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Package" ""
+			(property "Supplier Part" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -387,6 +339,455 @@
 						(effects
 							(font
 								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ALeoExpress:FM8002A"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -6.096 -8.382 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "FM8002"
+				(at -0.508 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/FM8002A/95823.html"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Class:- Speaker Channels:1-Channel Output Power:2Wx1@4Ω Voltage - Supply:2.5V~5.5V Voltage - Supply:2.5V~5.5V Total Harmonic Distortion + Noise (THD+N):0.2% Quiescent Current:- Operating Temperature:- Operating Temperature:-"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "FM8002A"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "FM(富满)"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part" "C94625"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "FM8002A_1_0"
+				(rectangle
+					(start -7.62 6.858)
+					(end 6.35 -6.858)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "STDWN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "-IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "BYPASS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "+IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 8.89 5.08 180)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 8.89 2.54 180)
+					(length 2.54)
+					(name "VO1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 8.89 -2.54 180)
+					(length 2.54)
+					(name "VO2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 8.89 -5.08 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ALeoExpress:Heat Sink 34X12-25"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Aleoexpress:HEATSINK-TH_L34.0-W12.0"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/34X12-25/51772985.html"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "文豪永顺 34X12-25"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "34X12-25"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "文豪永顺"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part" "C49308084"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Heat Sink 34X12-25_1_0"
+				(polyline
+					(pts
+						(xy -7.62 0) (xy -7.62 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 -5.08) (xy -7.62 0) (xy -7.62 0) (xy 7.62 0) (xy 7.62 0) (xy 7.62 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 0) (xy -5.08 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.54 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.54 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0) (xy 5.08 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 0) (xy 7.62 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 -2.54 90)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
 							)
 						)
 					)
@@ -4092,7 +4493,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_SO:SOP-8_3.9x4.9mm_P1.27mm"
+			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 				(at 0 0 0)
 				(effects
 					(font
@@ -4119,7 +4520,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer Part" "FM8002A"
+			(property "MPN" "FM8002A"
 				(at 5.08 0 0)
 				(effects
 					(font
@@ -4147,15 +4548,6 @@
 				)
 			)
 			(property "Supplier" "LCSC"
-				(at 5.08 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "LCSC Part Name" "FM8002A"
 				(at 5.08 0 0)
 				(effects
 					(font
@@ -4343,7 +4735,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Library:HEATSINK-TH_L34.0-W12.0"
+			(property "Footprint" "Aleoexpress:HEATSINK-TH_L34.0-W12.0"
 				(at 0 0 0)
 				(effects
 					(font
@@ -4361,7 +4753,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "文豪永顺 34X12-25"
 				(at 0 0 0)
 				(effects
 					(font
@@ -4370,7 +4762,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer Part" "34X12-25"
+			(property "MPN" "34X12-25"
 				(at 0 0 0)
 				(effects
 					(font
@@ -4398,15 +4790,6 @@
 				)
 			)
 			(property "Supplier" "LCSC"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "LCSC Part Name" "文豪永顺 34X12-25"
 				(at 0 0 0)
 				(effects
 					(font
@@ -5252,15 +5635,6 @@
 			)
 			(property "Sim.Device" "PMOS"
 				(at 0 -17.145 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Sim.Type" "VDMOS"
-				(at 0 -19.05 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -12124,7 +12498,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C455246.pdf"
 			(at 205.74 46.99 0)
 			(effects
 				(font
@@ -12143,15 +12517,6 @@
 			)
 		)
 		(property "LCSC" "C455246"
-			(at 210.82 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
 			(at 210.82 46.99 0)
 			(effects
 				(font
@@ -12209,7 +12574,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17414.pdf"
 			(at 247.65 151.13 0)
 			(effects
 				(font
@@ -12218,8 +12583,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 10kΩ ±1% 125mW 0805"
 			(at 247.65 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12229,15 +12612,6 @@
 		)
 		(property "LCSC" "C17414"
 			(at 247.65 151.13 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 247.65 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12352,7 +12726,16 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_MELF"
+		(property "LCSC" "C78741"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 54.61 48.895 0)
 			(effects
 				(font
@@ -12535,8 +12918,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C65189"
-			(at 251.46 90.17 0)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12544,7 +12927,16 @@
 				(hide yes)
 			)
 		)
-		(property "ASSEMBLY" ""
+		(property "MPN" "2N7002,215"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C65189"
 			(at 251.46 90.17 0)
 			(effects
 				(font
@@ -12598,7 +12990,25 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "MPN" "0805W8F1001T5E"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17513"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 62.738 91.44 90)
 			(effects
 				(font
@@ -12616,7 +13026,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 1kΩ ±1% 125mW 0805"
 			(at 60.96 91.44 0)
 			(effects
 				(font
@@ -13031,7 +13441,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "CAP 10uF ±10% 0805"
 			(at 31.75 143.51 0)
 			(effects
 				(font
@@ -13049,7 +13459,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "Samsung Electro-Mechanics"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 31.75 143.51 0)
 			(effects
 				(font
@@ -13058,7 +13468,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "CL21A106KAYNNNE"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 31.75 143.51 0)
 			(effects
 				(font
@@ -13125,7 +13535,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17630.pdf"
 			(at 120.65 30.48 0)
 			(effects
 				(font
@@ -13134,8 +13544,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 330Ω ±1% 125mW 0805"
 			(at 120.65 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F3300T5E"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13145,87 +13573,6 @@
 		)
 		(property "LCSC" "C17630"
 			(at 120.65 30.48 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 120.65 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 120.65 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 120.65 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 120.65 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 120.65 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 120.65 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 120.65 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 120.65 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
-			(at 120.65 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13452,7 +13799,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C60490.pdf"
 			(at 130.81 128.27 0)
 			(effects
 				(font
@@ -13472,96 +13819,6 @@
 		)
 		(property "LCSC" "C60490"
 			(at 130.81 128.27 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 130.81 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 130.81 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 130.81 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 130.81 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 130.81 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 130.81 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 130.81 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 130.81 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
-			(at 130.81 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" ""
-			(at 130.81 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13651,7 +13908,7 @@
 		)
 	)
 	(symbol
-		(lib_id "New_Library:Heat Sink 34X12-25")
+		(lib_id "ALeoExpress:Heat Sink 34X12-25")
 		(at 181.61 21.59 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13677,7 +13934,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Library:HEATSINK-TH_L34.0-W12.0"
+		(property "Footprint" "Aleoexpress:HEATSINK-TH_L34.0-W12.0"
 			(at 181.61 21.59 0)
 			(effects
 				(font
@@ -13695,7 +13952,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "文豪永顺 34X12-25"
 			(at 181.61 21.59 0)
 			(effects
 				(font
@@ -13704,7 +13961,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part" "34X12-25"
+		(property "MPN" "34X12-25"
 			(at 181.61 21.59 0)
 			(effects
 				(font
@@ -13732,15 +13989,6 @@
 			)
 		)
 		(property "Supplier" "LCSC"
-			(at 181.61 21.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part Name" "文豪永顺 34X12-25"
 			(at 181.61 21.59 0)
 			(effects
 				(font
@@ -13881,8 +14129,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 10kΩ 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 10kΩ ±1% 125mW 0805"
 			(at 20.32 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13899,7 +14156,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F1002T5E"
+		(property "MPN" "0805W8F1002T5E"
 			(at 20.32 130.81 90)
 			(effects
 				(font
@@ -13969,7 +14226,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C84256.pdf"
 			(at 176.53 69.85 0)
 			(effects
 				(font
@@ -13980,6 +14237,24 @@
 		)
 		(property "Description" "-30℃~+85℃ 1.6V~2.6V 130° 195mcd 25mA 615nm~630nm 630nm 65mW Discrete Diode Red 0805 LED Indication - Discrete ROHS"
 			(at 176.53 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "NATIONSTAR"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "NCD0805R1"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14118,7 +14393,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C60490.pdf"
 			(at 237.49 34.29 0)
 			(effects
 				(font
@@ -14138,15 +14413,6 @@
 		)
 		(property "LCSC" "C60490"
 			(at 237.49 34.29 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 237.49 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14357,6 +14623,15 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F2202T5E"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 60.452 39.37 90)
 			(effects
@@ -14366,7 +14641,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C95781.pdf"
 			(at 62.23 39.37 0)
 			(effects
 				(font
@@ -14375,7 +14650,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 22kΩ ±1% 125mW 0805"
 			(at 62.23 39.37 0)
 			(effects
 				(font
@@ -14384,88 +14659,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C95781"
-			(at 62.23 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 62.23 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 62.23 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 62.23 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 62.23 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 62.23 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 62.23 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 62.23 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 62.23 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
+		(property "LCSC" "C17560"
 			(at 62.23 39.37 0)
 			(effects
 				(font
@@ -14556,7 +14750,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:C_THT_RECT")
+		(lib_id "Device:C")
 		(at 38.1 29.21 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14600,7 +14794,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "50V 100nF X7R ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "CAP 1nF ±10% 0805"
 			(at 38.1 29.21 0)
 			(effects
 				(font
@@ -14609,7 +14803,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "C0805C104J5RALTU"
+		(property "MPN" "CL21B102KBCNNNC"
 			(at 38.1 29.21 0)
 			(effects
 				(font
@@ -14627,25 +14821,7 @@
 				(hide yes)
 			)
 		)
-		(property "CPN" ""
-			(at 38.1 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer " ""
-			(at 38.1 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mfr. Part Number" "CC0805JRX7R9BB104"
+		(property "Manufacturer" ""
 			(at 38.1 29.21 0)
 			(effects
 				(font
@@ -14663,7 +14839,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sup. Part Number" ""
+		(property "Supplier Part" ""
 			(at 38.1 29.21 0)
 			(effects
 				(font
@@ -14672,97 +14848,7 @@
 				(hide yes)
 			)
 		)
-		(property "Package" ""
-			(at 38.1 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C2909631"
-			(at 38.1 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 38.1 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 38.1 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 38.1 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 38.1 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 38.1 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 38.1 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 38.1 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 38.1 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
+		(property "LCSC" "C46653"
 			(at 38.1 29.21 0)
 			(effects
 				(font
@@ -14842,87 +14928,6 @@
 			)
 		)
 		(property "LCSC" "C5451664"
-			(at 95.25 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 95.25 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 95.25 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 95.25 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 95.25 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 95.25 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 95.25 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 95.25 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 95.25 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
 			(at 95.25 39.37 0)
 			(effects
 				(font
@@ -15214,15 +15219,6 @@
 				(hide yes)
 			)
 		)
-		(property "ASSEMBLY" ""
-			(at 204.47 21.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(pin "2"
 			(uuid "5675651b-ceaf-4701-b6a1-8fbc9d9950aa")
 		)
@@ -15300,7 +15296,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "Songle Relay"
+		(property "Manufacturer" "Songle Relay"
 			(at 171.45 88.9 0)
 			(effects
 				(font
@@ -15309,7 +15305,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "G5LE-1 DC12"
+		(property "MPN" "G5LE-1 DC12"
 			(at 171.45 88.9 0)
 			(effects
 				(font
@@ -15378,7 +15374,25 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "MPN" "0805W8F5601T5E"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C4382"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 51.308 96.52 90)
 			(effects
 				(font
@@ -15396,7 +15410,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 5.6kΩ ±1% 125mW 0805"
 			(at 49.53 96.52 0)
 			(effects
 				(font
@@ -15511,6 +15525,15 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F2203T5E"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 30.48 22.352 90)
 			(effects
@@ -15520,7 +15543,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C95781.pdf"
 			(at 30.48 24.13 0)
 			(effects
 				(font
@@ -15529,7 +15552,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 220kΩ ±1% 125mW 0805"
 			(at 30.48 24.13 0)
 			(effects
 				(font
@@ -15538,88 +15561,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C95781"
-			(at 30.48 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 30.48 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 30.48 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 30.48 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 30.48 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 30.48 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 30.48 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 30.48 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 30.48 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
+		(property "LCSC" "C17556"
 			(at 30.48 24.13 0)
 			(effects
 				(font
@@ -15752,8 +15694,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 10kΩ 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 10kΩ ±1% 125mW 0805"
 			(at 274.32 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15770,7 +15721,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F1002T5E"
+		(property "MPN" "0805W8F1002T5E"
 			(at 274.32 22.86 90)
 			(effects
 				(font
@@ -15841,7 +15792,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C455246.pdf"
 			(at 222.25 46.99 0)
 			(effects
 				(font
@@ -15860,15 +15811,6 @@
 			)
 		)
 		(property "LCSC" "C455246"
-			(at 217.17 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
 			(at 217.17 46.99 0)
 			(effects
 				(font
@@ -15919,7 +15861,25 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C49678"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 129.2352 90.17 0)
 			(effects
 				(font
@@ -15937,7 +15897,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "50V 100nF X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 128.27 86.36 0)
 			(effects
 				(font
@@ -15988,7 +15948,25 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "MPN" "0805W8F1001T5E"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17513"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 67.818 91.44 90)
 			(effects
 				(font
@@ -16006,7 +15984,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 1kΩ ±1% 125mW 0805"
 			(at 66.04 91.44 0)
 			(effects
 				(font
@@ -16197,7 +16175,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2909631.pdf"
 			(at 191.77 147.32 0)
 			(effects
 				(font
@@ -16216,15 +16194,6 @@
 			)
 		)
 		(property "LCSC" "C2909631"
-			(at 191.77 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
 			(at 191.77 147.32 0)
 			(effects
 				(font
@@ -16425,6 +16394,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C903644"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 104.775 109.22 0)
 			(effects
@@ -16613,8 +16591,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C65189"
-			(at 271.78 34.29 0)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16622,7 +16600,16 @@
 				(hide yes)
 			)
 		)
-		(property "ASSEMBLY" ""
+		(property "MPN" "2N7002,215"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C65189"
 			(at 271.78 34.29 0)
 			(effects
 				(font
@@ -16684,7 +16671,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C60490.pdf"
 			(at 144.78 128.27 0)
 			(effects
 				(font
@@ -16704,96 +16691,6 @@
 		)
 		(property "LCSC" "C60490"
 			(at 144.78 128.27 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 144.78 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 144.78 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 144.78 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 144.78 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 144.78 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 144.78 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 144.78 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 144.78 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
-			(at 144.78 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" ""
-			(at 144.78 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16861,7 +16758,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "CAP 10uF ±10% 0805"
 			(at 17.78 143.51 0)
 			(effects
 				(font
@@ -16879,7 +16776,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "Samsung Electro-Mechanics"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 17.78 143.51 0)
 			(effects
 				(font
@@ -16888,7 +16785,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "CL21A106KAYNNNE"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 17.78 143.51 0)
 			(effects
 				(font
@@ -16955,7 +16852,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17414.pdf"
 			(at 234.95 87.63 0)
 			(effects
 				(font
@@ -16964,7 +16861,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10kΩ ±1% 125mW 0805 Thick Film Resistor"
+		(property "Description" "RES 10kΩ ±1% 125mW 0805"
 			(at 234.95 87.63 0)
 			(effects
 				(font
@@ -16982,96 +16879,6 @@
 				(hide yes)
 			)
 		)
-		(property "ASSEMBLY" ""
-			(at 234.95 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 234.95 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 234.95 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 234.95 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 234.95 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 234.95 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 234.95 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 234.95 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
-			(at 234.95 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 234.95 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Observations" "Accepts other suppliers"
 			(at 234.95 87.63 0)
 			(effects
@@ -17081,7 +16888,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 234.95 87.63 0)
 			(effects
 				(font
@@ -17090,7 +16897,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F1002T5E"
+		(property "MPN" "0805W8F1002T5E"
 			(at 234.95 87.63 0)
 			(effects
 				(font
@@ -17177,7 +16984,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "YAGEO"
+		(property "Manufacturer" "YAGEO"
 			(at 24.13 143.51 0)
 			(effects
 				(font
@@ -17186,7 +16993,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "CC0805KRX7R9BB104"
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 24.13 143.51 0)
 			(effects
 				(font
@@ -17318,7 +17125,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17414.pdf"
 			(at 243.84 96.52 0)
 			(effects
 				(font
@@ -17327,8 +17134,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 10kΩ ±1% 125mW 0805"
 			(at 243.84 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17338,15 +17163,6 @@
 		)
 		(property "LCSC" "C17414"
 			(at 243.84 96.52 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 243.84 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17370,7 +17186,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:C_THT_RECT")
+		(lib_id "Device:C")
 		(at 175.26 45.72 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -17414,7 +17230,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "50V 100nF X7R ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "CAP 10nF THT"
 			(at 175.26 45.72 0)
 			(effects
 				(font
@@ -17423,7 +17239,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "C0805C104J5RALTU"
+		(property "MPN" ""
 			(at 175.26 45.72 0)
 			(effects
 				(font
@@ -17441,25 +17257,7 @@
 				(hide yes)
 			)
 		)
-		(property "CPN" ""
-			(at 175.26 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer " ""
-			(at 175.26 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mfr. Part Number" "CC0805JRX7R9BB104"
+		(property "Manufacturer" ""
 			(at 175.26 45.72 0)
 			(effects
 				(font
@@ -17477,7 +17275,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sup. Part Number" ""
+		(property "Supplier Part" ""
 			(at 175.26 45.72 0)
 			(effects
 				(font
@@ -17486,97 +17284,7 @@
 				(hide yes)
 			)
 		)
-		(property "Package" ""
-			(at 175.26 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C2909631"
-			(at 175.26 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 175.26 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 175.26 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 175.26 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 175.26 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 175.26 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 175.26 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 175.26 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 175.26 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
+		(property "LCSC" ""
 			(at 175.26 45.72 0)
 			(effects
 				(font
@@ -17809,7 +17517,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C77075.pdf"
 			(at 67.31 31.75 0)
 			(effects
 				(font
@@ -17828,87 +17536,6 @@
 			)
 		)
 		(property "LCSC" "C77075"
-			(at 67.31 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 67.31 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 67.31 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 67.31 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 67.31 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 67.31 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 67.31 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 67.31 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 67.31 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
 			(at 67.31 31.75 0)
 			(effects
 				(font
@@ -17970,7 +17597,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5205021.pdf"
 			(at 234.95 148.59 0)
 			(effects
 				(font
@@ -17981,6 +17608,24 @@
 		)
 		(property "Description" "Trim-potentiometer"
 			(at 234.95 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "BOCHEN"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RM065-103(10K)"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18185,7 +17830,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17630.pdf"
 			(at 149.86 91.44 0)
 			(effects
 				(font
@@ -18194,8 +17839,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 330Ω ±1% 125mW 0805"
 			(at 149.86 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F3300T5E"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18205,15 +17868,6 @@
 		)
 		(property "LCSC" "C17630"
 			(at 149.86 91.44 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 149.86 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18270,7 +17924,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17630.pdf"
 			(at 125.73 26.67 0)
 			(effects
 				(font
@@ -18279,8 +17933,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 330Ω ±1% 125mW 0805"
 			(at 125.73 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F3300T5E"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18290,87 +17962,6 @@
 		)
 		(property "LCSC" "C17630"
 			(at 125.73 26.67 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 125.73 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 125.73 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 125.73 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 125.73 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 125.73 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 125.73 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 125.73 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 125.73 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
-			(at 125.73 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18523,7 +18114,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "YAGEO"
+		(property "Manufacturer" "YAGEO"
 			(at 203.2 46.99 0)
 			(effects
 				(font
@@ -18532,7 +18123,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "CC0805KRX7R9BB104"
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 203.2 46.99 0)
 			(effects
 				(font
@@ -18622,6 +18213,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C52801"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "9291adc7-f5da-444c-98f7-1ae4487c7520")
 		)
@@ -18669,7 +18269,25 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "MPN" "0805W8F1001T5E"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17513"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 98.552 96.52 90)
 			(effects
 				(font
@@ -18687,7 +18305,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 1kΩ ±1% 125mW 0805"
 			(at 100.33 96.52 0)
 			(effects
 				(font
@@ -18774,7 +18392,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "DIODES"
+		(property "Manufacturer" "DIODES"
 			(at 167.64 76.2 0)
 			(effects
 				(font
@@ -18783,7 +18401,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "1N4148W-7-F"
+		(property "MPN" "1N4148W-7-F"
 			(at 167.64 76.2 0)
 			(effects
 				(font
@@ -19034,7 +18652,16 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_MELF"
+		(property "LCSC" "C78741"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 54.61 59.055 0)
 			(effects
 				(font
@@ -19157,7 +18784,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "YAGEO"
+		(property "Manufacturer" "YAGEO"
 			(at 224.79 45.72 0)
 			(effects
 				(font
@@ -19166,7 +18793,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "CC0805KRX7R9BB104"
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 224.79 45.72 0)
 			(effects
 				(font
@@ -19233,7 +18860,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17630.pdf"
 			(at 243.84 85.09 0)
 			(effects
 				(font
@@ -19242,8 +18869,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 330Ω ±1% 125mW 0805"
 			(at 243.84 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F3300T5E"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19253,15 +18898,6 @@
 		)
 		(property "LCSC" "C17630"
 			(at 243.84 85.09 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 243.84 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19327,8 +18963,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 10kΩ 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 10kΩ ±1% 125mW 0805"
 			(at 248.92 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19345,7 +18990,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F1002T5E"
+		(property "MPN" "0805W8F1002T5E"
 			(at 248.92 22.86 90)
 			(effects
 				(font
@@ -19536,7 +19181,25 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "MPN" "0805W8F5601T5E"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C4382"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 57.658 96.52 90)
 			(effects
 				(font
@@ -19554,7 +19217,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 5.6kΩ ±1% 125mW 0805"
 			(at 55.88 96.52 0)
 			(effects
 				(font
@@ -19612,7 +19275,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C95781.pdf"
 			(at 152.4 31.75 0)
 			(effects
 				(font
@@ -19621,7 +19284,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 470"
 			(at 152.4 31.75 0)
 			(effects
 				(font
@@ -19630,88 +19293,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C95781"
-			(at 152.4 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 152.4 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 152.4 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 152.4 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 152.4 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 152.4 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 152.4 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 152.4 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 152.4 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
+		(property "LCSC" ""
 			(at 152.4 31.75 0)
 			(effects
 				(font
@@ -19778,7 +19360,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100kΩ 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 100kΩ ±1% 125mW 0805"
 			(at 106.68 128.27 0)
 			(effects
 				(font
@@ -19796,7 +19378,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F1003T5E"
+		(property "MPN" "0805W8F1003T5E"
 			(at 106.68 128.27 90)
 			(effects
 				(font
@@ -19929,7 +19511,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17414.pdf"
 			(at 234.95 137.16 0)
 			(effects
 				(font
@@ -19938,7 +19520,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10kΩ ±1% 125mW 0805 Thick Film Resistor"
+		(property "Description" "RES 10kΩ ±1% 125mW 0805"
 			(at 234.95 137.16 0)
 			(effects
 				(font
@@ -19956,96 +19538,6 @@
 				(hide yes)
 			)
 		)
-		(property "ASSEMBLY" ""
-			(at 234.95 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 234.95 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 234.95 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 234.95 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 234.95 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 234.95 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 234.95 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 234.95 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
-			(at 234.95 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 234.95 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Observations" "Accepts other suppliers"
 			(at 234.95 137.16 0)
 			(effects
@@ -20055,7 +19547,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 234.95 137.16 0)
 			(effects
 				(font
@@ -20064,7 +19556,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F1002T5E"
+		(property "MPN" "0805W8F1002T5E"
 			(at 234.95 137.16 0)
 			(effects
 				(font
@@ -20143,6 +19635,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C84256"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "8b96199e-4d62-47cb-b772-89c93126cb04")
 		)
@@ -20185,7 +19686,25 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "MPN" "0805W8F2201T5E"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17520"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 90.678 97.79 90)
 			(effects
 				(font
@@ -20203,7 +19722,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 2.2kΩ ±1% 125mW 0805"
 			(at 88.9 97.79 0)
 			(effects
 				(font
@@ -20253,7 +19772,16 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_MELF"
+		(property "LCSC" "C78741"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 54.61 29.845 0)
 			(effects
 				(font
@@ -20314,7 +19842,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:C_THT_RECT")
+		(lib_id "Device:C")
 		(at 157.48 41.91 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -20358,7 +19886,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "50V 100nF X7R ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "CAP 47nF THT"
 			(at 157.48 41.91 0)
 			(effects
 				(font
@@ -20367,7 +19895,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "C0805C104J5RALTU"
+		(property "MPN" ""
 			(at 157.48 41.91 0)
 			(effects
 				(font
@@ -20385,25 +19913,7 @@
 				(hide yes)
 			)
 		)
-		(property "CPN" ""
-			(at 157.48 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer " ""
-			(at 157.48 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mfr. Part Number" "CC0805JRX7R9BB104"
+		(property "Manufacturer" ""
 			(at 157.48 41.91 0)
 			(effects
 				(font
@@ -20421,7 +19931,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sup. Part Number" ""
+		(property "Supplier Part" ""
 			(at 157.48 41.91 0)
 			(effects
 				(font
@@ -20430,97 +19940,7 @@
 				(hide yes)
 			)
 		)
-		(property "Package" ""
-			(at 157.48 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C2909631"
-			(at 157.48 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 157.48 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 157.48 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 157.48 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 157.48 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 157.48 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 157.48 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 157.48 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 157.48 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
+		(property "LCSC" ""
 			(at 157.48 41.91 0)
 			(effects
 				(font
@@ -20703,7 +20123,16 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_MELF"
+		(property "LCSC" "C78741"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 54.61 19.685 0)
 			(effects
 				(font
@@ -20863,7 +20292,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C95781.pdf"
 			(at 146.05 44.45 0)
 			(effects
 				(font
@@ -20872,7 +20301,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 360"
 			(at 146.05 44.45 0)
 			(effects
 				(font
@@ -20881,88 +20310,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C95781"
-			(at 146.05 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 146.05 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 146.05 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 146.05 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 146.05 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 146.05 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 146.05 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 146.05 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 146.05 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
+		(property "LCSC" ""
 			(at 146.05 44.45 0)
 			(effects
 				(font
@@ -21111,8 +20459,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 10kΩ 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 10kΩ ±1% 125mW 0805"
 			(at 48.26 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21129,7 +20486,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F1002T5E"
+		(property "MPN" "0805W8F1002T5E"
 			(at 48.26 121.92 90)
 			(effects
 				(font
@@ -21207,7 +20564,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "CAP 10uF ±10% 0805"
 			(at 27.94 130.81 0)
 			(effects
 				(font
@@ -21225,7 +20582,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "Samsung Electro-Mechanics"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 27.94 130.81 0)
 			(effects
 				(font
@@ -21234,7 +20591,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "CL21A106KAYNNNE"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 27.94 130.81 0)
 			(effects
 				(font
@@ -21301,7 +20658,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17630.pdf"
 			(at 247.65 139.7 0)
 			(effects
 				(font
@@ -21310,8 +20667,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 330Ω ±1% 125mW 0805"
 			(at 247.65 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F3300T5E"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21321,15 +20696,6 @@
 		)
 		(property "LCSC" "C17630"
 			(at 247.65 139.7 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 247.65 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21386,7 +20752,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C95781.pdf"
 			(at 175.26 36.83 0)
 			(effects
 				(font
@@ -21395,7 +20761,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 39"
 			(at 175.26 36.83 0)
 			(effects
 				(font
@@ -21404,88 +20770,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C95781"
-			(at 175.26 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 175.26 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 175.26 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 175.26 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 175.26 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 175.26 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 175.26 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 175.26 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 175.26 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
+		(property "LCSC" ""
 			(at 175.26 36.83 0)
 			(effects
 				(font
@@ -21623,6 +20908,15 @@
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
 			(at 133.35 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C49023803"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21877,7 +21171,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17414.pdf"
 			(at 234.95 76.2 0)
 			(effects
 				(font
@@ -21886,7 +21180,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10kΩ ±1% 125mW 0805 Thick Film Resistor"
+		(property "Description" "RES 10kΩ ±1% 125mW 0805"
 			(at 234.95 76.2 0)
 			(effects
 				(font
@@ -21904,96 +21198,6 @@
 				(hide yes)
 			)
 		)
-		(property "ASSEMBLY" ""
-			(at 234.95 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 234.95 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 234.95 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 234.95 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 234.95 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 234.95 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 234.95 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 234.95 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
-			(at 234.95 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 234.95 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Observations" "Accepts other suppliers"
 			(at 234.95 76.2 0)
 			(effects
@@ -22003,7 +21207,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 234.95 76.2 0)
 			(effects
 				(font
@@ -22012,7 +21216,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F1002T5E"
+		(property "MPN" "0805W8F1002T5E"
 			(at 234.95 76.2 0)
 			(effects
 				(font
@@ -22103,7 +21307,7 @@
 		)
 	)
 	(symbol
-		(lib_id "New_Library:FM8002A")
+		(lib_id "ALeoExpress:FM8002A")
 		(at 44.45 133.35 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -22127,7 +21331,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOP-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 44.45 133.35 0)
 			(effects
 				(font
@@ -22154,16 +21358,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part" "FM8002A"
-			(at 44.45 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part Name" "FM8002A"
+		(property "MPN" "FM8002A"
 			(at 44.45 133.35 0)
 			(effects
 				(font
@@ -22260,6 +21455,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 77.47 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2999625"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22514,7 +21718,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17414.pdf"
 			(at 120.65 44.45 0)
 			(effects
 				(font
@@ -22523,8 +21727,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 10kΩ ±1% 125mW 0805"
 			(at 120.65 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22534,87 +21756,6 @@
 		)
 		(property "LCSC" "C17414"
 			(at 120.65 44.45 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 120.65 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 120.65 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 120.65 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 120.65 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 120.65 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 120.65 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 120.65 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 120.65 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
-			(at 120.65 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22704,7 +21845,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 167.64 69.85 270)
 		(mirror x)
 		(unit 1)
@@ -22747,7 +21888,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "125mW Thick Film Resistors 150V ±100ppm/℃ ±1% 1MΩ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 2kΩ ±1% 62.5mW 0402"
 			(at 167.64 69.85 0)
 			(effects
 				(font
@@ -22756,7 +21897,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 167.64 69.85 0)
 			(effects
 				(font
@@ -22765,7 +21906,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0402WGF2001TCE"
+		(property "MPN" "0402WGF2001TCE"
 			(at 167.64 69.85 0)
 			(effects
 				(font
@@ -22855,8 +21996,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C65189"
-			(at 255.27 144.78 0)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22864,7 +22005,16 @@
 				(hide yes)
 			)
 		)
-		(property "ASSEMBLY" ""
+		(property "MPN" "2N7002,215"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C65189"
 			(at 255.27 144.78 0)
 			(effects
 				(font
@@ -22925,7 +22075,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C95781.pdf"
 			(at 162.56 31.75 0)
 			(effects
 				(font
@@ -22934,7 +22084,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 360"
 			(at 162.56 31.75 0)
 			(effects
 				(font
@@ -22943,88 +22093,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C95781"
-			(at 162.56 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 162.56 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 162.56 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 162.56 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 162.56 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 162.56 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 162.56 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 162.56 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 162.56 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
+		(property "LCSC" ""
 			(at 162.56 31.75 0)
 			(effects
 				(font
@@ -23105,8 +22174,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C65189"
-			(at 157.48 96.52 0)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23114,7 +22183,16 @@
 				(hide yes)
 			)
 		)
-		(property "ASSEMBLY" ""
+		(property "MPN" "2N7002,215"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C65189"
 			(at 157.48 96.52 0)
 			(effects
 				(font
@@ -23198,88 +22276,25 @@
 				(hide yes)
 			)
 		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "2N7002,215"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "LCSC" "C65189"
-			(at 128.27 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 128.27 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 128.27 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 128.27 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 128.27 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 128.27 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 128.27 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 128.27 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 128.27 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
 			(at 128.27 44.45 0)
 			(effects
 				(font
@@ -23471,7 +22486,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17414.pdf"
 			(at 149.86 102.87 0)
 			(effects
 				(font
@@ -23480,8 +22495,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 10kΩ ±1% 125mW 0805"
 			(at 149.86 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23491,15 +22524,6 @@
 		)
 		(property "LCSC" "C17414"
 			(at 149.86 102.87 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 149.86 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23556,7 +22580,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17414.pdf"
 			(at 36.83 119.38 0)
 			(effects
 				(font
@@ -23565,8 +22589,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 10kΩ ±1% 125mW 0805"
 			(at 36.83 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23576,15 +22618,6 @@
 		)
 		(property "LCSC" "C17414"
 			(at 36.83 119.38 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 36.83 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23732,8 +22765,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C65189"
-			(at 246.38 34.29 0)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23741,7 +22774,16 @@
 				(hide yes)
 			)
 		)
-		(property "ASSEMBLY" ""
+		(property "MPN" "2N7002,215"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C65189"
 			(at 246.38 34.29 0)
 			(effects
 				(font
@@ -23939,7 +22981,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C60490.pdf"
 			(at 262.89 34.29 0)
 			(effects
 				(font
@@ -23959,15 +23001,6 @@
 		)
 		(property "LCSC" "C60490"
 			(at 262.89 34.29 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 262.89 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24084,7 +23117,16 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_MELF"
+		(property "LCSC" "C78741"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 71.755 49.53 0)
 			(effects
 				(font
@@ -24243,7 +23285,25 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "MPN" "0805W8F1000T5E"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17408"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 130.048 76.2 90)
 			(effects
 				(font
@@ -24261,7 +23321,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 100Ω ±1% 125mW 0805"
 			(at 128.27 76.2 0)
 			(effects
 				(font
@@ -24387,7 +23447,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C7433470.pdf"
 			(at 219.71 26.67 0)
 			(effects
 				(font
@@ -24406,15 +23466,6 @@
 			)
 		)
 		(property "LCSC" "C7433470"
-			(at 219.71 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
 			(at 219.71 26.67 0)
 			(effects
 				(font
@@ -24606,97 +23657,25 @@
 				(hide yes)
 			)
 		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "2N7002,215"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "LCSC" "C65189"
-			(at 137.16 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 137.16 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 137.16 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 137.16 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 137.16 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 137.16 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 137.16 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 137.16 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 137.16 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
-			(at 137.16 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" ""
 			(at 137.16 133.35 0)
 			(effects
 				(font
@@ -24762,7 +23741,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C84256.pdf"
 			(at 105.41 25.4 0)
 			(effects
 				(font
@@ -24780,89 +23759,26 @@
 				(hide yes)
 			)
 		)
+		(property "Manufacturer" "NATIONSTAR"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "NCD0805R1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "LCSC" "C84256"
 			(at 105.41 25.4 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 105.41 25.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 105.41 25.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 105.41 25.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 105.41 25.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 105.41 25.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 105.41 25.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 105.41 25.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 105.41 25.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
-			(at 105.41 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24950,7 +23866,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "DIODES"
+		(property "Manufacturer" "DIODES"
 			(at 228.6 144.78 0)
 			(effects
 				(font
@@ -24959,7 +23875,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "1N4148W-7-F"
+		(property "MPN" "1N4148W-7-F"
 			(at 228.6 144.78 0)
 			(effects
 				(font
@@ -25026,7 +23942,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17630.pdf"
 			(at 130.81 26.67 0)
 			(effects
 				(font
@@ -25035,8 +23951,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 330Ω ±1% 125mW 0805"
 			(at 130.81 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F3300T5E"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25046,87 +23980,6 @@
 		)
 		(property "LCSC" "C17630"
 			(at 130.81 26.67 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 130.81 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 130.81 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 130.81 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 130.81 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 130.81 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 130.81 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 130.81 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 130.81 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
-			(at 130.81 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25184,7 +24037,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C95781.pdf"
 			(at 105.41 33.02 0)
 			(effects
 				(font
@@ -25193,7 +24046,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 1kΩ ±1% 125mW 0805"
 			(at 105.41 33.02 0)
 			(effects
 				(font
@@ -25203,87 +24056,6 @@
 			)
 		)
 		(property "LCSC" "C95781"
-			(at 105.41 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 105.41 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 105.41 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 105.41 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 105.41 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 105.41 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 105.41 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 105.41 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 105.41 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
 			(at 105.41 33.02 0)
 			(effects
 				(font
@@ -25341,7 +24113,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C95781.pdf"
 			(at 80.01 24.13 0)
 			(effects
 				(font
@@ -25350,7 +24122,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 1kΩ ±1% 125mW 0805"
 			(at 80.01 24.13 0)
 			(effects
 				(font
@@ -25360,87 +24132,6 @@
 			)
 		)
 		(property "LCSC" "C95781"
-			(at 80.01 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 80.01 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 80.01 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 80.01 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 80.01 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 80.01 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 80.01 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 80.01 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 80.01 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
 			(at 80.01 24.13 0)
 			(effects
 				(font
@@ -25501,7 +24192,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2909631.pdf"
 			(at 234.95 97.79 0)
 			(effects
 				(font
@@ -25520,15 +24211,6 @@
 			)
 		)
 		(property "LCSC" "C2909631"
-			(at 234.95 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
 			(at 234.95 97.79 0)
 			(effects
 				(font
@@ -25600,6 +24282,15 @@
 		)
 		(property "Description" "Light emitting diode"
 			(at 66.04 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C84256"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25867,7 +24558,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C49023803.pdf"
 			(at 63.5 130.81 0)
 			(effects
 				(font
@@ -26248,7 +24939,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "DIODES"
+		(property "Manufacturer" "DIODES"
 			(at 241.3 144.78 0)
 			(effects
 				(font
@@ -26257,7 +24948,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "1N4148W-7-F"
+		(property "MPN" "1N4148W-7-F"
 			(at 241.3 144.78 0)
 			(effects
 				(font
@@ -26315,6 +25006,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C903644"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
@@ -26405,6 +25105,15 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F2203T5E"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 30.48 32.512 90)
 			(effects
@@ -26414,7 +25123,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C95781.pdf"
 			(at 30.48 34.29 0)
 			(effects
 				(font
@@ -26423,7 +25132,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 220kΩ ±1% 125mW 0805"
 			(at 30.48 34.29 0)
 			(effects
 				(font
@@ -26432,88 +25141,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C95781"
-			(at 30.48 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
-			(at 30.48 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PART NUMBER" ""
-			(at 30.48 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 1" ""
-			(at 30.48 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 2" ""
-			(at 30.48 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER 3" ""
-			(at 30.48 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 1" ""
-			(at 30.48 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 2" ""
-			(at 30.48 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SUPPLIER PART NUMBER 3" ""
-			(at 30.48 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "TYPE" ""
+		(property "LCSC" "C17556"
 			(at 30.48 34.29 0)
 			(effects
 				(font
@@ -26573,7 +25201,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2909631.pdf"
 			(at 195.58 93.98 0)
 			(effects
 				(font
@@ -26592,15 +25220,6 @@
 			)
 		)
 		(property "LCSC" "C2909631"
-			(at 195.58 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ASSEMBLY" ""
 			(at 195.58 93.98 0)
 			(effects
 				(font

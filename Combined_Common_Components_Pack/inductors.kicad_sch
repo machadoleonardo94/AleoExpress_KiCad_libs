@@ -295,7 +295,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "2.5A 22uH 170mΩ 3A Molded Inductor ±20% SMD,7x6.6mm Fixed Inductors RoHS"
+		(property "Description" "IND 33u"
 			(at 110.49 38.1 0)
 			(effects
 				(font
@@ -304,7 +304,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C5349702"
+		(property "LCSC" ""
 			(at 110.49 38.1 90)
 			(effects
 				(font
@@ -379,7 +379,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "2.5A 22uH 170mΩ 3A Molded Inductor ±20% SMD,7x6.6mm Fixed Inductors RoHS"
+		(property "Description" "FIXED IND 22uH 2.5A 170mΩ SMD,7x6.6mm"
 			(at 90.17 38.1 0)
 			(effects
 				(font
@@ -454,7 +454,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C108962.pdf"
 			(at 54.61 38.1 0)
 			(effects
 				(font
@@ -538,7 +538,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C167885.pdf"
 			(at 72.39 38.1 0)
 			(effects
 				(font

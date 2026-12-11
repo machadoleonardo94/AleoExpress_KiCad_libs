@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Part Number" ""
+			(property "MPN" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -73,23 +73,7 @@
 					)
 				)
 			)
-			(property "CPN" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer " ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mfr. Part Number" ""
+			(property "Manufacturer" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -105,15 +89,7 @@
 					)
 				)
 			)
-			(property "Sup. Part Number" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Package" ""
+			(property "Supplier Part" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -602,7 +578,7 @@
 		(uuid "fe63f67b-3336-465e-b8ef-8ec436a054ca")
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 54.61 35.56 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -644,7 +620,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 330Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 330Ω ±1% 62.5mW 0402"
 			(at 54.61 35.56 0)
 			(effects
 				(font
@@ -653,7 +629,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 54.61 35.56 0)
 			(effects
 				(font
@@ -662,7 +638,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0402WGF3300TCE"
+		(property "MPN" "0402WGF3300TCE"
 			(at 54.61 35.56 0)
 			(effects
 				(font
@@ -756,7 +732,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "HoYH1206-1W-250mR-1%"
+		(property "MPN" "HoYH1206-1W-250mR-1%"
 			(at 232.41 43.18 90)
 			(effects
 				(font
@@ -790,7 +766,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 72.39 35.56 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -832,7 +808,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 50V 510Ω 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 510Ω ±1% 62.5mW 0402"
 			(at 72.39 35.56 0)
 			(effects
 				(font
@@ -841,7 +817,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 72.39 35.56 0)
 			(effects
 				(font
@@ -850,7 +826,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0402WGF5100TCE"
+		(property "MPN" "0402WGF5100TCE"
 			(at 72.39 35.56 0)
 			(effects
 				(font
@@ -920,7 +896,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5205021.pdf"
 			(at 220.98 99.06 0)
 			(effects
 				(font
@@ -931,6 +907,24 @@
 		)
 		(property "Description" "Trim-potentiometer"
 			(at 220.98 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "BOCHEN"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RM065-103(10K)"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -966,7 +960,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 63.5 35.56 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -1008,7 +1002,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 470Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 470Ω ±1% 62.5mW 0402"
 			(at 63.5 35.56 0)
 			(effects
 				(font
@@ -1017,7 +1011,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 63.5 35.56 0)
 			(effects
 				(font
@@ -1026,7 +1020,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0402WGF4700TCE"
+		(property "MPN" "0402WGF4700TCE"
 			(at 63.5 35.56 0)
 			(effects
 				(font
@@ -1102,7 +1096,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 5.1Ω Thick Film Resistor ±1% ±200ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 5.1kΩ ±1% 125mW 0805"
 			(at 172.72 46.99 0)
 			(effects
 				(font
@@ -1111,7 +1105,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C17724"
+		(property "LCSC" "C27834"
 			(at 172.72 46.99 90)
 			(effects
 				(font
@@ -1120,7 +1114,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F510KT5E"
+		(property "MPN" "0805W8F5101T5E"
 			(at 172.72 46.99 90)
 			(effects
 				(font
@@ -1148,6 +1142,100 @@
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/8dca950f-132e-4e19-a15e-941f37d6419c"
 					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 190.5 72.39 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1f9ecf6d-580e-4ad8-9bd2-b95060e3f23c")
+		(property "Reference" "R65"
+			(at 193.04 72.39 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5.1k"
+			(at 188.214 72.39 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 188.722 72.39 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C4382.pdf"
+			(at 190.5 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "RES 5.1kΩ ±1% 125mW 0805"
+			(at 190.5 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C27834"
+			(at 190.5 72.39 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F5101T5E"
+			(at 190.5 72.39 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Observations" ""
+			(at 190.5 72.39 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9e063c45-9d80-4bfc-8d73-d9fdd3bcbd14")
+		)
+		(pin "2"
+			(uuid "dc2c3360-c937-4120-b445-f6031ec5b392")
+		)
+		(instances
+			(project "Combined_Common_Components_Pack"
+				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/8dca950f-132e-4e19-a15e-941f37d6419c"
+					(reference "R65")
 					(unit 1)
 				)
 			)
@@ -1196,8 +1284,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 20kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 5.6kΩ ±1% 125mW 0805"
 			(at 181.61 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1214,7 +1311,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F5601T5E"
+		(property "MPN" "0805W8F5601T5E"
 			(at 181.61 46.99 90)
 			(effects
 				(font
@@ -1290,8 +1387,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 3.9kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 3.9kΩ ±1% 125mW 0805"
 			(at 154.94 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1308,7 +1414,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F3901T5E"
+		(property "MPN" "0805W8F3901T5E"
 			(at 154.94 46.99 90)
 			(effects
 				(font
@@ -1384,7 +1490,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 0Ω 125mW 150V Thick Film Resistor ±1% ±800ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 0Ω ±1% 125mW 0805"
 			(at 101.6 34.29 0)
 			(effects
 				(font
@@ -1402,7 +1508,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F0000T5E"
+		(property "MPN" "0805W8F0000T5E"
 			(at 101.6 34.29 90)
 			(effects
 				(font
@@ -1436,7 +1542,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 72.39 58.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -1478,7 +1584,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 33kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 33kΩ ±1% 62.5mW 0402"
 			(at 72.39 58.42 0)
 			(effects
 				(font
@@ -1487,7 +1593,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 72.39 58.42 0)
 			(effects
 				(font
@@ -1496,7 +1602,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0402WGF3302TCE"
+		(property "MPN" "0402WGF3302TCE"
 			(at 72.39 58.42 0)
 			(effects
 				(font
@@ -1530,7 +1636,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 45.72 46.99 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -1572,7 +1678,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "125mW Thick Film Resistors 150V ±100ppm/℃ ±1% 1MΩ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 2kΩ ±1% 62.5mW 0402"
 			(at 45.72 46.99 0)
 			(effects
 				(font
@@ -1581,7 +1687,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 45.72 46.99 0)
 			(effects
 				(font
@@ -1590,7 +1696,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0402WGF2001TCE"
+		(property "MPN" "0402WGF2001TCE"
 			(at 45.72 46.99 0)
 			(effects
 				(font
@@ -1640,7 +1746,7 @@
 				)
 			)
 		)
-		(property "Value" "200mR 250mW"
+		(property "Value" "220mR 250mW"
 			(at 210.566 44.704 90)
 			(effects
 				(font
@@ -1666,7 +1772,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "220mΩ ±5% 250mW 1206 Thick Film Resistor"
+		(property "Description" "RES 0.22Ω ±5% 250mW 1206"
 			(at 213.36 43.18 0)
 			(effects
 				(font
@@ -1684,7 +1790,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "1206W4J022KT5E"
+		(property "MPN" "1206W4J022KT5E"
 			(at 213.36 43.18 90)
 			(effects
 				(font
@@ -1760,7 +1866,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 33kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 33kΩ ±1% 125mW 0805"
 			(at 146.05 58.42 0)
 			(effects
 				(font
@@ -1778,7 +1884,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F3302T5E"
+		(property "MPN" "0805W8F3302T5E"
 			(at 146.05 58.42 90)
 			(effects
 				(font
@@ -1854,7 +1960,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 1MΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 1MΩ ±1% 125mW 0805"
 			(at 137.16 71.12 0)
 			(effects
 				(font
@@ -1872,7 +1978,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F1004T5E"
+		(property "MPN" "0805W8F1004T5E"
 			(at 137.16 71.12 90)
 			(effects
 				(font
@@ -1948,8 +2054,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 4.7kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 4.7kΩ ±1% 125mW 0805"
 			(at 163.83 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1966,7 +2081,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F4701T5E"
+		(property "MPN" "0805W8F4701T5E"
 			(at 163.83 46.99 90)
 			(effects
 				(font
@@ -2000,7 +2115,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 27.94 46.99 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2042,7 +2157,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 1kΩ ±1% 62.5mW 0402"
 			(at 27.94 46.99 0)
 			(effects
 				(font
@@ -2051,7 +2166,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 27.94 46.99 0)
 			(effects
 				(font
@@ -2060,7 +2175,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0402WGF1001TCE"
+		(property "MPN" "0402WGF1001TCE"
 			(at 27.94 46.99 0)
 			(effects
 				(font
@@ -2136,7 +2251,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 300Ω Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 300Ω ±1% 125mW 0805"
 			(at 163.83 34.29 0)
 			(effects
 				(font
@@ -2154,7 +2269,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F3000T5E"
+		(property "MPN" "0805W8F3000T5E"
 			(at 163.83 34.29 90)
 			(effects
 				(font
@@ -2188,7 +2303,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 45.72 58.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2230,7 +2345,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 15kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 15kΩ ±1% 62.5mW 0402"
 			(at 45.72 58.42 0)
 			(effects
 				(font
@@ -2239,7 +2354,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 45.72 58.42 0)
 			(effects
 				(font
@@ -2248,7 +2363,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0402WGF1502TCE"
+		(property "MPN" "0402WGF1502TCE"
 			(at 45.72 58.42 0)
 			(effects
 				(font
@@ -2324,8 +2439,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 47kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 47kΩ ±1% 125mW 0805"
 			(at 163.83 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2342,7 +2466,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F4702T5E"
+		(property "MPN" "0805W8F4702T5E"
 			(at 163.83 58.42 90)
 			(effects
 				(font
@@ -2418,7 +2542,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 6.8kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 6.8kΩ ±1% 125mW 0805"
 			(at 190.5 46.99 0)
 			(effects
 				(font
@@ -2436,7 +2560,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F6801T5E"
+		(property "MPN" "0805W8F6801T5E"
 			(at 190.5 46.99 90)
 			(effects
 				(font
@@ -2512,8 +2636,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 2.7kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 2.7kΩ ±1% 125mW 0805"
 			(at 137.16 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2530,7 +2663,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F2701T5E"
+		(property "MPN" "0805W8F2701T5E"
 			(at 137.16 46.99 90)
 			(effects
 				(font
@@ -2564,7 +2697,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 27.94 71.12 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2606,7 +2739,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 100kΩ ±1% 62.5mW 0402"
 			(at 27.94 71.12 0)
 			(effects
 				(font
@@ -2615,7 +2748,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 27.94 71.12 0)
 			(effects
 				(font
@@ -2624,7 +2757,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0402WGF1003TCE"
+		(property "MPN" "0402WGF1003TCE"
 			(at 27.94 71.12 0)
 			(effects
 				(font
@@ -2700,7 +2833,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 560Ω Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 560Ω ±1% 125mW 0805"
 			(at 181.61 34.29 0)
 			(effects
 				(font
@@ -2718,7 +2851,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F5600T5E"
+		(property "MPN" "0805W8F5600T5E"
 			(at 181.61 34.29 90)
 			(effects
 				(font
@@ -2752,7 +2885,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 27.94 58.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2794,7 +2927,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 10kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 10kΩ ±1% 62.5mW 0402"
 			(at 27.94 58.42 0)
 			(effects
 				(font
@@ -2803,7 +2936,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 27.94 58.42 0)
 			(effects
 				(font
@@ -2812,7 +2945,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0402WGF1002TCE"
+		(property "MPN" "0402WGF1002TCE"
 			(at 27.94 58.42 0)
 			(effects
 				(font
@@ -2888,8 +3021,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 10kΩ 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 10kΩ ±1% 125mW 0805"
 			(at 101.6 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2906,7 +3048,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F1002T5E"
+		(property "MPN" "0805W8F1002T5E"
 			(at 101.6 58.42 90)
 			(effects
 				(font
@@ -2940,7 +3082,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 63.5 58.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2982,7 +3124,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 22kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 22kΩ ±1% 62.5mW 0402"
 			(at 63.5 58.42 0)
 			(effects
 				(font
@@ -2991,7 +3133,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 63.5 58.42 0)
 			(effects
 				(font
@@ -3000,7 +3142,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0402WGF2202TCE"
+		(property "MPN" "0402WGF2202TCE"
 			(at 63.5 58.42 0)
 			(effects
 				(font
@@ -3076,8 +3218,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 20kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 20kΩ ±1% 125mW 0805"
 			(at 128.27 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3094,7 +3245,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F2002T5E"
+		(property "MPN" "0805W8F2002T5E"
 			(at 128.27 58.42 90)
 			(effects
 				(font
@@ -3170,7 +3321,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 22kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 22kΩ ±1% 125mW 0805"
 			(at 137.16 58.42 0)
 			(effects
 				(font
@@ -3188,7 +3339,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F2202T5E"
+		(property "MPN" "0805W8F2202T5E"
 			(at 137.16 58.42 90)
 			(effects
 				(font
@@ -3264,7 +3415,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 15kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 15kΩ ±1% 125mW 0805"
 			(at 119.38 58.42 0)
 			(effects
 				(font
@@ -3282,7 +3433,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F1502T5E"
+		(property "MPN" "0805W8F1502T5E"
 			(at 119.38 58.42 90)
 			(effects
 				(font
@@ -3358,7 +3509,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1.5kΩ 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 1.5kΩ ±1% 125mW 0805"
 			(at 119.38 46.99 0)
 			(effects
 				(font
@@ -3376,7 +3527,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" " 0805W8F1501T5E"
+		(property "MPN" " 0805W8F1501T5E"
 			(at 119.38 46.99 90)
 			(effects
 				(font
@@ -3452,7 +3603,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 1.2kΩ 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 1.2kΩ ±1% 125mW 0805"
 			(at 110.49 46.99 0)
 			(effects
 				(font
@@ -3470,7 +3621,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F1201T5E"
+		(property "MPN" "0805W8F1201T5E"
 			(at 110.49 46.99 90)
 			(effects
 				(font
@@ -3504,7 +3655,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 241.3 43.18 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3555,7 +3706,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "FOJAN"
+		(property "Manufacturer" "FOJAN"
 			(at 241.3 43.18 0)
 			(effects
 				(font
@@ -3564,7 +3715,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "FRC2010F6R80TS"
+		(property "MPN" "FRC2010F6R80TS"
 			(at 241.3 43.18 0)
 			(effects
 				(font
@@ -3649,7 +3800,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 220kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 220kΩ ±1% 125mW 0805"
 			(at 128.27 71.12 0)
 			(effects
 				(font
@@ -3667,7 +3818,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F2203T5E"
+		(property "MPN" "0805W8F2203T5E"
 			(at 128.27 71.12 90)
 			(effects
 				(font
@@ -3743,7 +3894,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 120Ω 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 120Ω ±1% 125mW 0805"
 			(at 128.27 34.29 0)
 			(effects
 				(font
@@ -3761,7 +3912,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F1200T5E"
+		(property "MPN" "0805W8F1200T5E"
 			(at 128.27 34.29 90)
 			(effects
 				(font
@@ -3837,7 +3988,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 150Ω Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 150Ω ±1% 125mW 0805"
 			(at 137.16 34.29 0)
 			(effects
 				(font
@@ -3855,7 +4006,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F1500T5E"
+		(property "MPN" "0805W8F1500T5E"
 			(at 137.16 34.29 90)
 			(effects
 				(font
@@ -3931,8 +4082,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 1kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 1kΩ ±1% 125mW 0805"
 			(at 101.6 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3949,7 +4109,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F1001T5E"
+		(property "MPN" "0805W8F1001T5E"
 			(at 101.6 46.99 90)
 			(effects
 				(font
@@ -4025,7 +4185,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 12kΩ 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 12kΩ ±1% 125mW 0805"
 			(at 110.49 58.42 0)
 			(effects
 				(font
@@ -4043,7 +4203,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F1202T5E"
+		(property "MPN" "0805W8F1202T5E"
 			(at 110.49 58.42 90)
 			(effects
 				(font
@@ -4119,7 +4279,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 3.3kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 3.3kΩ ±1% 125mW 0805"
 			(at 146.05 46.99 0)
 			(effects
 				(font
@@ -4137,7 +4297,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F3301T5E"
+		(property "MPN" "0805W8F3301T5E"
 			(at 146.05 46.99 90)
 			(effects
 				(font
@@ -4171,7 +4331,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 54.61 58.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4213,7 +4373,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 20kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 20kΩ ±1% 62.5mW 0402"
 			(at 54.61 58.42 0)
 			(effects
 				(font
@@ -4222,7 +4382,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 54.61 58.42 0)
 			(effects
 				(font
@@ -4231,7 +4391,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0402WGF2002TCE"
+		(property "MPN" "0402WGF2002TCE"
 			(at 54.61 58.42 0)
 			(effects
 				(font
@@ -4265,7 +4425,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 36.83 58.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4307,7 +4467,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 12kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 12kΩ ±1% 62.5mW 0402"
 			(at 36.83 58.42 0)
 			(effects
 				(font
@@ -4316,7 +4476,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 36.83 58.42 0)
 			(effects
 				(font
@@ -4325,7 +4485,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0402WGF1202TCE"
+		(property "MPN" "0402WGF1202TCE"
 			(at 36.83 58.42 0)
 			(effects
 				(font
@@ -4401,8 +4561,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 2.2kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 2.2kΩ ±1% 125mW 0805"
 			(at 128.27 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4419,7 +4588,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F2201T5E"
+		(property "MPN" "0805W8F2201T5E"
 			(at 128.27 46.99 90)
 			(effects
 				(font
@@ -4495,7 +4664,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 8.2kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 8.2kΩ ±1% 125mW 0805"
 			(at 199.39 46.99 0)
 			(effects
 				(font
@@ -4513,7 +4682,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F8201T5E"
+		(property "MPN" "0805W8F8201T5E"
 			(at 199.39 46.99 90)
 			(effects
 				(font
@@ -4607,7 +4776,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "RLH12FTCR220"
+		(property "MPN" "RLH12FTCR220"
 			(at 223.52 43.18 90)
 			(effects
 				(font
@@ -4641,7 +4810,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 55.88 71.12 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4683,7 +4852,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 200kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 200kΩ ±1% 62.5mW 0402"
 			(at 55.88 71.12 0)
 			(effects
 				(font
@@ -4692,7 +4861,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 55.88 71.12 0)
 			(effects
 				(font
@@ -4701,7 +4870,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0402WGF2003TCE"
+		(property "MPN" "0402WGF2003TCE"
 			(at 55.88 71.12 0)
 			(effects
 				(font
@@ -4777,7 +4946,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100kΩ 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 100kΩ ±1% 125mW 0805"
 			(at 101.6 71.12 0)
 			(effects
 				(font
@@ -4795,7 +4964,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F1003T5E"
+		(property "MPN" "0805W8F1003T5E"
 			(at 101.6 71.12 90)
 			(effects
 				(font
@@ -4871,7 +5040,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 125mW 150V 150kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 150kΩ ±1% 125mW 0805"
 			(at 119.38 71.12 0)
 			(effects
 				(font
@@ -4889,7 +5058,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F1503T5E"
+		(property "MPN" "0805W8F1503T5E"
 			(at 119.38 71.12 90)
 			(effects
 				(font
@@ -4923,7 +5092,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 36.83 46.99 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4965,7 +5134,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 1.5kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 1.5kΩ ±1% 62.5mW 0402"
 			(at 36.83 46.99 0)
 			(effects
 				(font
@@ -4974,7 +5143,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 36.83 46.99 0)
 			(effects
 				(font
@@ -4983,7 +5152,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0402WGF1501TCE"
+		(property "MPN" "0402WGF1501TCE"
 			(at 36.83 46.99 0)
 			(effects
 				(font
@@ -5017,7 +5186,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 81.28 58.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5059,7 +5228,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 47kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 47kΩ ±1% 62.5mW 0402"
 			(at 81.28 58.42 0)
 			(effects
 				(font
@@ -5068,7 +5237,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 81.28 58.42 0)
 			(effects
 				(font
@@ -5077,7 +5246,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0402WGF4702TCE"
+		(property "MPN" "0402WGF4702TCE"
 			(at 81.28 58.42 0)
 			(effects
 				(font
@@ -5153,7 +5322,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 10Ω 125mW 150V Thick Film Resistor ±1% ±200ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 10Ω ±1% 125mW 0805"
 			(at 110.49 34.29 0)
 			(effects
 				(font
@@ -5171,7 +5340,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F100JT5E"
+		(property "MPN" "0805W8F100JT5E"
 			(at 110.49 34.29 90)
 			(effects
 				(font
@@ -5205,7 +5374,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 27.94 35.56 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5247,7 +5416,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 100Ω ±1% 62.5mW 0402"
 			(at 27.94 35.56 0)
 			(effects
 				(font
@@ -5256,7 +5425,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 27.94 35.56 0)
 			(effects
 				(font
@@ -5265,7 +5434,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0402WGF1000TCE"
+		(property "MPN" "0402WGF1000TCE"
 			(at 27.94 35.56 0)
 			(effects
 				(font
@@ -5341,7 +5510,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100Ω 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 100Ω ±1% 125mW 0805"
 			(at 119.38 34.29 0)
 			(effects
 				(font
@@ -5359,7 +5528,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0805W8F1000T5E"
+		(property "MPN" "0805W8F1000T5E"
 			(at 119.38 34.29 90)
 			(effects
 				(font
@@ -5393,7 +5562,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 45.72 35.56 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5435,7 +5604,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 220Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "RES 220Ω ±1% 62.5mW 0402"
 			(at 45.72 35.56 0)
 			(effects
 				(font
@@ -5444,7 +5613,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 45.72 35.56 0)
 			(effects
 				(font
@@ -5453,7 +5622,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "0402WGF2200TCE"
+		(property "MPN" "0402WGF2200TCE"
 			(at 45.72 35.56 0)
 			(effects
 				(font

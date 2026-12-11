@@ -55,7 +55,7 @@
 					)
 				)
 			)
-			(property "Part Number" ""
+			(property "MPN" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -71,7 +71,8 @@
 					)
 				)
 			)
-			(property "CPN" ""
+
+			(property "Manufacturer" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -79,22 +80,7 @@
 					)
 				)
 			)
-			(property "Manufacturer " ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mfr. Part Number" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
+
 			(property "Supplier" ""
 				(at 0 0 0)
 				(effects
@@ -103,7 +89,7 @@
 					)
 				)
 			)
-			(property "Sup. Part Number" ""
+			(property "Supplier Part" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -111,14 +97,7 @@
 					)
 				)
 			)
-			(property "Package" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
+
 			(property "ki_keywords" "R res resistor"
 				(at 0 0 0)
 				(effects
@@ -189,9 +168,133 @@
 				)
 			)
 		)
-	)
+			(symbol "Device:R"
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(property "Reference" "R"
+					(at 2.032 0 90)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "R"
+					(at 0 0 90)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at -1.778 0 90)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(property "Datasheet" "~"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(property "Description" "Resistor"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(property "ki_keywords" "R res resistor"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(property "ki_fp_filters" "R_*"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(symbol "R_0_1"
+					(rectangle
+						(start -1.016 -2.54)
+						(end 1.016 2.54)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "R_1_1"
+					(pin passive line
+						(at 0 3.81 270)
+						(length 1.27)
+						(name "~"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 0 -3.81 90)
+						(length 1.27)
+						(name "~"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 55.88 64.77 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -242,7 +345,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "CR0805-JW-121ELF"
+		(property "MPN" "CR0805-JW-121ELF"
 			(at 55.88 64.77 0)
 			(effects
 				(font
@@ -260,7 +363,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "BOURNS"
+		(property "Manufacturer" "BOURNS"
 			(at 55.88 64.77 0)
 			(effects
 				(font
@@ -269,15 +372,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "ESR10EZPJ121"
-			(at 55.88 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
+
 		(property "Supplier" "MOUSER"
 			(at 55.88 64.77 0)
 			(effects
@@ -287,7 +382,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sup. Part Number" "652-CR0805JW-121ELF"
+		(property "Supplier Part" "652-CR0805JW-121ELF"
 			(at 55.88 64.77 0)
 			(effects
 				(font
@@ -296,15 +391,7 @@
 				(hide yes)
 			)
 		)
-		(property "Package" "CR0805"
-			(at 55.88 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
+
 		(property "LCSC" "C114758"
 			(at 55.88 64.77 0)
 			(effects
@@ -330,7 +417,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 52.07 55.88 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -381,7 +468,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "CRCW0805390RFKEA"
+		(property "MPN" "CRCW0805390RFKEA"
 			(at 52.07 55.88 0)
 			(effects
 				(font
@@ -399,7 +486,8 @@
 				(hide yes)
 			)
 		)
-		(property "CPN" ""
+
+		(property "Manufacturer" ""
 			(at 52.07 55.88 0)
 			(effects
 				(font
@@ -408,24 +496,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " ""
-			(at 52.07 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mfr. Part Number" "RC0805FR-07390RL"
-			(at 52.07 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
+
 		(property "Supplier" ""
 			(at 52.07 55.88 0)
 			(effects
@@ -435,7 +506,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sup. Part Number" ""
+		(property "Supplier Part" ""
 			(at 52.07 55.88 0)
 			(effects
 				(font
@@ -444,15 +515,7 @@
 				(hide yes)
 			)
 		)
-		(property "Package" ""
-			(at 52.07 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
+
 		(property "LCSC" "C25109"
 			(at 52.07 55.88 0)
 			(effects
@@ -462,15 +525,7 @@
 				(hide yes)
 			)
 		)
-		(property "Código de Compra" ""
-			(at 52.07 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
+
 		(pin "1"
 			(uuid "9e191724-e05f-4eda-a154-411ce3667f98")
 		)
@@ -487,7 +542,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 71.12 71.12 270)
 		(unit 1)
 		(exclude_from_sim no)
@@ -538,7 +593,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "CRCW08056K8FKEA"
+		(property "MPN" "CRCW08056K8FKEA"
 			(at 71.12 71.12 0)
 			(effects
 				(font
@@ -556,7 +611,8 @@
 				(hide yes)
 			)
 		)
-		(property "CPN" ""
+
+		(property "Manufacturer" ""
 			(at 71.12 71.12 0)
 			(effects
 				(font
@@ -565,24 +621,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " ""
-			(at 71.12 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mfr. Part Number" "RT0805BRD076K8L"
-			(at 71.12 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
+
 		(property "Supplier" ""
 			(at 71.12 71.12 0)
 			(effects
@@ -592,7 +631,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sup. Part Number" ""
+		(property "Supplier Part" ""
 			(at 71.12 71.12 0)
 			(effects
 				(font
@@ -601,15 +640,7 @@
 				(hide yes)
 			)
 		)
-		(property "Package" ""
-			(at 71.12 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
+
 		(property "LCSC" "C25917"
 			(at 71.12 71.12 0)
 			(effects
@@ -619,15 +650,7 @@
 				(hide yes)
 			)
 		)
-		(property "Código de Compra" ""
-			(at 71.12 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
+
 		(pin "1"
 			(uuid "5dfc4a79-c74c-4951-80cc-55602df3bfc0")
 		)
@@ -644,7 +667,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 57.15 49.53 270)
 		(unit 1)
 		(exclude_from_sim no)
@@ -695,7 +718,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "CRCW0805100KFKEA"
+		(property "MPN" "CRCW0805100KFKEA"
 			(at 57.15 49.53 0)
 			(effects
 				(font
@@ -713,7 +736,8 @@
 				(hide yes)
 			)
 		)
-		(property "CPN" ""
+
+		(property "Manufacturer" ""
 			(at 57.15 49.53 0)
 			(effects
 				(font
@@ -722,24 +746,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " ""
-			(at 57.15 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mfr. Part Number" "FRC0805F1003TS"
-			(at 57.15 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
+
 		(property "Supplier" ""
 			(at 57.15 49.53 0)
 			(effects
@@ -749,7 +756,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sup. Part Number" ""
+		(property "Supplier Part" ""
 			(at 57.15 49.53 0)
 			(effects
 				(font
@@ -758,15 +765,7 @@
 				(hide yes)
 			)
 		)
-		(property "Package" ""
-			(at 57.15 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
+
 		(property "LCSC" "C60491"
 			(at 57.15 49.53 0)
 			(effects
@@ -776,15 +775,7 @@
 				(hide yes)
 			)
 		)
-		(property "Código de Compra" ""
-			(at 57.15 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
+
 		(pin "1"
 			(uuid "7b1cd074-de0b-4693-9b4c-c9cd36ed5f5b")
 		)
@@ -801,7 +792,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:R_SMD_0805")
+		(lib_id "Device:R")
 		(at 62.23 55.88 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -852,7 +843,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "CRCW080568KFKEA"
+		(property "MPN" "CRCW080568KFKEA"
 			(at 62.23 55.88 0)
 			(effects
 				(font
@@ -870,7 +861,8 @@
 				(hide yes)
 			)
 		)
-		(property "CPN" ""
+
+		(property "Manufacturer" ""
 			(at 62.23 55.88 0)
 			(effects
 				(font
@@ -879,24 +871,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " ""
-			(at 62.23 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mfr. Part Number" "RC0805FR-0768KL"
-			(at 62.23 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
+
 		(property "Supplier" ""
 			(at 62.23 55.88 0)
 			(effects
@@ -906,7 +881,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sup. Part Number" ""
+		(property "Supplier Part" ""
 			(at 62.23 55.88 0)
 			(effects
 				(font
@@ -915,15 +890,7 @@
 				(hide yes)
 			)
 		)
-		(property "Package" ""
-			(at 62.23 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
+
 		(property "LCSC" "C36871"
 			(at 62.23 55.88 0)
 			(effects
@@ -933,15 +900,7 @@
 				(hide yes)
 			)
 		)
-		(property "Código de Compra" ""
-			(at 62.23 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
+
 		(pin "1"
 			(uuid "ad62eaff-2734-448a-9ca8-56fb910cc5de")
 		)

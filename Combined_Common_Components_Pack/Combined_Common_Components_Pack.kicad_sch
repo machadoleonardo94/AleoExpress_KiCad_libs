@@ -55,7 +55,7 @@
 					)
 				)
 			)
-			(property "Part Number" ""
+			(property "MPN" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -71,23 +71,7 @@
 					)
 				)
 			)
-			(property "CPN" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer " ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mfr. Part Number" ""
+			(property "Manufacturer" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -103,15 +87,7 @@
 					)
 				)
 			)
-			(property "Sup. Part Number" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Package" ""
+			(property "Supplier Part" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -164,6 +140,113 @@
 					(at -5.08 0 0)
 					(length 3.81)
 					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1734,7 +1817,7 @@
 		(uuid "cbbcd683-4085-4502-a49c-07578c87702e")
 	)
 	(symbol
-		(lib_id "1_Library_GF:TestPoint")
+		(lib_id "Connector:TestPoint")
 		(at 127 129.54 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -1786,7 +1869,7 @@
 				)
 			)
 		)
-		(property "Manufacturer " ""
+		(property "Manufacturer" ""
 			(at 127 129.54 0)
 			(effects
 				(font
@@ -1794,7 +1877,7 @@
 				)
 			)
 		)
-		(property "Mfr. Part Number" ""
+		(property "MPN" ""
 			(at 127 129.54 0)
 			(effects
 				(font
@@ -1859,7 +1942,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C318884.pdf"
 			(at 21.59 124.46 0)
 			(effects
 				(font
@@ -1870,6 +1953,24 @@
 		)
 		(property "Description" "-30℃~+85℃ 1.5mm 1.6N 100,000 Cycles 12V 5.1mm 5.1mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS"
 			(at 26.67 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "XKB Connection"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TS-1187A-B-A-B"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2038,6 +2139,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C96491"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "4b55ecbf-2ee9-423d-ae9c-e2950c9b3a39")
 		)
@@ -2054,7 +2164,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:TestPoint")
+		(lib_id "Connector:TestPoint")
 		(at 119.38 129.54 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2106,7 +2216,7 @@
 				)
 			)
 		)
-		(property "Manufacturer " ""
+		(property "Manufacturer" ""
 			(at 119.38 129.54 0)
 			(effects
 				(font
@@ -2114,7 +2224,7 @@
 				)
 			)
 		)
-		(property "Mfr. Part Number" ""
+		(property "MPN" ""
 			(at 119.38 129.54 0)
 			(effects
 				(font
@@ -2178,7 +2288,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C22446878.pdf"
 			(at 82.55 127 0)
 			(effects
 				(font
@@ -2189,6 +2299,24 @@
 		)
 		(property "Description" "Polymeric PTC Resettable Fuse 48V 200mA Surface Mount 1206"
 			(at 82.55 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "LUTE"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "1206L020/48NR"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2253,7 +2381,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:Fuseholder_Blade_Mini"
+		(property "Footprint" "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
 			(at 68.58 149.098 90)
 			(effects
 				(font
@@ -2262,7 +2390,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C19727304.pdf"
 			(at 68.58 147.32 0)
 			(effects
 				(font
@@ -2339,7 +2467,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C516070.pdf"
 			(at 68.58 127 0)
 			(effects
 				(font
@@ -2350,6 +2478,24 @@
 		)
 		(property "Description" "Polymeric PTC Resettable Fuse 30V 200mA Surface Mount 0805"
 			(at 68.58 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "LUTE"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "1206L020/48NR"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2390,7 +2536,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Library_GF:TestPoint")
+		(lib_id "Connector:TestPoint")
 		(at 109.22 129.54 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2442,7 +2588,7 @@
 				)
 			)
 		)
-		(property "Manufacturer " ""
+		(property "Manufacturer" ""
 			(at 109.22 129.54 0)
 			(effects
 				(font
@@ -2450,7 +2596,7 @@
 				)
 			)
 		)
-		(property "Mfr. Part Number" ""
+		(property "MPN" ""
 			(at 109.22 129.54 0)
 			(effects
 				(font
@@ -2754,7 +2900,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C720477.pdf"
 			(at 33.02 124.46 0)
 			(effects
 				(font
@@ -2951,7 +3097,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "Xucheng Elec"
+		(property "Manufacturer" "Xucheng Elec"
 			(at 68.58 138.43 0)
 			(effects
 				(font
@@ -2960,7 +3106,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "5x20 BLX-A  XC-7"
+		(property "MPN" "5x20 BLX-A  XC-7"
 			(at 68.58 138.43 0)
 			(effects
 				(font

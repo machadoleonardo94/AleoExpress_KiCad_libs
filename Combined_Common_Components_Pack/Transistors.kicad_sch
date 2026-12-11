@@ -365,15 +365,6 @@
 					(hide yes)
 				)
 			)
-			(property "Sim.Type" "VDMOS"
-				(at 0 -19.05 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
 			(property "Sim.Pins" "1=D 2=G 3=S"
 				(at 0 -15.24 0)
 				(effects
@@ -1677,7 +1668,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "TWGMC"
+		(property "Manufacturer" "TWGMC"
 			(at 34.29 31.75 0)
 			(effects
 				(font
@@ -1686,7 +1677,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "BC807-40"
+		(property "MPN" "BC807-40"
 			(at 34.29 31.75 0)
 			(effects
 				(font
@@ -1867,8 +1858,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C8545"
-			(at 50.8 66.04 0)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1876,7 +1867,16 @@
 				(hide yes)
 			)
 		)
-		(property "ASSEMBLY" ""
+		(property "MPN" "2N7002,215"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C8545"
 			(at 50.8 66.04 0)
 			(effects
 				(font
@@ -2148,8 +2148,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C65189"
-			(at 50.8 49.53 0)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2157,7 +2157,16 @@
 				(hide yes)
 			)
 		)
-		(property "ASSEMBLY" ""
+		(property "MPN" "2N7002,215"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C65189"
 			(at 50.8 49.53 0)
 			(effects
 				(font
@@ -2249,7 +2258,16 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer " "Nexperia"
+		(property "LCSC" "C52801"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
 			(at 34.29 49.53 0)
 			(effects
 				(font
@@ -2258,7 +2276,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr. Part Number" "BC817-40,215"
+		(property "MPN" "BC817-40,215"
 			(at 34.29 49.53 0)
 			(effects
 				(font
