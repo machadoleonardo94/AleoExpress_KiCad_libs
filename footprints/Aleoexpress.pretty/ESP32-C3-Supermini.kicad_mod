@@ -503,7 +503,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "C:/GitHub/AleoExpress_KiCad_libs/Step files/ESP32-C3 supermini v5.step"
+	(model "${ALEOEXPRESS_3D}/ESP32-C3 supermini v5.step"
 		(offset
 			(xyz -12 -16.2 -2)
 		)

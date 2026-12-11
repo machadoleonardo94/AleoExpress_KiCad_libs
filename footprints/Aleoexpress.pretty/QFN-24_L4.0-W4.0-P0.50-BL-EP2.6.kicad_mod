@@ -377,7 +377,7 @@
 		(uuid "a68c5c6b-0215-4630-bd46-a0b36d485a80")
 	)
 	(embedded_fonts no)
-	(model "C:/Github/EquiC0r3X/PCBs Desenvolvimento/Ethernet_PRO/Hardware/Ethernet_PRO/libs/easyeda/easyeda.3dshapes/QFN-24_L4.0-W4.0-H0.9-P0.50.wrl"
+	(model "${ALEOEXPRESS_3D}/QFN-24_L4.0-W4.0-H0.9-P0.50.wrl"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -284,7 +284,7 @@
 		(uuid "7a2e3ec4-46e9-4958-8fb5-52c45eb3688c")
 	)
 	(embedded_fonts no)
-	(model "C:/Github/AleoExpress_KiCad_libs/Step files/CONN-SMD_4P-P1.25_HCZZ0015-4.step"
+	(model "${ALEOEXPRESS_3D}/CONN-SMD_4P-P1.25_HCZZ0015-4.step"
 		(offset
 			(xyz 0 -0.5 4.65)
 		)

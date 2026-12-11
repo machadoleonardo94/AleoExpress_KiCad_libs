@@ -263,7 +263,7 @@
 		(uuid "aad82cb6-00fd-44e2-aaf4-6c58fb658146")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/macha/OneDrive/Documentos/Medisom/MIC_V2/libs/easyeda/easyeda.3dshapes/CONN-SMD_7P-P0.80_HCTL_HC-0.8-7PLT.wrl"
+	(model "${ALEOEXPRESS_3D}/CONN-SMD_7P-P0.80_HCTL_HC-0.8-7PLT.wrl"
 		(offset
 			(xyz 0 0 0)
 		)

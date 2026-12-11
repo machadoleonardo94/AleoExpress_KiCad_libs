@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Aleoexpress")(type "KiCad")(uri "${KIPRJMOD}/../footprints/Aleoexpress.pretty")(options "")(descr "AleoExpress in-house footprints"))
+)

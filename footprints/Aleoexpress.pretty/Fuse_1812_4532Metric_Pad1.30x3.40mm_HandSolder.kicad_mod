@@ -120,7 +120,7 @@
 		(uuid "240fbbdf-6653-4a34-94f6-32ae1c56afe9")
 	)
 	(embedded_fonts no)
-	(model "C:/Github/AleoExpress_KiCad_libs/Step files/F1812_L4.5-W3.2-H1.0.step"
+	(model "${ALEOEXPRESS_3D}/F1812_L4.5-W3.2-H1.0.step"
 		(offset
 			(xyz 0 0 0)
 		)

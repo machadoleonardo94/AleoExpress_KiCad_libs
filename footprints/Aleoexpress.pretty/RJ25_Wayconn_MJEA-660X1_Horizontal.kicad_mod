@@ -348,7 +348,7 @@
 		(uuid "ff0e909d-24ff-4932-9d45-318745e988dd")
 	)
 	(embedded_fonts no)
-	(model "C:/Github/AleoExpress_KiCad_libs/Step files/RJ11-TH_PCB-6P6C-90.step"
+	(model "${ALEOEXPRESS_3D}/RJ11-TH_PCB-6P6C-90.step"
 		(offset
 			(xyz -2.54 -3.35 0)
 		)

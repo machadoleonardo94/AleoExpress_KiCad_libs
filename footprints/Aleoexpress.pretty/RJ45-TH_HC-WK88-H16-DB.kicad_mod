@@ -335,7 +335,7 @@
 		(uuid "fdf97e2a-adf0-4af7-a3f9-833f26e1e375")
 	)
 	(embedded_fonts no)
-	(model "C:/Github/EquiC0r3X/PCBs Desenvolvimento/Ethernet_PRO/Hardware/Ethernet_PRO/libs/easyeda/easyeda.3dshapes/RJ45-TH_HC-WK88-H16-DB.wrl"
+	(model "${ALEOEXPRESS_3D}/RJ45-TH_HC-WK88-H16-DB.wrl"
 		(offset
 			(xyz 0 0 0)
 		)

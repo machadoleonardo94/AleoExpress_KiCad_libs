@@ -329,7 +329,8 @@
 		(uuid "0921e3b7-4768-4e42-8986-d66916c96c84")
 	)
 	(embedded_fonts no)
-	(model "C:/Github/Echoes of Termina/Hardware/Marajoara_V3/libs/easyeda/easyeda.3dshapes/TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5.wrl"
+	
+	(model "${ALEOEXPRESS_3D}/TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5.step"
 		(offset
 			(xyz 0 0 0)
 		)

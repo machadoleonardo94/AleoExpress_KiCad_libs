@@ -191,7 +191,8 @@
 		(uuid "e1debc65-e4a0-4ab7-8676-67f78390f061")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/libs/easyeda/easyeda.3dshapes/DFN-4_L1.5-W1.5-SHT41-AD1B-R2.step"
+	
+	(model "${ALEOEXPRESS_3D}/DFN-4_L1.5-W1.5-SHT41-AD1B-R2.step"
 		(offset
 			(xyz 0 0 0)
 		)

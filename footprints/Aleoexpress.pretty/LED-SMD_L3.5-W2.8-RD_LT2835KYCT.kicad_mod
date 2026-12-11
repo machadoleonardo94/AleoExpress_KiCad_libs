@@ -319,4 +319,9 @@
 		(uuid "809a2325-5481-41a6-be5c-284b9a642bee")
 	)
 	(embedded_fonts no)
+	(model "${ALEOEXPRESS_3D}/LED-SMD_L3.5-W2.8-H0.8-RD_LT2835KYCT.step"
+		(offset (xyz 0.000 0.000 0.000))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

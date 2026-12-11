@@ -337,7 +337,7 @@
 			(uuid "728467fb-57f5-432a-80a1-47630ed4df08")
 		)
 	(embedded_fonts no)
-	(model "${KICAD8_3DMODEL_DIR}/LED_SMD.3dshapes/LED_Kingbright_AAA3528ESGCT.wrl"
+	(model "${ALEOEXPRESS_3D}/LED-SMD_4P-L3.2-W2.7_XL-3227SURUGC.step"
 			(offset
 				(xyz 0 0 0)
 			)

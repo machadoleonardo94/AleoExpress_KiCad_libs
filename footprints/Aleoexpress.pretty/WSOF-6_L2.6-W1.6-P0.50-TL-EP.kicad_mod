@@ -209,7 +209,7 @@
 		(uuid "11941b2a-53db-4c77-b9a6-21cbd5a5effa")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/macha/OneDrive/Documentos/Medisom/MIC_V2/libs/easyeda/easyeda.3dshapes/WSOF-6_L1.6-W2.6-H0.8-P0.50.wrl"
+	(model "${ALEOEXPRESS_3D}/WSOF-6_L1.6-W2.6-H0.8-P0.50.wrl"
 		(offset
 			(xyz 0 0 0)
 		)

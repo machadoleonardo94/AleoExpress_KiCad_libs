@@ -115,7 +115,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "C:/GitHub/AleoExpress_KiCad_libs/Step files/18650.step"
+	(model "${ALEOEXPRESS_3D}/18650.step"
 		(offset
 			(xyz 9 0 9.2)
 		)

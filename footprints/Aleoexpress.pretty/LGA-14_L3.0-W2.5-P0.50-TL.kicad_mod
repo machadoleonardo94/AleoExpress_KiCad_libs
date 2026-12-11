@@ -311,7 +311,7 @@
 		(uuid "051015d1-0f63-4796-a3eb-1d176bd2012b")
 	)
 	(embedded_fonts no)
-	(model "C:/Github/lux-et-tenebris/Hardware/lux_minimus/libs/easyeda/easyeda.3dshapes/LGA-14_L2.5-W3.0-H0.9-P0.50.wrl"
+	(model "${ALEOEXPRESS_3D}/LGA-14_L2.5-W3.0-H0.9-P0.50.wrl"
 		(offset
 			(xyz 0 0 0)
 		)
