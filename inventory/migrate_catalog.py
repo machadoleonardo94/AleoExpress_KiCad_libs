@@ -242,7 +242,7 @@ def validate(text, name):
 
 
 def main(write):
-    sheets = sorted(PACK.glob("*.kicad_sch"))
+    sheets = sorted(PACK.rglob("*.kicad_sch"))
     total = {"inj": 0, "map": 0, "fp": 0, "missing": 0, "legacy": 0}
     for sheet in sheets:
         original = sheet.read_text(encoding="utf-8")

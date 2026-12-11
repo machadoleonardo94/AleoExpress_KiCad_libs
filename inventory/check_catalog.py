@@ -26,7 +26,7 @@ def main():
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
     empty, total = [], 0
-    for f in sorted(PACK.glob("*.kicad_sch")):
+    for f in sorted(PACK.rglob("*.kicad_sch")):
         root = parse_sexpr(f.read_text(encoding="utf-8", errors="replace"))
         n = len([s for s in kids(root, "symbol") if text_of(s, "lib_id")])
         total += n

@@ -12726,15 +12726,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C78741"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 54.61 48.895 0)
 			(effects
@@ -12755,6 +12746,15 @@
 		)
 		(property "Description" "1000V 1A General Purpose Rectifier Diode, MELF"
 			(at 54.61 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C78741"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12990,24 +12990,6 @@
 				(justify right)
 			)
 		)
-		(property "MPN" "0805W8F1001T5E"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C17513"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 62.738 91.44 90)
 			(effects
@@ -13028,6 +13010,24 @@
 		)
 		(property "Description" "RES 1kΩ ±1% 125mW 0805"
 			(at 60.96 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F1001T5E"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17513"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14623,15 +14623,6 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F2202T5E"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 60.452 39.37 90)
 			(effects
@@ -14652,6 +14643,15 @@
 		)
 		(property "Description" "RES 22kΩ ±1% 125mW 0805"
 			(at 62.23 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F2202T5E"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15374,24 +15374,6 @@
 				(justify right)
 			)
 		)
-		(property "MPN" "0805W8F5601T5E"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C4382"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 51.308 96.52 90)
 			(effects
@@ -15412,6 +15394,24 @@
 		)
 		(property "Description" "RES 5.6kΩ ±1% 125mW 0805"
 			(at 49.53 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F5601T5E"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C4382"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15525,15 +15525,6 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F2203T5E"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 30.48 22.352 90)
 			(effects
@@ -15554,6 +15545,15 @@
 		)
 		(property "Description" "RES 220kΩ ±1% 125mW 0805"
 			(at 30.48 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F2203T5E"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15861,24 +15861,6 @@
 				(justify left)
 			)
 		)
-		(property "MPN" "CC0805KRX7R9BB104"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C49678"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 129.2352 90.17 0)
 			(effects
@@ -15899,6 +15881,24 @@
 		)
 		(property "Description" "50V 100nF X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 128.27 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C49678"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15948,24 +15948,6 @@
 				(justify right)
 			)
 		)
-		(property "MPN" "0805W8F1001T5E"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C17513"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 67.818 91.44 90)
 			(effects
@@ -15986,6 +15968,24 @@
 		)
 		(property "Description" "RES 1kΩ ±1% 125mW 0805"
 			(at 66.04 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F1001T5E"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17513"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16394,15 +16394,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C903644"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 104.775 109.22 0)
 			(effects
@@ -16426,6 +16417,15 @@
 		)
 		(property "Description" "6.5A Id, 20V Vds, Dual N-Channel MOSFET, 30mOhm Ron, SO-8"
 			(at 106.68 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C903644"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18269,24 +18269,6 @@
 				(justify right)
 			)
 		)
-		(property "MPN" "0805W8F1001T5E"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C17513"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 98.552 96.52 90)
 			(effects
@@ -18307,6 +18289,24 @@
 		)
 		(property "Description" "RES 1kΩ ±1% 125mW 0805"
 			(at 100.33 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F1001T5E"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17513"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18652,15 +18652,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C78741"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 54.61 59.055 0)
 			(effects
@@ -18681,6 +18672,15 @@
 		)
 		(property "Description" "1000V 1A General Purpose Rectifier Diode, MELF"
 			(at 54.61 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C78741"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19181,24 +19181,6 @@
 				(justify right)
 			)
 		)
-		(property "MPN" "0805W8F5601T5E"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C4382"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 57.658 96.52 90)
 			(effects
@@ -19219,6 +19201,24 @@
 		)
 		(property "Description" "RES 5.6kΩ ±1% 125mW 0805"
 			(at 55.88 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F5601T5E"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C4382"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19686,24 +19686,6 @@
 				(justify right)
 			)
 		)
-		(property "MPN" "0805W8F2201T5E"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C17520"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 90.678 97.79 90)
 			(effects
@@ -19724,6 +19706,24 @@
 		)
 		(property "Description" "RES 2.2kΩ ±1% 125mW 0805"
 			(at 88.9 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F2201T5E"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17520"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19772,15 +19772,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C78741"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 54.61 29.845 0)
 			(effects
@@ -19801,6 +19792,15 @@
 		)
 		(property "Description" "1000V 1A General Purpose Rectifier Diode, MELF"
 			(at 54.61 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C78741"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20123,15 +20123,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C78741"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 54.61 19.685 0)
 			(effects
@@ -20152,6 +20143,15 @@
 		)
 		(property "Description" "1000V 1A General Purpose Rectifier Diode, MELF"
 			(at 54.61 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C78741"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23117,15 +23117,6 @@
 				(justify right)
 			)
 		)
-		(property "LCSC" "C78741"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 71.755 49.53 0)
 			(effects
@@ -23146,6 +23137,15 @@
 		)
 		(property "Description" "1000V 1A General Purpose Rectifier Diode, MELF"
 			(at 67.31 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C78741"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23285,24 +23285,6 @@
 				(justify right)
 			)
 		)
-		(property "MPN" "0805W8F1000T5E"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C17408"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 130.048 76.2 90)
 			(effects
@@ -23323,6 +23305,24 @@
 		)
 		(property "Description" "RES 100Ω ±1% 125mW 0805"
 			(at 128.27 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F1000T5E"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17408"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25008,15 +25008,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C903644"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 121.285 109.22 0)
 			(effects
@@ -25040,6 +25031,15 @@
 		)
 		(property "Description" "6.5A Id, 20V Vds, Dual N-Channel MOSFET, 30mOhm Ron, SO-8"
 			(at 119.38 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C903644"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25105,15 +25105,6 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F2203T5E"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 30.48 32.512 90)
 			(effects
@@ -25134,6 +25125,15 @@
 		)
 		(property "Description" "RES 220kΩ ±1% 125mW 0805"
 			(at 30.48 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F2203T5E"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)

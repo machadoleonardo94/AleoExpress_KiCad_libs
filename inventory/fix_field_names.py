@@ -24,7 +24,7 @@ PROP = re.compile(r'\(property "((?:[^"\\]|\\.)*)"')
 
 
 def main(write):
-    targets = sorted(PACK.glob("*.kicad_sch")) + [SYMLIB]
+    targets = sorted(PACK.rglob("*.kicad_sch")) + [SYMLIB]
     changed_files = 0
     names = Counter()
     for path in targets:

@@ -36,7 +36,7 @@ def main(write):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
     index = defaultdict(list)
-    for path in sorted(PACK.glob("*.kicad_sch")):
+    for path in sorted(PACK.rglob("*.kicad_sch")):
         text = path.read_text(encoding="utf-8")
         end = block_end(text, 0)
         for tag, s, e in direct_children(text, 0, end):
@@ -55,7 +55,7 @@ def main(write):
                                    p.get("Description", ("",))[0], path.stem))
 
     filled = 0
-    for path in sorted(PACK.glob("*.kicad_sch")):
+    for path in sorted(PACK.rglob("*.kicad_sch")):
         text = path.read_text(encoding="utf-8")
         edits = []
         end = block_end(text, 0)

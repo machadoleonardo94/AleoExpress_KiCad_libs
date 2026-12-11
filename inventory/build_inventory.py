@@ -95,7 +95,7 @@ class Part:
 
 def load_pack():
     parts = []
-    for sch in sorted(PACK.glob("*.kicad_sch")):
+    for sch in sorted(PACK.rglob("*.kicad_sch")):
         root = parse_sexpr(sch.read_text(encoding="utf-8", errors="replace"))
         for inst in kids(root, "symbol"):
             lib_id = text_of(inst, "lib_id")
@@ -478,7 +478,7 @@ def write_missing(rows, orphans, missing, cand):
 def write_summary(rows, orphans, parts):
     by = lambda k: Counter(r[k] for r in rows)
     L = ["# Inventory summary", "",
-         f"From {len(list(PACK.glob('*.kicad_sch')))} pack sheets, "
+         f"From {len(list(PACK.rglob('*.kicad_sch')))} pack sheets, "
          f"`symbols/ALeoExpress.kicad_sym` ({len(ALEO_SYMBOLS)} symbols), "
          f"`footprints/Aleoexpress.pretty` ({len(pretty_names(FPLIB))} footprints), "
          f"checked against KiCad **10.0.4** stock libraries.", "",

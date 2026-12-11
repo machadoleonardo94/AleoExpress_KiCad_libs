@@ -144,7 +144,7 @@ def main(write):
 
     decisions = []
     fixes = 0
-    for path in sorted(PACK.glob("*.kicad_sch")):
+    for path in sorted(PACK.rglob("*.kicad_sch")):
         text = path.read_text(encoding="utf-8")
         edits = []
         end = block_end(text, 0)

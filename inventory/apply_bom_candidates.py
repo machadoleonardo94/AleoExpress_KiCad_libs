@@ -48,7 +48,7 @@ def main(write):
 
     filled = defaultdict(int)
     files = 0
-    for path in sorted(PACK.glob("*.kicad_sch")):
+    for path in sorted(PACK.rglob("*.kicad_sch")):
         text = path.read_text(encoding="utf-8")
         edits = []
         root_end = block_end(text, 0)

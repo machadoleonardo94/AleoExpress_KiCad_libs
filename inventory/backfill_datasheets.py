@@ -59,7 +59,7 @@ def walk_edits(text, start = 0):
 def main(write):
     filled = 0
     files = 0
-    for path in sorted(PACK.glob("*.kicad_sch")):
+    for path in sorted(PACK.rglob("*.kicad_sch")):
         text = path.read_text(encoding="utf-8")
         edits = walk_edits(text)
         if not edits:

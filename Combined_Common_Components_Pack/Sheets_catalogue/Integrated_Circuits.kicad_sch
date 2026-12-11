@@ -4190,6 +4190,108 @@
 		)
 	)
 	(symbol
+		(lib_id "Analog_ADC:ADS1115IDGS")
+		(at 69.37 73.66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "00e3fa3b-c4fb-427e-bc4c-d1bf1f338bee")
+		(property "Reference" "U19"
+			(at 40.894 61.976 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ADS1115IRUGR"
+			(at 25.4 60.706 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Aleoexpress:X2QFN-10_L2.0-W1.5-P0.50-BL"
+			(at 39.37 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ads1113.pdf"
+			(at 38.1 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Ultra-Small 16-Bit ADC, I2C, X2QFN-10"
+			(at 39.37 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2651328"
+			(at 39.37 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "76fa68be-b6af-49ae-ad90-bf81107c0547")
+		)
+		(pin "3"
+			(uuid "271c029b-7e84-494c-bb1a-60e851980216")
+		)
+		(pin "1"
+			(uuid "095e2f89-0508-4b15-ad75-1210187b84d4")
+		)
+		(pin "7"
+			(uuid "2badb40d-8a05-4747-b69e-f7c285abce84")
+		)
+		(pin "6"
+			(uuid "19103681-5221-4ef0-9178-1ccf978ab1bd")
+		)
+		(pin "10"
+			(uuid "287f35fa-68ec-4b3b-8d38-2436632285ed")
+		)
+		(pin "5"
+			(uuid "969a9ec7-6ec5-47e2-877b-e8114838de5a")
+		)
+		(pin "9"
+			(uuid "bb89b928-30ce-4bbd-b858-dd68a502299d")
+		)
+		(pin "8"
+			(uuid "c9471ead-631a-44c5-8077-6f89f3591640")
+		)
+		(pin "4"
+			(uuid "3aed14ea-3039-4933-8463-47e0b6ce631e")
+		)
+		(instances
+			(project "Combined_Common_Components_Pack"
+				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/64993365-c2f4-4ade-9dbf-31217403fd86"
+					(reference "U19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Timer:NE555D")
 		(at 39.37 116.84 0)
 		(unit 1)
@@ -4376,15 +4478,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C5296727"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 92.71 35.56 0)
 			(effects
@@ -4405,6 +4498,15 @@
 		)
 		(property "Description" "Dual Operational Amplifiers"
 			(at 92.71 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C5296727"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6508,15 +6610,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C5296727"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 77.47 40.64 0)
 			(effects
@@ -6537,6 +6630,15 @@
 		)
 		(property "Description" "Dual Operational Amplifiers"
 			(at 77.47 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C5296727"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6668,15 +6770,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C5296727"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 92.71 48.26 0)
 			(effects
@@ -6697,6 +6790,15 @@
 		)
 		(property "Description" "Dual Operational Amplifiers"
 			(at 92.71 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C5296727"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7192,108 +7294,6 @@
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/64993365-c2f4-4ade-9dbf-31217403fd86"
 					(reference "#PWR75")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Analog_ADC:ADS1115IDGS")
-		(at 69.37 73.66 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00e3fa3b-c4fb-427e-bc4c-d1bf1f338bee")
-		(property "Reference" "U19"
-			(at 40.894 61.976 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "ADS1115IRUGR"
-			(at 25.4 60.706 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Aleoexpress:X2QFN-10_L2.0-W1.5-P0.50-BL"
-			(at 39.37 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ads1113.pdf"
-			(at 38.1 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Ultra-Small 16-Bit ADC, I2C, X2QFN-10"
-			(at 39.37 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C2651328"
-			(at 39.37 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "76fa68be-b6af-49ae-ad90-bf81107c0547")
-		)
-		(pin "3"
-			(uuid "271c029b-7e84-494c-bb1a-60e851980216")
-		)
-		(pin "1"
-			(uuid "095e2f89-0508-4b15-ad75-1210187b84d4")
-		)
-		(pin "7"
-			(uuid "2badb40d-8a05-4747-b69e-f7c285abce84")
-		)
-		(pin "6"
-			(uuid "19103681-5221-4ef0-9178-1ccf978ab1bd")
-		)
-		(pin "10"
-			(uuid "287f35fa-68ec-4b3b-8d38-2436632285ed")
-		)
-		(pin "5"
-			(uuid "969a9ec7-6ec5-47e2-877b-e8114838de5a")
-		)
-		(pin "9"
-			(uuid "bb89b928-30ce-4bbd-b858-dd68a502299d")
-		)
-		(pin "8"
-			(uuid "c9471ead-631a-44c5-8077-6f89f3591640")
-		)
-		(pin "4"
-			(uuid "3aed14ea-3039-4933-8463-47e0b6ce631e")
-		)
-		(instances
-			(project "Combined_Common_Components_Pack"
-				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/64993365-c2f4-4ade-9dbf-31217403fd86"
-					(reference "U19")
 					(unit 1)
 				)
 			)

@@ -80,7 +80,7 @@ def main(write):
 
     # reference: the stocked 0805 part for each value
     ref = {}
-    for path in sorted(PACK.glob("*.kicad_sch")):
+    for path in sorted(PACK.rglob("*.kicad_sch")):
         _text, rows = collect(path)
         for _s, _e, p in rows:
             fp = p.get("Footprint", ("",))[0]
@@ -98,7 +98,7 @@ def main(write):
     print(f"0805 reference values: {len(ref)}")
 
     touched = 0
-    for path in sorted(PACK.glob("*.kicad_sch")):
+    for path in sorted(PACK.rglob("*.kicad_sch")):
         text, rows = collect(path)
         edits = []
         for _s, _e, p in rows:

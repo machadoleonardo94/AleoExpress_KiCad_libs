@@ -54,7 +54,7 @@ def main(write):
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-    for path in sorted(PACK.glob("*.kicad_sch")):
+    for path in sorted(PACK.rglob("*.kicad_sch")):
         text = path.read_text(encoding="utf-8")
         pairs = derived(text)
         if not pairs:

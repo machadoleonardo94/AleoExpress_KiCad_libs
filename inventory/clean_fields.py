@@ -187,7 +187,7 @@ def apply_edits(text, edits):
 
 
 def main(write):
-    targets = sorted(PACK.glob("*.kicad_sch")) + [SYMLIB]
+    targets = sorted(PACK.rglob("*.kicad_sch")) + [SYMLIB]
     totals = {"purged": 0, "merged": 0, "renamed": 0}
     changed = 0
     for path in targets:

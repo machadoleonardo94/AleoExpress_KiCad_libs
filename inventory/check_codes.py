@@ -89,7 +89,7 @@ def main():
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
     parts = []
-    for f in sorted(PACK.glob("*.kicad_sch")):
+    for f in sorted(PACK.rglob("*.kicad_sch")):
         root = parse_sexpr(f.read_text(encoding="utf-8", errors="replace"))
         for s in kids(root, "symbol"):
             lid = text_of(s, "lib_id")
