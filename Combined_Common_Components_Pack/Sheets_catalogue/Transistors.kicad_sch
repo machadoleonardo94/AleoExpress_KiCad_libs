@@ -1722,7 +1722,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1fa666fb-4d6b-46a0-971d-8fa60dd1f675")
-		(property "Reference" "Q23"
+		(property "Reference" "Q4"
 			(at 84.582 34.29 90)
 			(effects
 				(font
@@ -1795,7 +1795,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/36bf7309-9fc3-46ce-8643-e60be50ac833"
-					(reference "Q23")
+					(reference "Q4")
 					(unit 1)
 				)
 			)
@@ -1810,7 +1810,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "456934e2-c0db-45a6-a28d-770649feeaf9")
-		(property "Reference" "Q6"
+		(property "Reference" "Q8"
 			(at 50.038 59.944 0)
 			(effects
 				(font
@@ -1905,7 +1905,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/36bf7309-9fc3-46ce-8643-e60be50ac833"
-					(reference "Q6")
+					(reference "Q8")
 					(unit 1)
 				)
 			)
@@ -1921,7 +1921,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "56005086-7881-4951-8d6f-d1eceedec5f9")
-		(property "Reference" "Q22"
+		(property "Reference" "Q3"
 			(at 66.802 34.29 90)
 			(effects
 				(font
@@ -1993,7 +1993,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/36bf7309-9fc3-46ce-8643-e60be50ac833"
-					(reference "Q22")
+					(reference "Q3")
 					(unit 1)
 				)
 			)
@@ -2008,7 +2008,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9d6c45d9-4ff1-4536-ae20-bb2db39a3217")
-		(property "Reference" "Q5"
+		(property "Reference" "Q7"
 			(at 67.564 45.466 0)
 			(effects
 				(font
@@ -2085,7 +2085,99 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/36bf7309-9fc3-46ce-8643-e60be50ac833"
-					(reference "Q5")
+					(reference "Q7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:AO3400A")
+		(at 87.63 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b613d53d-6f57-4603-a447-b3047b6e074c")
+		(property "Reference" "Q29"
+			(at 83.566 45.466 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "40N02"
+			(at 80.772 54.864 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
+			(at 92.71 51.435 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
+			(at 92.71 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "MOSFET N-CH 20V 40A TO-252-4R"
+			(at 87.63 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C7437085"
+			(at 87.63 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Observations" "20V 40A 25W"
+			(at 93.726 50.292 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "70cd674c-c8d7-49d7-9679-e5bd26fadbc6")
+		)
+		(pin "3"
+			(uuid "78b66810-efe5-46f4-ba30-c7ce3074f3c5")
+		)
+		(pin "1"
+			(uuid "cabe958e-d253-496e-bd98-cc4938bf13ff")
+		)
+		(instances
+			(project "Combined_Common_Components_Pack"
+				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/36bf7309-9fc3-46ce-8643-e60be50ac833"
+					(reference "Q29")
 					(unit 1)
 				)
 			)
@@ -2100,7 +2192,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c14dc857-9820-4c19-89e5-c182d1210e07")
-		(property "Reference" "Q4"
+		(property "Reference" "Q6"
 			(at 50.038 43.434 0)
 			(effects
 				(font
@@ -2195,7 +2287,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/36bf7309-9fc3-46ce-8643-e60be50ac833"
-					(reference "Q4")
+					(reference "Q6")
 					(unit 1)
 				)
 			)
@@ -2210,7 +2302,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d99f5ea9-e995-40ae-ad03-4b823bca0293")
-		(property "Reference" "Q3"
+		(property "Reference" "Q5"
 			(at 29.972 46.736 0)
 			(effects
 				(font
@@ -2305,7 +2397,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/36bf7309-9fc3-46ce-8643-e60be50ac833"
-					(reference "Q3")
+					(reference "Q5")
 					(unit 1)
 				)
 			)

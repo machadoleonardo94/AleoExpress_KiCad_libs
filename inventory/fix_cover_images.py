@@ -9,6 +9,7 @@ scaled to 90% of its sheet box.
 Usage:  python inventory/fix_cover_images.py [--write]
 """
 import base64
+import io
 import shutil
 import sys
 import uuid
@@ -29,6 +30,12 @@ MAP = {
     "Capacitors": "Capacitors.png",
     "Diodes": "Diodes.png",
     "Transistors": "Transistors.png",
+    "Optoelectronics": "Optoelectronics.jpeg",
+    "Inductors": "Inductors.jpeg",
+    "Regulators": "Regulators.png",
+    "Connectors": "Connectors.jpg",
+    "Microcontrollers": "Microcontrollers.jpg",
+    "Misc circuits": "Misc.jpeg",
 }
 DPI = 300.0
 FILL = 0.90
@@ -74,15 +81,13 @@ def main(write):
         with Image.open(p) as im:
             im.load()
             px_w, px_h = im.size
-            fixed = im.convert("RGBA")
-        fixed.info["dpi"] = (DPI, DPI)
-        if write:
-            fixed.save(p, "PNG", dpi=(DPI, DPI), optimize=True)
+            buf = io.BytesIO()
+            im.convert("RGBA").save(buf, "PNG", dpi=(DPI, DPI), optimize=True)
         nat_w = px_w / DPI * 25.4
         nat_h = px_h / DPI * 25.4
         scale = min(w * FILL / nat_w, h * FILL / nat_h)
         cx, cy = x + w / 2, y + h / 2
-        data = base64.b64encode(p.read_bytes()).decode("ascii") if write else ""
+        data = base64.b64encode(buf.getvalue()).decode("ascii") if write else ""
         blocks.append((f'(image\n\t\t(at {cx:.3f} {cy:.3f})\n\t\t(scale {scale:.4f})\n'
                        f'\t\t(uuid "{uuid.uuid4()}")\n\t\t(data "{data}")\n\t)'))
         print(f"  {sheet_name}: {px_w}x{px_h} @300dpi = {nat_w:.1f}x{nat_h:.1f} mm, "

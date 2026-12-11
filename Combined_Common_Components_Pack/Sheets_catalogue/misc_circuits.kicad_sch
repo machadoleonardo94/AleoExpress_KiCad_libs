@@ -12549,7 +12549,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "07129380-9ed5-4150-8a3f-44bab25504bd")
-		(property "Reference" "R121"
+		(property "Reference" "R125"
 			(at 250.19 151.13 90)
 			(effects
 				(font
@@ -12628,7 +12628,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R121")
+					(reference "R125")
 					(unit 1)
 				)
 			)
@@ -12644,7 +12644,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0adc877c-705f-4b84-b018-0c0775e6628d")
-		(property "Reference" "#PWR109"
+		(property "Reference" "#PWR0124"
 			(at 128.27 76.2 0)
 			(effects
 				(font
@@ -12694,7 +12694,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR109")
+					(reference "#PWR0124")
 					(unit 1)
 				)
 			)
@@ -12710,7 +12710,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0b77c049-9668-41be-9ff5-f867868f5cf7")
-		(property "Reference" "D34"
+		(property "Reference" "D35"
 			(at 54.61 38.1 0)
 			(effects
 				(font
@@ -12789,7 +12789,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "D34")
+					(reference "D35")
 					(unit 1)
 				)
 			)
@@ -12805,7 +12805,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0bee58ec-95f3-48d8-88bd-006c5a849ccf")
-		(property "Reference" "#PWR135"
+		(property "Reference" "#PWR0151"
 			(at 31.75 153.67 0)
 			(effects
 				(font
@@ -12855,7 +12855,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR135")
+					(reference "#PWR0151")
 					(unit 1)
 				)
 			)
@@ -12870,7 +12870,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0e10e1ee-c2bd-46e8-a658-3d617a5338fe")
-		(property "Reference" "Q15"
+		(property "Reference" "Q17"
 			(at 248.92 84.328 0)
 			(effects
 				(font
@@ -12957,7 +12957,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "Q15")
+					(reference "Q17")
 					(unit 1)
 				)
 			)
@@ -12972,7 +12972,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0eb257cf-5638-4795-a139-cd5ae312ca3b")
-		(property "Reference" "R101"
+		(property "Reference" "R109"
 			(at 58.674 92.71 90)
 			(effects
 				(font
@@ -13044,7 +13044,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R101")
+					(reference "R109")
 					(unit 1)
 				)
 			)
@@ -13059,7 +13059,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "11f710be-1d90-4159-9c72-7f508ade9263")
-		(property "Reference" "#PWR130"
+		(property "Reference" "#PWR0146"
 			(at 17.78 143.51 0)
 			(effects
 				(font
@@ -13109,7 +13109,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR130")
+					(reference "#PWR0146")
 					(unit 1)
 				)
 			)
@@ -13125,7 +13125,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "177b579e-b19c-4531-83c7-d5e888dc3b52")
-		(property "Reference" "#PWR129"
+		(property "Reference" "#PWR0145"
 			(at 78.74 139.7 0)
 			(effects
 				(font
@@ -13175,7 +13175,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR129")
+					(reference "#PWR0145")
 					(unit 1)
 				)
 			)
@@ -13190,7 +13190,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "179cb01f-b122-46bc-8d20-1cf5ff208da6")
-		(property "Reference" "#PWR149"
+		(property "Reference" "#PWR0154"
 			(at 247.65 162.56 0)
 			(effects
 				(font
@@ -13240,7 +13240,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR149")
+					(reference "#PWR0154")
 					(unit 1)
 				)
 			)
@@ -13255,7 +13255,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "192b4de5-0ac2-4187-bc44-9145a5021d19")
-		(property "Reference" "Q12"
+		(property "Reference" "Q14"
 			(at 167.894 33.782 0)
 			(effects
 				(font
@@ -13324,7 +13324,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "Q12")
+					(reference "Q14")
 					(unit 1)
 				)
 			)
@@ -13340,7 +13340,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "19e7fd31-eb2f-404b-9d04-365bd022a159")
-		(property "Reference" "#PWR132"
+		(property "Reference" "#PWR0148"
 			(at 55.88 147.32 0)
 			(effects
 				(font
@@ -13390,7 +13390,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR132")
+					(reference "#PWR0148")
 					(unit 1)
 				)
 			)
@@ -13405,7 +13405,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1d54257d-a661-48fe-8cb0-23822e4afebc")
-		(property "Reference" "C57"
+		(property "Reference" "C64"
 			(at 33.02 140.462 0)
 			(effects
 				(font
@@ -13495,7 +13495,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "C57")
+					(reference "C64")
 					(unit 1)
 				)
 			)
@@ -13510,7 +13510,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1f913fcf-763e-4a29-b92d-288cc8cc3aa8")
-		(property "Reference" "R86"
+		(property "Reference" "R94"
 			(at 123.19 30.48 90)
 			(effects
 				(font
@@ -13589,7 +13589,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R86")
+					(reference "R94")
 					(unit 1)
 				)
 			)
@@ -13606,7 +13606,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "217f5bf3-b065-4c77-b200-d64039010818")
-		(property "Reference" "U26"
+		(property "Reference" "U27"
 			(at 113.03 73.66 0)
 			(effects
 				(font
@@ -13670,7 +13670,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "U26")
+					(reference "U27")
 					(unit 1)
 				)
 			)
@@ -13686,7 +13686,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "22e38ed7-82e7-476e-a985-be883a4b37be")
-		(property "Reference" "D43"
+		(property "Reference" "D45"
 			(at 99.822 128.016 90)
 			(effects
 				(font
@@ -13758,7 +13758,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "D43")
+					(reference "D45")
 					(unit 1)
 				)
 			)
@@ -13774,7 +13774,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2518be37-1228-413d-9e53-2e0bab8e95ca")
-		(property "Reference" "R113"
+		(property "Reference" "R121"
 			(at 128.27 128.27 90)
 			(effects
 				(font
@@ -13835,7 +13835,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R113")
+					(reference "R121")
 					(unit 1)
 				)
 			)
@@ -13851,7 +13851,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "26542afe-02a8-4808-872a-7541859c6acf")
-		(property "Reference" "#PWR134"
+		(property "Reference" "#PWR0150"
 			(at 24.13 153.67 0)
 			(effects
 				(font
@@ -13901,7 +13901,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR134")
+					(reference "#PWR0150")
 					(unit 1)
 				)
 			)
@@ -13916,7 +13916,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "272bcaef-3921-481b-a3d8-614134270a27")
-		(property "Reference" "U22"
+		(property "Reference" "U23"
 			(at 181.61 19.812 90)
 			(effects
 				(font
@@ -14015,7 +14015,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "U22")
+					(reference "U23")
 					(unit 1)
 				)
 			)
@@ -14030,7 +14030,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2830bdbc-67d6-4803-9e66-b99b77093c65")
-		(property "Reference" "#PWR122"
+		(property "Reference" "#PWR0137"
 			(at 36.83 119.38 0)
 			(effects
 				(font
@@ -14080,7 +14080,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR122")
+					(reference "#PWR0137")
 					(unit 1)
 				)
 			)
@@ -14095,7 +14095,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2833401a-90b1-4b14-ab69-ea58e91d8e07")
-		(property "Reference" "R115"
+		(property "Reference" "R123"
 			(at 20.32 128.27 90)
 			(effects
 				(font
@@ -14183,7 +14183,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R115")
+					(reference "R123")
 					(unit 1)
 				)
 			)
@@ -14198,7 +14198,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2a135693-964b-41f0-8719-15fac0f6efe8")
-		(property "Reference" "D37"
+		(property "Reference" "D38"
 			(at 178.816 70.358 90)
 			(effects
 				(font
@@ -14288,7 +14288,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "D37")
+					(reference "D38")
 					(unit 1)
 				)
 			)
@@ -14303,7 +14303,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2acb81f0-f43b-40c1-9964-314f75236b5b")
-		(property "Reference" "#PWR151"
+		(property "Reference" "#PWR0140"
 			(at 212.09 125.73 0)
 			(effects
 				(font
@@ -14353,7 +14353,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR151")
+					(reference "#PWR0140")
 					(unit 1)
 				)
 			)
@@ -14368,7 +14368,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2c835e54-d304-4bab-9387-c5d0aa5255ad")
-		(property "Reference" "R91"
+		(property "Reference" "R99"
 			(at 237.49 36.83 90)
 			(effects
 				(font
@@ -14429,7 +14429,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R91")
+					(reference "R99")
 					(unit 1)
 				)
 			)
@@ -14445,7 +14445,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2f40cff5-cdc5-471f-b766-fab2b4b402b9")
-		(property "Reference" "U29"
+		(property "Reference" "U30"
 			(at 214.2841 128.27 0)
 			(effects
 				(font
@@ -14526,7 +14526,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "U29")
+					(reference "U30")
 					(unit 1)
 				)
 			)
@@ -14542,7 +14542,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3219c0ba-2875-4166-a6ca-2106f3b18ed2")
-		(property "Reference" "#PWR133"
+		(property "Reference" "#PWR0149"
 			(at 17.78 153.67 0)
 			(effects
 				(font
@@ -14592,7 +14592,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR133")
+					(reference "#PWR0149")
 					(unit 1)
 				)
 			)
@@ -14607,7 +14607,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "333dd6c2-6625-494a-9092-d76a93d6900f")
-		(property "Reference" "R94"
+		(property "Reference" "R102"
 			(at 64.516 39.37 90)
 			(effects
 				(font
@@ -14677,7 +14677,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R94")
+					(reference "R102")
 					(unit 1)
 				)
 			)
@@ -14693,7 +14693,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "33746618-82dc-4a04-bb27-6ec7327d363b")
-		(property "Reference" "#PWR139"
+		(property "Reference" "#PWR0153"
 			(at 212.09 157.48 0)
 			(effects
 				(font
@@ -14743,7 +14743,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR139")
+					(reference "#PWR0153")
 					(unit 1)
 				)
 			)
@@ -14758,7 +14758,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "370f0241-e6f4-4f3c-b8d1-c571ce9379d0")
-		(property "Reference" "C47"
+		(property "Reference" "C52"
 			(at 42.926 25.4 0)
 			(effects
 				(font
@@ -14866,7 +14866,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "C47")
+					(reference "C52")
 					(unit 1)
 				)
 			)
@@ -14881,7 +14881,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "391321a8-23af-426c-b7c6-782f7d44e1fb")
-		(property "Reference" "U24"
+		(property "Reference" "U25"
 			(at 95.25 30.48 0)
 			(effects
 				(font
@@ -14951,7 +14951,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "U24")
+					(reference "U25")
 					(unit 1)
 				)
 			)
@@ -14967,7 +14967,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3a75c0c5-23e7-4205-a55a-650a827c9c1f")
-		(property "Reference" "#PWR105"
+		(property "Reference" "#PWR0119"
 			(at 210.82 58.42 0)
 			(effects
 				(font
@@ -15017,7 +15017,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR105")
+					(reference "#PWR0119")
 					(unit 1)
 				)
 			)
@@ -15032,7 +15032,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3c7241e6-9d11-42e7-a7a6-afe163ff36de")
-		(property "Reference" "#PWR96"
+		(property "Reference" "#PWR0110"
 			(at 248.92 22.86 0)
 			(effects
 				(font
@@ -15082,7 +15082,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR96")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -15097,7 +15097,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3dcbfd19-baa0-42aa-9561-d9743beedf70")
-		(property "Reference" "D42"
+		(property "Reference" "D44"
 			(at 44.958 99.314 90)
 			(effects
 				(font
@@ -15152,7 +15152,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "D42")
+					(reference "D44")
 					(unit 1)
 				)
 			)
@@ -15167,7 +15167,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3dd7827e-e457-451b-9f2b-17e334b15330")
-		(property "Reference" "D30"
+		(property "Reference" "D31"
 			(at 205.232 16.51 0)
 			(effects
 				(font
@@ -15228,7 +15228,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "D30")
+					(reference "D31")
 					(unit 1)
 				)
 			)
@@ -15356,7 +15356,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "41e94eba-8ca0-4b62-8c14-9edab5247bf8")
-		(property "Reference" "R104"
+		(property "Reference" "R112"
 			(at 47.498 97.79 90)
 			(effects
 				(font
@@ -15428,7 +15428,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R104")
+					(reference "R112")
 					(unit 1)
 				)
 			)
@@ -15444,7 +15444,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "454f6cd2-a6b0-4d5f-96eb-751b06f890c1")
-		(property "Reference" "#PWR103"
+		(property "Reference" "#PWR0117"
 			(at 130.81 55.88 0)
 			(effects
 				(font
@@ -15494,7 +15494,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR103")
+					(reference "#PWR0117")
 					(unit 1)
 				)
 			)
@@ -15509,7 +15509,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4694e382-c419-49e8-825c-c30f89494daa")
-		(property "Reference" "R82"
+		(property "Reference" "R90"
 			(at 30.48 26.416 90)
 			(effects
 				(font
@@ -15579,7 +15579,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R82")
+					(reference "R90")
 					(unit 1)
 				)
 			)
@@ -15595,7 +15595,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "47acd0ca-67c0-4704-9390-261a7d43bc66")
-		(property "Reference" "#PWR97"
+		(property "Reference" "#PWR0111"
 			(at 274.32 22.86 0)
 			(effects
 				(font
@@ -15645,7 +15645,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR97")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -15660,7 +15660,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "480a7a4e-f687-47c9-a509-40e01d97418a")
-		(property "Reference" "R81"
+		(property "Reference" "R89"
 			(at 276.86 22.86 90)
 			(effects
 				(font
@@ -15748,7 +15748,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R81")
+					(reference "R89")
 					(unit 1)
 				)
 			)
@@ -15843,7 +15843,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5281a11e-9ece-4206-aa89-6c2cfaa28b71")
-		(property "Reference" "C53"
+		(property "Reference" "C58"
 			(at 124.46 83.566 0)
 			(effects
 				(font
@@ -15915,7 +15915,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "C53")
+					(reference "C58")
 					(unit 1)
 				)
 			)
@@ -15930,7 +15930,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "52de71d4-707a-4751-98a8-a930e7ab82eb")
-		(property "Reference" "R102"
+		(property "Reference" "R110"
 			(at 63.754 92.71 90)
 			(effects
 				(font
@@ -16002,7 +16002,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R102")
+					(reference "R110")
 					(unit 1)
 				)
 			)
@@ -16018,7 +16018,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "53416a2d-a7fe-4256-a072-b8891f461d31")
-		(property "Reference" "#PWR121"
+		(property "Reference" "#PWR0136"
 			(at 88.9 115.57 0)
 			(effects
 				(font
@@ -16068,7 +16068,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR121")
+					(reference "#PWR0136")
 					(unit 1)
 				)
 			)
@@ -16083,7 +16083,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "540ce0ca-284e-4f46-8219-f061c28e385d")
-		(property "Reference" "#PWR95"
+		(property "Reference" "#PWR0109"
 			(at 200.66 22.86 0)
 			(effects
 				(font
@@ -16133,7 +16133,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR95")
+					(reference "#PWR0109")
 					(unit 1)
 				)
 			)
@@ -16148,7 +16148,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "549a780e-352a-4d87-8ec2-1def3aad2e17")
-		(property "Reference" "C58"
+		(property "Reference" "C65"
 			(at 191.262 144.78 0)
 			(effects
 				(font
@@ -16211,7 +16211,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "C58")
+					(reference "C65")
 					(unit 1)
 				)
 			)
@@ -16226,7 +16226,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "57e607e3-6cb1-4c24-9bb0-bba209721d69")
-		(property "Reference" "D47"
+		(property "Reference" "D46"
 			(at 245.618 128.016 90)
 			(effects
 				(font
@@ -16297,7 +16297,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "D47")
+					(reference "D46")
 					(unit 1)
 				)
 			)
@@ -16313,7 +16313,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "58304266-1b46-4d1c-91bf-3a65335e0fb6")
-		(property "Reference" "#PWR117"
+		(property "Reference" "#PWR0132"
 			(at 243.84 107.95 0)
 			(effects
 				(font
@@ -16363,7 +16363,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR117")
+					(reference "#PWR0132")
 					(unit 1)
 				)
 			)
@@ -16378,7 +16378,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5b3ab597-f6fb-4295-9409-ec0c64be0ec3")
-		(property "Reference" "Q17"
+		(property "Reference" "Q19"
 			(at 106.68 110.49 90)
 			(effects
 				(font
@@ -16460,7 +16460,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "Q17")
+					(reference "Q19")
 					(unit 1)
 				)
 			)
@@ -16476,7 +16476,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5bb8b12f-cbe5-416c-96cb-64f85f595b78")
-		(property "Reference" "#PWR123"
+		(property "Reference" "#PWR0138"
 			(at 130.81 125.73 0)
 			(effects
 				(font
@@ -16526,7 +16526,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR123")
+					(reference "#PWR0138")
 					(unit 1)
 				)
 			)
@@ -16541,7 +16541,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "64775f5b-3f61-4552-b73c-c708c03490e2")
-		(property "Reference" "Q11"
+		(property "Reference" "Q13"
 			(at 278.13 33.0199 0)
 			(effects
 				(font
@@ -16630,7 +16630,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "Q11")
+					(reference "Q13")
 					(unit 1)
 				)
 			)
@@ -16646,7 +16646,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "65703541-c3f3-45c4-be7e-0618376905ed")
-		(property "Reference" "R114"
+		(property "Reference" "R122"
 			(at 142.24 128.27 90)
 			(effects
 				(font
@@ -16707,7 +16707,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R114")
+					(reference "R122")
 					(unit 1)
 				)
 			)
@@ -16722,7 +16722,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6757574c-099a-4ded-b5d3-6b4b9d84e945")
-		(property "Reference" "C55"
+		(property "Reference" "C62"
 			(at 19.05 140.462 0)
 			(effects
 				(font
@@ -16812,7 +16812,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "C55")
+					(reference "C62")
 					(unit 1)
 				)
 			)
@@ -16930,7 +16930,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6ad1e911-cf6c-48f2-83ed-4f31085f9374")
-		(property "Reference" "C56"
+		(property "Reference" "C63"
 			(at 25.146 141.224 0)
 			(effects
 				(font
@@ -17020,7 +17020,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "C56")
+					(reference "C63")
 					(unit 1)
 				)
 			)
@@ -17035,7 +17035,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6ec3aeee-2b93-4c6f-9c57-2d66c3c23f1e")
-		(property "Reference" "#PWR127"
+		(property "Reference" "#PWR0143"
 			(at 54.61 132.08 0)
 			(effects
 				(font
@@ -17085,7 +17085,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR127")
+					(reference "#PWR0143")
 					(unit 1)
 				)
 			)
@@ -17100,7 +17100,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7290ce07-396a-4507-a731-c7df12e838e7")
-		(property "Reference" "R107"
+		(property "Reference" "R115"
 			(at 246.38 96.52 90)
 			(effects
 				(font
@@ -17179,7 +17179,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R107")
+					(reference "R115")
 					(unit 1)
 				)
 			)
@@ -17194,7 +17194,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "742af365-e6fa-4938-9c8d-b427595d3449")
-		(property "Reference" "C50"
+		(property "Reference" "C55"
 			(at 174.752 43.434 0)
 			(effects
 				(font
@@ -17302,7 +17302,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "C50")
+					(reference "C55")
 					(unit 1)
 				)
 			)
@@ -17317,7 +17317,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "74dd12ed-2928-4899-b157-a8ca75dd1c52")
-		(property "Reference" "Q18"
+		(property "Reference" "Q20"
 			(at 82.042 130.81 90)
 			(effects
 				(font
@@ -17389,7 +17389,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "Q18")
+					(reference "Q20")
 					(unit 1)
 				)
 			)
@@ -17404,7 +17404,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7559c602-82d4-488d-bd43-7e8fda45278c")
-		(property "Reference" "D44"
+		(property "Reference" "D40"
 			(at 241.808 73.406 90)
 			(effects
 				(font
@@ -17475,7 +17475,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "D44")
+					(reference "D40")
 					(unit 1)
 				)
 			)
@@ -17490,7 +17490,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "756e5074-c4ce-43ae-9009-75ff8ff16378")
-		(property "Reference" "C48"
+		(property "Reference" "C53"
 			(at 68.58 28.448 0)
 			(effects
 				(font
@@ -17553,7 +17553,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "C48")
+					(reference "C53")
 					(unit 1)
 				)
 			)
@@ -17669,7 +17669,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "79f47eba-76f2-4957-b724-e8d88345db2f")
-		(property "Reference" "D41"
+		(property "Reference" "D43"
 			(at 41.148 99.314 90)
 			(effects
 				(font
@@ -17724,7 +17724,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "D41")
+					(reference "D43")
 					(unit 1)
 				)
 			)
@@ -17740,7 +17740,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7b118be1-afc2-4c8d-be46-020d0528bf4d")
-		(property "Reference" "#PWR125"
+		(property "Reference" "#PWR0141"
 			(at 95.25 129.54 0)
 			(effects
 				(font
@@ -17790,7 +17790,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR125")
+					(reference "#PWR0141")
 					(unit 1)
 				)
 			)
@@ -17805,7 +17805,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7f11be68-a9fd-49ea-b00e-9008595f3f17")
-		(property "Reference" "R103"
+		(property "Reference" "R111"
 			(at 149.86 91.44 90)
 			(effects
 				(font
@@ -17884,7 +17884,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R103")
+					(reference "R111")
 					(unit 1)
 				)
 			)
@@ -17899,7 +17899,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7f5c62c2-928a-41fb-ac65-df3f1604a32a")
-		(property "Reference" "R84"
+		(property "Reference" "R92"
 			(at 128.27 26.67 90)
 			(effects
 				(font
@@ -17978,7 +17978,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R84")
+					(reference "R92")
 					(unit 1)
 				)
 			)
@@ -17994,7 +17994,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7ff21d2a-8030-4c76-b4d0-3e2191c22291")
-		(property "Reference" "#PWR124"
+		(property "Reference" "#PWR0139"
 			(at 144.78 125.73 0)
 			(effects
 				(font
@@ -18044,7 +18044,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR124")
+					(reference "#PWR0139")
 					(unit 1)
 				)
 			)
@@ -18060,7 +18060,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "80ed3e46-d4d8-47e4-b0d3-e3c4d9730575")
-		(property "Reference" "C52"
+		(property "Reference" "C57"
 			(at 208.026 43.688 0)
 			(effects
 				(font
@@ -18150,7 +18150,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "C52")
+					(reference "C57")
 					(unit 1)
 				)
 			)
@@ -18167,7 +18167,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8160724c-063a-49b8-adc6-0bd6b0e55770")
-		(property "Reference" "Q13"
+		(property "Reference" "Q15"
 			(at 80.01 35.56 90)
 			(effects
 				(font
@@ -18234,7 +18234,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "Q13")
+					(reference "Q15")
 					(unit 1)
 				)
 			)
@@ -18251,7 +18251,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "82c798a1-43bb-4ad7-8e21-d47673316b99")
-		(property "Reference" "R106"
+		(property "Reference" "R114"
 			(at 97.79 95.2499 0)
 			(effects
 				(font
@@ -18323,7 +18323,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R106")
+					(reference "R114")
 					(unit 1)
 				)
 			)
@@ -18338,7 +18338,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "84cbb163-d7e4-4276-b3ba-8448785e53e5")
-		(property "Reference" "D38"
+		(property "Reference" "D39"
 			(at 165.1 74.93 0)
 			(effects
 				(font
@@ -18428,7 +18428,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "D38")
+					(reference "D39")
 					(unit 1)
 				)
 			)
@@ -18443,7 +18443,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "852464f1-f80a-4716-8054-8b51e2be54ce")
-		(property "Reference" "U23"
+		(property "Reference" "U24"
 			(at 138.43 28.448 0)
 			(effects
 				(font
@@ -18519,7 +18519,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "U23")
+					(reference "U24")
 					(unit 1)
 				)
 			)
@@ -18636,7 +18636,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "89a91d83-6161-4540-9769-d89ce3b77421")
-		(property "Reference" "D36"
+		(property "Reference" "D37"
 			(at 54.61 48.26 0)
 			(effects
 				(font
@@ -18715,7 +18715,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "D36")
+					(reference "D37")
 					(unit 1)
 				)
 			)
@@ -18730,7 +18730,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8b69f79d-30b1-4867-b706-3c74d0093114")
-		(property "Reference" "C51"
+		(property "Reference" "C56"
 			(at 220.472 43.434 0)
 			(effects
 				(font
@@ -18820,7 +18820,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "C51")
+					(reference "C56")
 					(unit 1)
 				)
 			)
@@ -18835,7 +18835,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8b848484-d9cf-42b6-903f-0063dc6bdd0c")
-		(property "Reference" "R100"
+		(property "Reference" "R108"
 			(at 243.84 85.09 90)
 			(effects
 				(font
@@ -18914,7 +18914,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R100")
+					(reference "R108")
 					(unit 1)
 				)
 			)
@@ -18929,7 +18929,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8cafd37e-eed0-412e-ab34-a26fd9ff0142")
-		(property "Reference" "R80"
+		(property "Reference" "R88"
 			(at 251.46 22.86 90)
 			(effects
 				(font
@@ -19017,7 +19017,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R80")
+					(reference "R88")
 					(unit 1)
 				)
 			)
@@ -19033,7 +19033,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8ee0657a-f045-4f57-9966-f705e73c048e")
-		(property "Reference" "#PWR142"
+		(property "Reference" "#PWR0152"
 			(at 191.77 157.48 0)
 			(effects
 				(font
@@ -19083,7 +19083,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR142")
+					(reference "#PWR0152")
 					(unit 1)
 				)
 			)
@@ -19098,7 +19098,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "93a8ddb2-d985-4ba5-b86e-ef26a65b1cbd")
-		(property "Reference" "#PWR113"
+		(property "Reference" "#PWR0128"
 			(at 128.27 105.41 0)
 			(effects
 				(font
@@ -19148,7 +19148,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR113")
+					(reference "#PWR0128")
 					(unit 1)
 				)
 			)
@@ -19163,7 +19163,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "93f3e927-c53f-4bda-bfbf-17b06c15c597")
-		(property "Reference" "R105"
+		(property "Reference" "R113"
 			(at 53.848 97.79 90)
 			(effects
 				(font
@@ -19235,7 +19235,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R105")
+					(reference "R113")
 					(unit 1)
 				)
 			)
@@ -19250,7 +19250,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "946d78a3-d665-4deb-8ab7-d67cdc531903")
-		(property "Reference" "R87"
+		(property "Reference" "R95"
 			(at 152.4 34.036 90)
 			(effects
 				(font
@@ -19311,7 +19311,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R87")
+					(reference "R95")
 					(unit 1)
 				)
 			)
@@ -19326,7 +19326,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "95235554-b5b7-4c4a-8ad1-45f159022c74")
-		(property "Reference" "R112"
+		(property "Reference" "R120"
 			(at 109.22 128.27 90)
 			(effects
 				(font
@@ -19405,7 +19405,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R112")
+					(reference "R120")
 					(unit 1)
 				)
 			)
@@ -19421,7 +19421,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "953b4b79-e204-4ee6-9fa9-b9512477cc91")
-		(property "Reference" "#PWR110"
+		(property "Reference" "#PWR0125"
 			(at 234.95 76.2 0)
 			(effects
 				(font
@@ -19471,7 +19471,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR110")
+					(reference "#PWR0125")
 					(unit 1)
 				)
 			)
@@ -19589,7 +19589,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "95cc8303-d435-41d6-94e2-d63a5df38878")
-		(property "Reference" "D39"
+		(property "Reference" "D41"
 			(at 61.468 78.994 90)
 			(effects
 				(font
@@ -19653,7 +19653,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "D39")
+					(reference "D41")
 					(unit 1)
 				)
 			)
@@ -19668,7 +19668,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "96ab0f1d-0b7a-41fa-8b5d-3c3920f3d9de")
-		(property "Reference" "R108"
+		(property "Reference" "R116"
 			(at 86.868 99.06 90)
 			(effects
 				(font
@@ -19740,7 +19740,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R108")
+					(reference "R116")
 					(unit 1)
 				)
 			)
@@ -19756,7 +19756,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9807c6e4-89d4-4e91-a9ed-10202c6ed50e")
-		(property "Reference" "D33"
+		(property "Reference" "D34"
 			(at 54.61 27.94 0)
 			(effects
 				(font
@@ -19835,7 +19835,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "D33")
+					(reference "D34")
 					(unit 1)
 				)
 			)
@@ -19850,7 +19850,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9829d9c3-4ef8-4c6c-9fc9-e212128acb1e")
-		(property "Reference" "C49"
+		(property "Reference" "C54"
 			(at 152.654 45.72 0)
 			(effects
 				(font
@@ -19958,7 +19958,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "C49")
+					(reference "C54")
 					(unit 1)
 				)
 			)
@@ -19974,7 +19974,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "98f1da51-471f-41e7-a7e3-c19087ec83ca")
-		(property "Reference" "#PWR136"
+		(property "Reference" "#PWR0123"
 			(at 254 72.39 0)
 			(effects
 				(font
@@ -20024,7 +20024,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR136")
+					(reference "#PWR0123")
 					(unit 1)
 				)
 			)
@@ -20041,7 +20041,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c90a5e4-7322-47d5-a0c4-f354deac3843")
-		(property "Reference" "#PWR98"
+		(property "Reference" "#PWR0112"
 			(at 105.41 25.4 0)
 			(effects
 				(font
@@ -20091,7 +20091,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR98")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)
@@ -20107,7 +20107,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9e641816-3926-4c1f-b493-69ccf2132823")
-		(property "Reference" "D31"
+		(property "Reference" "D32"
 			(at 54.61 17.78 0)
 			(effects
 				(font
@@ -20186,7 +20186,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "D31")
+					(reference "D32")
 					(unit 1)
 				)
 			)
@@ -20202,7 +20202,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9e6c3d8b-cd7c-46a2-a9a8-a82d48d2efc0")
-		(property "Reference" "#PWR107"
+		(property "Reference" "#PWR0121"
 			(at 224.79 58.42 0)
 			(effects
 				(font
@@ -20252,7 +20252,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR107")
+					(reference "#PWR0121")
 					(unit 1)
 				)
 			)
@@ -20267,7 +20267,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a01942eb-975e-4b75-b438-fd3cf187a79b")
-		(property "Reference" "R96"
+		(property "Reference" "R104"
 			(at 143.764 44.45 90)
 			(effects
 				(font
@@ -20328,7 +20328,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R96")
+					(reference "R104")
 					(unit 1)
 				)
 			)
@@ -20344,7 +20344,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a1f14b86-b505-4717-8ad7-969f9e406f40")
-		(property "Reference" "U25"
+		(property "Reference" "U26"
 			(at 86.0141 73.66 0)
 			(effects
 				(font
@@ -20410,7 +20410,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "U25")
+					(reference "U26")
 					(unit 1)
 				)
 			)
@@ -20425,7 +20425,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a2b5b5b5-6d0c-414a-bebd-c8d458b54e67")
-		(property "Reference" "R111"
+		(property "Reference" "R119"
 			(at 48.26 119.38 90)
 			(effects
 				(font
@@ -20513,7 +20513,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R111")
+					(reference "R119")
 					(unit 1)
 				)
 			)
@@ -20528,7 +20528,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a3d792f4-34f6-4827-ac16-96ca9c57c442")
-		(property "Reference" "C54"
+		(property "Reference" "C61"
 			(at 24.892 129.54 0)
 			(effects
 				(font
@@ -20618,7 +20618,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "C54")
+					(reference "C61")
 					(unit 1)
 				)
 			)
@@ -20633,7 +20633,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a448be74-85ad-489c-ad78-591b03199df5")
-		(property "Reference" "R120"
+		(property "Reference" "R124"
 			(at 247.65 139.7 90)
 			(effects
 				(font
@@ -20712,7 +20712,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R120")
+					(reference "R124")
 					(unit 1)
 				)
 			)
@@ -20727,7 +20727,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a52eed4d-a9b7-45c5-b791-aefd10a2e168")
-		(property "Reference" "R93"
+		(property "Reference" "R101"
 			(at 172.974 36.83 90)
 			(effects
 				(font
@@ -20788,7 +20788,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R93")
+					(reference "R101")
 					(unit 1)
 				)
 			)
@@ -20804,7 +20804,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a699e401-0fd9-4fda-b06d-844c971af867")
-		(property "Reference" "#PWR116"
+		(property "Reference" "#PWR0131"
 			(at 234.95 107.95 0)
 			(effects
 				(font
@@ -20854,7 +20854,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR116")
+					(reference "#PWR0131")
 					(unit 1)
 				)
 			)
@@ -20949,7 +20949,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a8c68a53-c87a-44f5-9362-6106b7430b5a")
-		(property "Reference" "#PWR99"
+		(property "Reference" "#PWR0113"
 			(at 130.81 25.4 0)
 			(effects
 				(font
@@ -20999,7 +20999,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR99")
+					(reference "#PWR0113")
 					(unit 1)
 				)
 			)
@@ -21015,7 +21015,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aca5d0a3-e8f0-478c-b7b4-a02268e831d7")
-		(property "Reference" "#PWR101"
+		(property "Reference" "#PWR0115"
 			(at 102.87 48.26 0)
 			(effects
 				(font
@@ -21065,7 +21065,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR101")
+					(reference "#PWR0115")
 					(unit 1)
 				)
 			)
@@ -21081,7 +21081,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ad18d3bc-9764-4f12-a0ee-91efdfda537f")
-		(property "Reference" "#PWR111"
+		(property "Reference" "#PWR0126"
 			(at 215.9 77.47 0)
 			(effects
 				(font
@@ -21131,7 +21131,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR111")
+					(reference "#PWR0126")
 					(unit 1)
 				)
 			)
@@ -21250,7 +21250,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "af418610-a167-4654-9213-15da42f36d3b")
-		(property "Reference" "#PWR102"
+		(property "Reference" "#PWR0116"
 			(at 120.65 55.88 0)
 			(effects
 				(font
@@ -21300,7 +21300,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR102")
+					(reference "#PWR0116")
 					(unit 1)
 				)
 			)
@@ -21315,7 +21315,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "afb9b13d-72dd-4490-be49-58d91109a81b")
-		(property "Reference" "U28"
+		(property "Reference" "U29"
 			(at 39.37 141.732 0)
 			(effects
 				(font
@@ -21403,7 +21403,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "U28")
+					(reference "U29")
 					(unit 1)
 				)
 			)
@@ -21419,7 +21419,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b12961a2-e659-4b73-add0-560bf71dea6a")
-		(property "Reference" "R97"
+		(property "Reference" "R105"
 			(at 77.47 63.5 90)
 			(effects
 				(font
@@ -21480,7 +21480,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R97")
+					(reference "R105")
 					(unit 1)
 				)
 			)
@@ -21496,7 +21496,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b19e7d16-16d1-44f8-8730-8c19785d751b")
-		(property "Reference" "#PWR128"
+		(property "Reference" "#PWR0144"
 			(at 106.68 138.43 0)
 			(effects
 				(font
@@ -21546,7 +21546,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR128")
+					(reference "#PWR0144")
 					(unit 1)
 				)
 			)
@@ -21562,7 +21562,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b2ebf26c-1de6-44ac-beb9-f21e17509569")
-		(property "Reference" "#PWR119"
+		(property "Reference" "#PWR0134"
 			(at 149.86 114.3 0)
 			(effects
 				(font
@@ -21612,7 +21612,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR119")
+					(reference "#PWR0134")
 					(unit 1)
 				)
 			)
@@ -21628,7 +21628,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b56e8a9d-ce7f-45ce-978f-be181faf5a06")
-		(property "Reference" "#PWR106"
+		(property "Reference" "#PWR0120"
 			(at 217.17 58.42 0)
 			(effects
 				(font
@@ -21678,7 +21678,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR106")
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
@@ -21693,7 +21693,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b73e0b46-af6b-4ed3-990d-893bbcf252a1")
-		(property "Reference" "R95"
+		(property "Reference" "R103"
 			(at 118.618 44.45 90)
 			(effects
 				(font
@@ -21772,7 +21772,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R95")
+					(reference "R103")
 					(unit 1)
 				)
 			)
@@ -21788,7 +21788,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b8df9763-9c83-4af2-a33d-5d434b18a1d7")
-		(property "Reference" "#PWR114"
+		(property "Reference" "#PWR0129"
 			(at 195.58 107.95 0)
 			(effects
 				(font
@@ -21838,7 +21838,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR114")
+					(reference "#PWR0129")
 					(unit 1)
 				)
 			)
@@ -21854,7 +21854,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b8fd6d5a-74ac-4791-a179-1e24233e3fd6")
-		(property "Reference" "R98"
+		(property "Reference" "R106"
 			(at 162.306 68.834 90)
 			(effects
 				(font
@@ -21933,7 +21933,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R98")
+					(reference "R106")
 					(unit 1)
 				)
 			)
@@ -21948,7 +21948,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "bb1eb3b1-6e2b-4b69-9e09-0559f429029c")
-		(property "Reference" "Q21"
+		(property "Reference" "Q22"
 			(at 252.73 138.938 0)
 			(effects
 				(font
@@ -22035,7 +22035,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "Q21")
+					(reference "Q22")
 					(unit 1)
 				)
 			)
@@ -22050,7 +22050,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "bed3f4d3-7309-49f0-b1b3-ac93f3d19ed7")
-		(property "Reference" "R88"
+		(property "Reference" "R96"
 			(at 162.56 29.464 90)
 			(effects
 				(font
@@ -22111,7 +22111,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R88")
+					(reference "R96")
 					(unit 1)
 				)
 			)
@@ -22126,7 +22126,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "bf9c4771-0373-4008-9b79-12563ef8c8f8")
-		(property "Reference" "Q16"
+		(property "Reference" "Q18"
 			(at 154.94 90.678 0)
 			(effects
 				(font
@@ -22213,7 +22213,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "Q16")
+					(reference "Q18")
 					(unit 1)
 				)
 			)
@@ -22228,7 +22228,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c234d4be-1bcd-4b89-8f4a-3835479043ff")
-		(property "Reference" "Q14"
+		(property "Reference" "Q16"
 			(at 125.222 38.862 0)
 			(effects
 				(font
@@ -22315,7 +22315,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "Q14")
+					(reference "Q16")
 					(unit 1)
 				)
 			)
@@ -22330,7 +22330,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c446cdfd-d71d-477f-a212-055c9e6d5380")
-		(property "Reference" "#PWR131"
+		(property "Reference" "#PWR0147"
 			(at 24.13 143.51 0)
 			(effects
 				(font
@@ -22380,7 +22380,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR131")
+					(reference "#PWR0147")
 					(unit 1)
 				)
 			)
@@ -22396,7 +22396,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c4d66d4e-83bd-4e57-a8fc-2c7fb70aa537")
-		(property "Reference" "#PWR126"
+		(property "Reference" "#PWR0142"
 			(at 78.74 130.81 0)
 			(effects
 				(font
@@ -22446,7 +22446,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR126")
+					(reference "#PWR0142")
 					(unit 1)
 				)
 			)
@@ -22461,7 +22461,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c619f73c-8394-4cc6-a241-b667593f202a")
-		(property "Reference" "R109"
+		(property "Reference" "R117"
 			(at 152.4 102.87 90)
 			(effects
 				(font
@@ -22540,7 +22540,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R109")
+					(reference "R117")
 					(unit 1)
 				)
 			)
@@ -22555,7 +22555,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c799dda3-1ff9-42dc-bb46-969431ea0da6")
-		(property "Reference" "R110"
+		(property "Reference" "R118"
 			(at 36.83 116.84 90)
 			(effects
 				(font
@@ -22634,7 +22634,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R110")
+					(reference "R118")
 					(unit 1)
 				)
 			)
@@ -22650,7 +22650,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c7c1f4d5-19e6-4577-9471-357c51b05b81")
-		(property "Reference" "#PWR104"
+		(property "Reference" "#PWR0118"
 			(at 203.2 58.42 0)
 			(effects
 				(font
@@ -22700,7 +22700,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR104")
+					(reference "#PWR0118")
 					(unit 1)
 				)
 			)
@@ -22715,7 +22715,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c911082c-28d4-4862-9d43-e391e425ae4f")
-		(property "Reference" "Q10"
+		(property "Reference" "Q12"
 			(at 252.73 33.0199 0)
 			(effects
 				(font
@@ -22804,7 +22804,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "Q10")
+					(reference "Q12")
 					(unit 1)
 				)
 			)
@@ -22820,7 +22820,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cb797d12-b60e-44f4-bc8b-730d3b32ffaf")
-		(property "Reference" "#PWR100"
+		(property "Reference" "#PWR0114"
 			(at 212.09 40.64 0)
 			(effects
 				(font
@@ -22870,7 +22870,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR100")
+					(reference "#PWR0114")
 					(unit 1)
 				)
 			)
@@ -22956,7 +22956,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "cfe25289-9de2-41a7-adfa-23e369de4fee")
-		(property "Reference" "R92"
+		(property "Reference" "R100"
 			(at 262.89 36.83 90)
 			(effects
 				(font
@@ -23017,7 +23017,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R92")
+					(reference "R100")
 					(unit 1)
 				)
 			)
@@ -23033,7 +23033,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cffd1942-e774-4fef-b7c3-c601301d54f7")
-		(property "Reference" "#PWR108"
+		(property "Reference" "#PWR0122"
 			(at 48.26 72.39 0)
 			(effects
 				(font
@@ -23083,7 +23083,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR108")
+					(reference "#PWR0122")
 					(unit 1)
 				)
 			)
@@ -23099,7 +23099,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cffe1e7d-8d1a-4f53-a5ca-222099b86926")
-		(property "Reference" "D35"
+		(property "Reference" "D36"
 			(at 69.85 48.2599 90)
 			(effects
 				(font
@@ -23180,7 +23180,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "D35")
+					(reference "D36")
 					(unit 1)
 				)
 			)
@@ -23267,7 +23267,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d2954085-b776-4c00-840e-e26540cd9b18")
-		(property "Reference" "R99"
+		(property "Reference" "R107"
 			(at 130.81 74.9299 0)
 			(effects
 				(font
@@ -23339,7 +23339,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R99")
+					(reference "R107")
 					(unit 1)
 				)
 			)
@@ -23354,7 +23354,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d2eff33e-6696-4749-994c-d99eb1c6388a")
-		(property "Reference" "#PWR150"
+		(property "Reference" "#PWR0155"
 			(at 257.81 162.56 0)
 			(effects
 				(font
@@ -23404,7 +23404,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR150")
+					(reference "#PWR0155")
 					(unit 1)
 				)
 			)
@@ -23511,7 +23511,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d30d972d-eca3-4d19-aa01-db2a98b3724b")
-		(property "Reference" "U27"
+		(property "Reference" "U28"
 			(at 218.0941 73.66 0)
 			(effects
 				(font
@@ -23592,7 +23592,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "U27")
+					(reference "U28")
 					(unit 1)
 				)
 			)
@@ -23607,7 +23607,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d46ea340-de7d-41af-9579-c62ad44d339c")
-		(property "Reference" "Q19"
+		(property "Reference" "Q21"
 			(at 138.4301 139.7 0)
 			(effects
 				(font
@@ -23696,7 +23696,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "Q19")
+					(reference "Q21")
 					(unit 1)
 				)
 			)
@@ -23712,7 +23712,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d525f0c3-ab03-4d08-ad26-0db7d91d5ea9")
-		(property "Reference" "D32"
+		(property "Reference" "D33"
 			(at 101.6 25.7174 90)
 			(effects
 				(font
@@ -23795,7 +23795,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "D32")
+					(reference "D33")
 					(unit 1)
 				)
 			)
@@ -23810,7 +23810,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d5ed18d7-71d8-44db-9f8d-5c31bdc00491")
-		(property "Reference" "D45"
+		(property "Reference" "D47"
 			(at 227.33 147.32 0)
 			(effects
 				(font
@@ -23902,7 +23902,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "D45")
+					(reference "D47")
 					(unit 1)
 				)
 			)
@@ -23917,7 +23917,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d789ebdc-fae3-4d63-a8e0-63c4ed43f824")
-		(property "Reference" "R85"
+		(property "Reference" "R93"
 			(at 133.35 26.67 90)
 			(effects
 				(font
@@ -23996,7 +23996,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R85")
+					(reference "R93")
 					(unit 1)
 				)
 			)
@@ -24012,7 +24012,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d87f5ebe-1bee-46d6-8cc0-bbd2b1b38951")
-		(property "Reference" "R89"
+		(property "Reference" "R97"
 			(at 107.696 33.02 90)
 			(effects
 				(font
@@ -24073,7 +24073,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R89")
+					(reference "R97")
 					(unit 1)
 				)
 			)
@@ -24088,7 +24088,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "dde1388c-077e-4c22-974f-b93514aaf9f7")
-		(property "Reference" "R83"
+		(property "Reference" "R91"
 			(at 80.01 21.844 90)
 			(effects
 				(font
@@ -24149,7 +24149,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R83")
+					(reference "R91")
 					(unit 1)
 				)
 			)
@@ -24165,7 +24165,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "dfdd7f21-6551-4671-8f14-6fbb6b493071")
-		(property "Reference" "C70"
+		(property "Reference" "C60"
 			(at 230.378 95.25 0)
 			(effects
 				(font
@@ -24228,7 +24228,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "C70")
+					(reference "C60")
 					(unit 1)
 				)
 			)
@@ -24243,7 +24243,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e139f463-8fda-4801-8dbe-784c9d9b34c4")
-		(property "Reference" "D40"
+		(property "Reference" "D42"
 			(at 66.548 78.994 90)
 			(effects
 				(font
@@ -24307,7 +24307,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "D40")
+					(reference "D42")
 					(unit 1)
 				)
 			)
@@ -24322,7 +24322,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e3c84820-af37-4463-b8e7-e1ba70568d5b")
-		(property "Reference" "M2"
+		(property "Reference" "M1"
 			(at 260.096 127 0)
 			(effects
 				(font
@@ -24376,7 +24376,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "M2")
+					(reference "M1")
 					(unit 1)
 				)
 			)
@@ -24392,7 +24392,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e677e271-34e7-43fc-a35e-3e05f9a32d37")
-		(property "Reference" "#PWR120"
+		(property "Reference" "#PWR0135"
 			(at 160.02 114.3 0)
 			(effects
 				(font
@@ -24442,7 +24442,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR120")
+					(reference "#PWR0135")
 					(unit 1)
 				)
 			)
@@ -24457,7 +24457,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e81e98a7-c36e-4c79-aba5-6671f9358c6d")
-		(property "Reference" "J15"
+		(property "Reference" "J16"
 			(at 177.038 107.188 0)
 			(effects
 				(font
@@ -24515,7 +24515,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "J15")
+					(reference "J16")
 					(unit 1)
 				)
 			)
@@ -24610,7 +24610,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea1bb2fd-6bb8-4207-a29d-4b082e359b60")
-		(property "Reference" "#PWR118"
+		(property "Reference" "#PWR0133"
 			(at 254 107.95 0)
 			(effects
 				(font
@@ -24660,7 +24660,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR118")
+					(reference "#PWR0133")
 					(unit 1)
 				)
 			)
@@ -24676,7 +24676,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eab930d6-8921-4970-b0d1-d6d7696dc111")
-		(property "Reference" "#PWR112"
+		(property "Reference" "#PWR0127"
 			(at 96.52 80.01 0)
 			(effects
 				(font
@@ -24726,7 +24726,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR112")
+					(reference "#PWR0127")
 					(unit 1)
 				)
 			)
@@ -24818,7 +24818,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "eca78c5b-83ac-4263-a94a-aa168ccffe3b")
-		(property "Reference" "#PWR115"
+		(property "Reference" "#PWR0130"
 			(at 215.9 107.95 0)
 			(effects
 				(font
@@ -24868,7 +24868,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "#PWR115")
+					(reference "#PWR0130")
 					(unit 1)
 				)
 			)
@@ -24883,7 +24883,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f3484a6b-03ce-4c68-9009-746bb8366642")
-		(property "Reference" "D46"
+		(property "Reference" "D48"
 			(at 242.57 142.24 0)
 			(effects
 				(font
@@ -24975,7 +24975,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "D46")
+					(reference "D48")
 					(unit 1)
 				)
 			)
@@ -24992,7 +24992,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f716900b-a0bd-4de5-9f93-c50a201ec056")
-		(property "Reference" "Q17"
+		(property "Reference" "Q19"
 			(at 119.38 110.49 90)
 			(effects
 				(font
@@ -25074,7 +25074,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "Q17")
+					(reference "Q19")
 					(unit 2)
 				)
 			)
@@ -25089,7 +25089,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fc3379f0-78d1-44b5-b1b9-e928a33c4736")
-		(property "Reference" "R90"
+		(property "Reference" "R98"
 			(at 30.48 36.576 90)
 			(effects
 				(font
@@ -25159,7 +25159,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "R90")
+					(reference "R98")
 					(unit 1)
 				)
 			)
@@ -25174,7 +25174,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fd2609b7-e396-4abe-afa1-970aba1f164a")
-		(property "Reference" "C71"
+		(property "Reference" "C59"
 			(at 194.564 91.186 0)
 			(effects
 				(font
@@ -25237,7 +25237,7 @@
 		(instances
 			(project "Combined_Common_Components_Pack"
 				(path "/59e42e8e-5444-465a-b7a8-ffbd342a8d49/7a912ba4-5538-4106-ab1b-8c8a6dee2a15"
-					(reference "C71")
+					(reference "C59")
 					(unit 1)
 				)
 			)
